@@ -1,7 +1,8 @@
 /**
- * pastoral-ai-engine.js
- * Modular, offline-first Pastoral Scripture AI Engine.
- * Works standalone in any browser/PWA and drops cleanly into Jonathan later.
+ * pastoral-ai-engine.js (v2 — Conversational Companion Edition)
+ * Understands natural human messages (English + Telugu/Tenglish), handles small talk
+ * and multi-turn follow-ups, picks the SINGLE BEST verse first, and speaks in short,
+ * warm, natural sentences — 100% offline-first with zero paid APIs.
  */
 
 import { parseReference, splitReferences } from './bible-provider.js';
@@ -21,10 +22,6 @@ const STOPWORDS = new Set([
   'something','always','never','every','day','today','right','also','even','thing','things'
 ]);
 
-/**
- * Safe suffix stemmer — intentionally DOES NOT strip "-less"
- * so "hopeless", "worthless", "helpless", "loveless" never invert to their positive roots.
- */
 function safeStem(word) {
   if (word.length <= 3 || /[^\x00-\x7F]/.test(word)) return word;
   if (word.endsWith('less')) return word;
@@ -78,18 +75,24 @@ function jaccard(a, b) {
   return inter / (a.size + b.size - inter);
 }
 
+function pick(arr) {
+  return arr[Math.floor(Math.random() * arr.length)];
+}
+
+function isTeluguText(text) {
+  return /[\u0C00-\u0C7F]/.test(text) || /\b(bhayam|badha|kopam|ontari|nirasha|alasata|nidra|prarthana|devudu|namaskaram|ela unnav|inko vakyam|telugu lo|baagundi|bagoledhu|emi ledu)\b/i.test(text);
+}
+
 /**
- * Everyday-speech & Telugu/Tenglish semantic bridge.
- * Expands colloquial user language into concepts indexed in emotions_kb.json.
+ * Colloquial English + Telugu/Tenglish concept bridge
  */
 const COLLOQUIAL_EXPANSIONS = [
-  // Everyday English phrases
-  { rx: /\b(tomorrow|next week|future|what if|what happens next|coming up)\b/i, add: 'dread uncertainty worry future anxiety' },
+  { rx: /\b(tomorrow|next week|future|what if|coming up|uncertain)\b/i, add: 'dread uncertainty worry future anxiety' },
   { rx: /\b(exam|exams|test|grades|gpa|gate|upsc|study|studying|marks|rank|fail(?:ed|ing)?)\b/i, add: 'academic stress pressure fear failure perfectionism' },
   { rx: /\b(feel(?:ing)? like a (?:total )?fraud|don'?t belong|fake|found out|undeserving)\b/i, add: 'imposter syndrome inadequacy self-doubt' },
-  { rx: /\b(nobody (?:cares|notices|sees|loves)|no friends|all alone|left out)\b/i, add: 'loneliness invisible overlooked rejected isolated' },
+  { rx: /\b(nobody (?:cares|notices|sees|loves)|no friends|all alone|left out|no one talks)\b/i, add: 'loneliness invisible overlooked rejected isolated' },
   { rx: /\b(can'?t sleep|3\s*am|awake all night|insomnia|nightmares|tossing)\b/i, add: 'insomnia sleeplessness night rumination restlessness' },
-  { rx: /\b(so tired|drained|no energy|exhausted|burned out|burnt out|worn out)\b/i, add: 'emotional exhaustion weariness fatigue burnout' },
+  { rx: /\b(so tired|drained|no energy|exhausted|burned out|burnt out|worn out|sleepy)\b/i, add: 'emotional exhaustion weariness fatigue burnout' },
   { rx: /\b(instagram|tiktok|reels|youtube shorts|scrolling|phone all day|screen time)\b/i, add: 'social media idolatry compulsive scrolling smartphone comparison' },
   { rx: /\b(prayers? feel empty|god feels? far|god is silent|nothing in worship|can'?t feel god)\b/i, add: 'spiritual dryness aridity spiritual desertion hidden face' },
   { rx: /\b(mad at god|why did god allow|god didn'?t answer|god said no|unfair god)\b/i, add: 'disappointment with god unanswered prayer anger toward god' },
@@ -100,8 +103,11 @@ const COLLOQUIAL_EXPANSIONS = [
   { rx: /\b(porn|lust|impure|tempted sexually)\b/i, add: 'pornography lust digital impurity temptation' },
   { rx: /\b(mom|dad|mother|father|parent|friend|spouse|wife|husband|child|baby).*(died|passed away|funeral|lost)\b/i, add: 'grief bereavement mourning loss acute grief' },
   { rx: /\b(fresh grief|just died|died today|died yesterday|funeral)\b/i, add: 'acute grief bereavement mourning' },
+  { rx: /\b(can'?t focus|distracted|procrastinat|lazy|wasting time)\b/i, add: 'sloth laziness procrastination attention fragmentation' },
+  { rx: /\b(heartbroken|broke up|breakup|dumped|misses? (?:him|her))\b/i, add: 'heartbreak breakups romantic rejection' },
+  { rx: /\b(so happy|blessed|great news|good day|thankful|grateful)\b/i, add: 'joy happiness gratitude delight' },
 
-  // Telugu Unicode + Tenglish everyday feelings
+  // Telugu Unicode + Tenglish
   { rx: /(భయం|భయంగా|bhayam|bhayamga)/i, add: 'fear afraid dread anxiety panic' },
   { rx: /(ఆందోళన|టెన్షన్|andolana|tension|kangaruga|కంగారు)/i, add: 'anxiety worry stress dread overwhelm' },
   { rx: /(బాధ|బాధగా|దుఃఖం|badha|badhaga|dukham|edupu|ఏడుపు)/i, add: 'sadness grief sorrow heartbreak weeping' },
@@ -124,8 +130,63 @@ const COLLOQUIAL_EXPANSIONS = [
 ];
 
 /**
- * Layer 0: High-precision Crisis Pre-Scanner (runs BEFORE normal BM25 ranking)
+ * Context-aware personal mirrors: short, natural first sentences that prove the AI listened!
  */
+const PERSONAL_MIRRORS = [
+  { rx: /\b(exam|exams|test|gate|upsc|study|studying|marks|grade|gpa)\b|(పరీక్ష|చదువు|pareeksha|chaduvu)/i,
+    en: ["Exam pressure can make your whole mind race.", "Studying hard while worrying about results is exhausting."],
+    te: "పరీక్షల ఒత్తిడి మనసును చాలా కంగారు పెడుతుంది. ఒక్క క్షణం నెమ్మదిగా ఊపిరి తీసుకోండి." },
+  { rx: /\b(tomorrow|future|next week|what if)\b/i,
+    en: ["Waiting for tomorrow can feel so heavy when your mind keeps jumping ahead.", "The 'what ifs' about what's coming next can really wear you down."],
+    te: "రేపు ఏమవుతుందో అన్న ఆలోచన మనసును చాలా అలసిపోయేలా చేస్తుంది." },
+  { rx: /\b(can'?t sleep|insomnia|3\s*am|awake|nightmare|night)\b|(నిద్ర|nidra)/i,
+    en: ["Everything feels louder and heavier when you can't sleep at night.", "Restless nights are really hard — your mind just won't switch off."],
+    te: "రాత్రి నిద్ర పట్టనప్పుడు ఆలోచనలు ఇంకా ఎక్కువగా బాధిస్తాయి." },
+  { rx: /\b(lonely|all alone|no friends|nobody cares|invisible|left out)\b|(ఒంటరి|ontari)/i,
+    en: ["Feeling unseen or alone in a room really hurts.", "That quiet ache of loneliness is a heavy thing to carry."],
+    te: "ఒంటరిగా అనిపించడం మనసుకు చాలా బాధ కలిగిస్తుంది. కానీ దేవుడు మిమ్మల్ని చూస్తున్నారు." },
+  { rx: /\b(died|passed away|funeral|lost my|bereaved|grief|mourning)\b/i,
+    en: ["I am so deeply sorry for your loss. You don't have to be strong right now.", "Grief hurts in a way words can barely touch. It's okay to just sit and cry."],
+    te: "మీ బాధను మాటల్లో చెప్పలేము. ఈ సమయంలో మీరు కన్నీళ్లు పెట్టుకోవడం తప్పు కాదు." },
+  { rx: /\b(angry|furious|mad at|rage|irritat|annoyed)\b|(కోపం|kopam|chiraku)/i,
+    en: ["I can hear how stirred up and frustrated you are right now.", "When something feels unfair or keeps poking at you, anger rises fast."],
+    te: "మీ మనసులో ఎంత కోపం, చిరాకు ఉందో అర్థమవుతోంది. కాసేపు నెమ్మదిగా ఆలోచిద్దాం." },
+  { rx: /\b(tired|exhausted|drained|burned out|burnt out|weary)\b|(అలసట|alasi|alasata)/i,
+    en: ["You sound genuinely worn out. You're allowed to pause and breathe.", "Carrying so much for so long really drains your tank."],
+    te: "మీరు చాలా అలసిపోయినట్లు అనిపిస్తోంది. కాసేపు విశ్రాంతి తీసుకోవడం చాలా అవసరం." },
+  { rx: /\b(prayers? feel empty|god feels? far|god is silent|spiritually dry|distant from god)\b|(దేవుడు దూరంగా)/i,
+    en: ["When you pray and the room just feels quiet, it can really shake you.", "Dry seasons feel lonely, even when you truly want to be close to God."],
+    te: "ప్రార్థన చేస్తున్నా దేవుడు దూరంగా ఉన్నట్లు అనిపించడం చాలా కష్టంగా ఉంటుంది." },
+  { rx: /\b(scroll|instagram|reels|tiktok|phone|screen)\b/i,
+    en: ["It's so easy to fall into endless scrolling and end up feeling even emptier.", "Phones are built to pull our attention away — noticing it is already a great step."],
+    te: "ఫోన్ స్క్రోలింగ్‌లో సమయం పోయి మనసు ఖాళీగా అనిపించడం ఈ రోజుల్లో చాలా సహజం." },
+  { rx: /\b(money|debt|bills|rent|job|laid off|unemployed|broke)\b|(అప్పు|డబ్బు|appu|dabbu)/i,
+    en: ["Money stress sits in the back of your mind all day — that's a real weight.", "Worrying about provision and bills is deeply stressful."],
+    te: "ఆర్థిక ఇబ్బందులు మనసును రోజంతా ఆందోళనకు గురిచేస్తాయి." },
+  { rx: /\b(guilt|guilty|sin|messed up|ashamed|shame|relaps)\b|(తప్పు|పాపం|సిగ్గు|siggu|papam)/i,
+    en: ["Thank you for being honest about that. Carrying guilt in secret is exhausting.", "It takes courage to bring this into the light instead of hiding."],
+    te: "మనసులోని భారాన్ని నిజాయితీగా చెప్పడం ధైర్యమైన పని. దేవుని కృప ఎప్పుడూ సిద్ధంగా ఉంది." },
+  { rx: /\b(happy|joy|thankful|grateful|blessed|excited|good news)\b|(ఆనందం|సంతోషం|anandam|santhosham)/i,
+    en: ["That is wonderful to hear! It's so good to pause and enjoy this moment.", "I'm smiling with you — moments like this are worth thanking God for."],
+    te: "ఈ సంతోషాన్ని వినడానికి చాలా బాగుంది! ఈ క్షణాన్ని కృతజ్ఞతతో ఆస్వాదించండి." }
+];
+
+/**
+ * Verse-level situational boosts so we pick the SINGLE BEST verse first!
+ */
+const VERSE_PREFERENCE_HINTS = [
+  { rx: /\b(sleep|night|insomnia|3\s*am|bed|restless)\b|(నిద్ర|nidra)/i, books: ['PSA:4:8', 'PSA:121:3', 'PSA:127:2', 'PRO:3:24'] },
+  { rx: /\b(exam|study|school|grade|test|work|wisdom)\b|(పరీక్ష|చదువు)/i, books: ['PHP:4:6', 'JAS:1:5', 'COL:3:23', 'PSA:55:22'] },
+  { rx: /\b(afraid|scared|fear|dread|panic)\b|(భయం|bhayam)/i, books: ['ISA:41:10', 'PSA:56:3', 'PSA:34:4', 'PSA:27:1'] },
+  { rx: /\b(worry|anxious|stress|tomorrow|overthink)\b|(ఆందోళన|టెన్షన్)/i, books: ['1PE:5:7', 'PHP:4:5', 'PSA:55:22', 'MAT:6:34'] },
+  { rx: /\b(sad|cry|broken|grief|died|hurt|heartbreak)\b|(బాధ|దుఃఖం|ఏడుపు)/i, books: ['PSA:34:18', 'JHN:11:35', 'PSA:147:3', 'MAT:5:4'] },
+  { rx: /\b(tired|exhausted|weary|burnout|rest)\b|(అలసట|alasi)/i, books: ['MAT:11:28', 'ISA:40:28', 'ISA:40:29', 'PSA:23:2'] },
+  { rx: /\b(alone|lonely|invisible|nobody)\b|(ఒంటరి|ontari)/i, books: ['PSA:139:1', 'GEN:16:13', 'PSA:25:16', 'JHN:14:18'] },
+  { rx: /\b(guilt|sin|forgive|shame|relaps)\b|(పాపం|తప్పు|సిగ్గు)/i, books: ['1JN:1:8', 'ROM:8:1', 'PSA:103:12', 'PSA:34:5'] },
+  { rx: /\b(angry|mad|rage|bitter|resent)\b|(కోపం|kopam)/i, books: ['JAS:1:19', 'EPH:4:26', 'PRO:15:1', 'PRO:14:29'] },
+  { rx: /\b(happy|joy|grateful|thankful)\b|(ఆనందం|సంతోషం)/i, books: ['PSA:16:11', 'NEH:8:10', '1TH:5:18', 'PSA:100:4'] }
+];
+
 const ACUTE_CRISIS_RULES = [
   {
     entryId: 280,
@@ -210,79 +271,148 @@ const CRISIS_FLAG_TIER = {
 
 const CRISIS_CARE_CARDS = {
   urgent_safety: {
-    title: 'You Are Not Alone — Please Reach Out to a Real Person Right Now',
-    lead: 'What you are carrying right now is too heavy to hold by yourself, and an AI is never a substitute for real human care. Please contact someone who can sit with you or help keep you safe today—a trusted friend, family member, pastor, or crisis responder.',
+    title: 'Please Don’t Carry This Alone Tonight',
+    shortLines: [
+      'I’m really glad you spoke up. What you’re feeling right now is heavy, and you matter deeply.',
+      'Please reach out to a real person right now — a friend, family member, pastor, or one of the free helplines below.'
+    ],
     helplines: [
-      { region: 'India (24/7 Free)', label: 'Tele-MANAS Mental Health', contact: '14416 or 1800-891-4416' },
-      { region: 'India (24/7)', label: 'KIRAN Helpline / Emergency', contact: '1800-599-0019 • Emergency: 112' },
-      { region: 'US & Canada', label: 'Suicide & Crisis Lifeline', contact: 'Call or Text 988' },
-      { region: 'Global', label: 'Find Local Helplines', contact: 'findahelpline.com' }
+      { region: 'India (24/7 Free)', label: 'Tele-MANAS', contact: '14416 or 1800-891-4416' },
+      { region: 'India', label: 'KIRAN / Emergency', contact: '1800-599-0019 • Emergency: 112' },
+      { region: 'US / Canada', label: 'Crisis Lifeline', contact: 'Call or Text 988' },
+      { region: 'Global', label: 'Local Support', contact: 'findahelpline.com' }
     ]
   },
   abuse_safety: {
-    title: 'Your Safety Comes First — Abuse Is Never God’s Will',
-    lead: 'Scripture never asks anyone to stay in danger, submit to violence, or hide abuse to protect a reputation. Please prioritize your physical safety and speak with a trusted advocate, counselor, or civil authority.',
+    title: 'Your Safety Comes First',
+    shortLines: [
+      'Abuse is never God’s will, and Scripture never asks you to stay in danger.',
+      'Please put your physical safety first and talk to a trusted advocate, counselor, or helpline.'
+    ],
     helplines: [
       { region: 'India', label: 'Emergency / Women / Childline', contact: 'Police: 112 • Women: 181 • Childline: 1098' },
-      { region: 'US', label: 'National Domestic Violence Hotline', contact: '1-800-799-7233 (SAFE)' },
-      { region: 'Global', label: 'Safety & Support Directory', contact: 'findahelpline.com' }
+      { region: 'US', label: 'Domestic Violence Hotline', contact: '1-800-799-7233' },
+      { region: 'Global', label: 'Safety Directory', contact: 'findahelpline.com' }
     ]
   },
   clinical_care: {
-    title: 'Compassionate Pastoral + Clinical Care Together',
-    lead: 'Faith and professional medical or therapeutic care are not opposites—God often works through skilled doctors, therapists, and safe church community. You do not have to fight this by willpower alone.',
+    title: 'Faith + Real Human Support Together',
+    shortLines: [
+      'This isn’t something you have to push through by willpower alone.',
+      'Talking with a doctor, counselor, or safe pastor alongside prayer is a wise, faithful step.'
+    ],
     helplines: [
-      { region: 'India', label: 'Tele-MANAS (Free 24/7)', contact: '14416' },
-      { region: 'Next Step', label: 'Recommended Support', contact: 'Licensed therapist / physician + safe pastor' }
+      { region: 'India (24/7 Free)', label: 'Tele-MANAS', contact: '14416' },
+      { region: 'Support', label: 'Next Step', contact: 'Licensed counselor / doctor + trusted pastor' }
     ]
   },
   grief_crisis: {
-    title: 'Sitting Gently With Deep Sorrow',
-    lead: 'Some losses shatter words. Please do not feel pressured to rush past grief or force a smile—invite a safe friend, family member, or pastor to sit with you and share practical burdens.',
+    title: 'You Don’t Have to Rush Through This Grief',
+    shortLines: [
+      'Some pain is too deep for quick answers.',
+      'Let someone safe sit with you today — you don’t have to carry this sorrow alone.'
+    ],
     helplines: [
-      { region: 'Support', label: 'Community & Care', contact: 'Reach out to a trusted pastor, grief counselor, or close friend' }
+      { region: 'Care', label: 'Community Support', contact: 'Reach out to a close friend, pastor, or grief counselor' }
     ]
   },
   persecution_legal: {
-    title: 'Solidarity, Wise Safety & Legal Advocacy',
-    lead: 'God sees every injustice and never calls believers to endure unlawful harm without wise counsel, legal aid, and the tangible solidarity of the wider church.',
+    title: 'Stand Safe & Seek Wise Help',
+    shortLines: [
+      'God sees every injustice you are facing.',
+      'Please connect with trusted church elders and legal advocates who can stand beside you.'
+    ],
     helplines: [
-      { region: 'Action', label: 'Practical Help', contact: 'Contact trusted church elders, legal aid advocates, and safe community' }
+      { region: 'Action', label: 'Wise Help', contact: 'Trusted church leadership & legal aid advocates' }
     ]
   }
 };
 
-// Domain-tailored warm empathy openers (pastoral rule: acknowledge feeling BEFORE quoting Scripture)
-const DOMAIN_EMPATHY = {
-  1: (name) => `It is a genuine gift to pause and notice ${name.toLowerCase()}. Savoring goodness with gratitude anchors your heart in God's presence.`,
-  2: (name) => `Navigating ${name.toLowerCase()} touches the deepest places of how we relate to God and the people around us.`,
-  3: (name) => `I hear the heaviness in what you shared around ${name.toLowerCase()}. You don't have to rush past this pain or put on a brave face—God welcomes raw, honest lament.`,
-  4: (name) => `Carrying ${name.toLowerCase()} can feel exhausting in both mind and body. Let's take a slow breath together—God meets you with steadiness before asking anything of you.`,
-  5: (name) => `Your longing to walk faithfully in ${name.toLowerCase()} is deeply meaningful. Spiritual growth happens step by step in grace, not by frantic performance.`,
-  6: (name) => `Walking through ${name.toLowerCase()} can feel disorienting and lonely, especially when you want to feel close to God. Wrestling honestly is not the same as walking away.`,
-  7: (name) => `Thank you for being honest about ${name.toLowerCase()}. Bringing real struggles into the light is where grace begins to break secrecy and shame.`,
-  8: (name) => `Matters of ${name.toLowerCase()} carry deep hopes, vulnerabilities, and covenant weight. God cares deeply about both your heart and your relationships.`,
-  9: (name) => `Walking through ${name.toLowerCase()} in family life can stretch your strength and patience to the limit. You are seen in the hidden, daily weight of this season.`,
-  10: (name) => `Facing ${name.toLowerCase()} affects the whole person—body, mind, and spirit. Scripture treats physical and emotional frailty with deep tenderness, never shaming you for being finite.`,
-  11: (name) => `Pressure around ${name.toLowerCase()} weighs heavily on everyday peace and identity. Your worth before God is never measured by a paycheck, title, or exam score.`,
-  12: (name) => `Navigating ${name.toLowerCase()} can be especially painful because community is meant to be a place of refuge. Christ Himself remains the faithful Shepherd even when people fail.`,
-  13: (name) => `Living faithfully amid ${name.toLowerCase()} is one of the defining struggles of our modern world. Noticing the pull is already a wise first step toward reclaiming peace.`,
-  14: (name) => `Facing ${name.toLowerCase()} raises hard, real-world questions of courage, justice, and belonging. God stands closely with the vulnerable and calls His people to steadfast love and truth.`
+const DOMAIN_SHORT_OPENERS = {
+  1: (n) => `It’s wonderful to pause and soak in ${n.toLowerCase()}.`,
+  2: (n) => `${n} touches some of the deepest parts of how we love and connect.`,
+  3: (n) => `I’m sorry you’re feeling this heaviness around ${n.toLowerCase()}. You don’t have to hide it here.`,
+  4: (n) => `I hear you — ${n.toLowerCase()} can feel really intense. Take one slow breath.`,
+  5: (n) => `Your desire to grow in ${n.toLowerCase()} is a beautiful thing.`,
+  6: (n) => `Walking through ${n.toLowerCase()} can feel lonely and confusing, even when you love God.`,
+  7: (n) => `Thank you for being real about ${n.toLowerCase()}. Honesty is always where healing starts.`,
+  8: (n) => `Navigating ${n.toLowerCase()} carries real tenderness and weight.`,
+  9: (n) => `Family seasons like ${n.toLowerCase()} can stretch your heart and patience thin.`,
+  10: (n) => `Dealing with ${n.toLowerCase()} affects both body and soul. Be gentle with yourself today.`,
+  11: (n) => `Stress around ${n.toLowerCase()} can weigh on your mind all day long.`,
+  12: (n) => `Hurts or struggles around ${n.toLowerCase()} cut deep, because community should feel safe.`,
+  13: (n) => `Noticing how ${n.toLowerCase()} is affecting your peace is already a really wise step.`,
+  14: (n) => `Facing ${n.toLowerCase()} takes real courage and steadiness.`
 };
 
-// Entries representing fresh/acute grief where Rom 8:28 must NOT be pushed prematurely
 const FRESH_GRIEF_IDS = new Set([58, 59, 60, 61, 241, 294, 295, 296]);
 
 function overlapsPassage(parsedA, parsedB) {
   if (!parsedA || !parsedB || parsedA.usfm !== parsedB.usfm) return false;
   for (const sa of parsedA.segments) {
     for (const sb of parsedB.segments) {
-      if (sa.chapter === sb.chapter && !(sa.end < sb.start || sa.start > sb.end)) {
-        return true;
-      }
+      if (sa.chapter === sb.chapter && !(sa.end < sb.start || sa.start > sb.end)) return true;
     }
   }
   return false;
+}
+
+/**
+ * Converts counselor-imperative notes from emotions_kb.json into warm, direct-to-user small sentences.
+ * Silently filters out meta-instructions meant only for pastors (e.g. "Never say X to counselees").
+ */
+function humanizeCounsel(rawCounsel) {
+  if (!rawCounsel) return [];
+  const clauses = rawCounsel
+    .split(/\s*;\s*/)
+    .map(s => s.trim().replace(/\.$/, ''))
+    .filter(Boolean);
+
+  const friendly = [];
+  for (let c of clauses) {
+    // Skip internal counselor-only negative instructions so we obey them silently
+    if (/^(never say|do not argue|avoid shaming|avoid rushing|avoid mislabeling|stop minimizing|refuse cruel|never label|never pressure|never bypass|never weaponize|never quote|never banish|never blame|never do joint|never romanticize|reject "|dismantle church|repudiate|require |report immediately|mobilize |provide |organize |train congregations|plan healthy|build plural|execute discipline)/i.test(c)) {
+      continue;
+    }
+
+    // Rewrite common pastoral imperatives into warm direct conversation
+    c = c
+      .replace(/^Remind (?:counselees|believers|students and pastors|Christian employers|the sleepless|parents|teens)\s+(?:that\s+)?/i, 'Remember that ')
+      .replace(/^Assure (?:sufferers|believers|maturing believers|families|parents)\s+that\s+/i, 'Please know that ')
+      .replace(/^Reassure (?:believers|families|parents|maturing believers|clearly:?\s*)/i, 'Take heart: ')
+      .replace(/^Teach\s+([^ ]+)\s+as\s+/i, 'Think of $1 as ')
+      .replace(/^Explain\s+([^ ]+)\s+as\s+/i, 'In Scripture, $1 means ')
+      .replace(/^Frame\s+(.+?)\s+as\s+/i, 'It helps to see $1 as ')
+      .replace(/^Define\s+(.+?)\s+as\s+/i, 'True $1 is ')
+      .replace(/^Clarify\s+(?:that\s+)?/i, 'Remember that ')
+      .replace(/^Notice\s+/i, 'Notice how ')
+      .replace(/^Note\s+/i, 'It helps to remember that ')
+      .replace(/^Anchor\s+/i, 'Try anchoring ')
+      .replace(/^Root\s+/i, 'Let your ')
+      .replace(/^Ground\s+/i, 'Keep your ')
+      .replace(/^Invite\s+savoring\s+/i, 'Give yourself permission to enjoy ')
+      .replace(/^Sit quietly and weep first/i, 'It is okay to sit quietly and let the tears come')
+      .replace(/^Calm the body first\s*\(([^)]+)\)/i, 'Start by calming your body ($1)')
+      .replace(/^Begin with God's nearness and care before giving commands/i, 'Start by resting in God’s nearness before trying to fix everything')
+      .replace(/^Distinguish\s+(.+?)\s+from\s+(.+)/i, 'There is a big difference between $1 and $2')
+      .replace(/^Validate\s+(.+)/i, 'What you feel is real — $1')
+      .replace(/^Honor\s+(.+)/i, 'Give yourself grace to honor $1')
+      .replace(/^Celebrate\s+(.+)/i, 'Take a moment to celebrate $1')
+      .replace(/^Separate\s+(.+?)\s+from\s+(.+)/i, 'Keep $1 separate from $2')
+      .replace(/^Shift focus from\s+/i, 'Try shifting your eyes from ')
+      .replace(/^Pause to\s+/i, 'Take a quiet moment to ')
+      .replace(/\bcounselees\b/gi, 'you')
+      .replace(/\bsufferers\b/gi, 'you')
+      .replace(/\bthe sufferer's\b/gi, 'your')
+      .replace(/\bbelievers\b/gi, 'we');
+
+    // Clean capitalization & period
+    c = c.charAt(0).toUpperCase() + c.slice(1);
+    if (!/[.!?]$/.test(c)) c += '.';
+    friendly.push(c);
+  }
+
+  return friendly.slice(0, 2);
 }
 
 export class PastoralAIEngine {
@@ -295,12 +425,10 @@ export class PastoralAIEngine {
     }));
     this.lexicon = (lexiconBridge || []).map(item => {
       const ids = [];
-      const rangeMatches = item.mapped.matchAll(/#(\d+)\s*[–-]\s*#(\d+)/g);
-      for (const m of rangeMatches) {
+      for (const m of item.mapped.matchAll(/#(\d+)\s*[–-]\s*#(\d+)/g)) {
         for (let i = Number(m[1]); i <= Number(m[2]); i++) ids.push(i);
       }
-      const singleMatches = item.mapped.matchAll(/#(\d+)/g);
-      for (const m of singleMatches) {
+      for (const m of item.mapped.matchAll(/#(\d+)/g)) {
         const id = Number(m[1]);
         if (!ids.includes(id)) ids.push(id);
       }
@@ -314,11 +442,32 @@ export class PastoralAIEngine {
     this.crosswalk = crosswalk;
     this.bibleProvider = bibleProvider;
 
-    // Optional Layer 2 semantic embedder hook (e.g. Xenova/all-MiniLM-L6-v2 in Jonathan)
+    // Short-term conversation memory for natural multi-turn dialogue
+    this.session = {
+      currentEntry: null,
+      orderedRefs: [],
+      nextVerseIdx: 0,
+      lastUserInput: '',
+      lastCrisisTier: null,
+      lastMisusedGuardrails: [],
+      turnCount: 0
+    };
+
     this._embedFn = null;
     this._entryVectors = null;
-
     this._buildIndex();
+  }
+
+  resetSession() {
+    this.session = {
+      currentEntry: null,
+      orderedRefs: [],
+      nextVerseIdx: 0,
+      lastUserInput: '',
+      lastCrisisTier: null,
+      lastMisusedGuardrails: [],
+      turnCount: 0
+    };
   }
 
   _buildIndex() {
@@ -365,10 +514,6 @@ export class PastoralAIEngine {
     }
   }
 
-  /**
-   * Optional Layer 2 Upgrade: Wire Xenova/all-MiniLM-L6-v2 (or any async text->Float32Array embedder).
-   * Once attached, retrieve() blends 55% semantic cosine + 45% BM25 automatically.
-   */
   async attachEmbedder(embedFn, precomputedVectors = null) {
     this._embedFn = embedFn;
     if (precomputedVectors && precomputedVectors.length === this.kb.length) {
@@ -402,23 +547,61 @@ export class PastoralAIEngine {
   }
 
   /**
-   * Layer 0.5: Detect if user directly mentions one of the 14 audited misused verses
+   * Detect small talk & multi-turn conversational commands BEFORE searching the 400 topics.
    */
+  _detectConversationalIntent(trimmed) {
+    const low = trimmed.toLowerCase().replace(/[!?.।]+$/g, '').trim();
+
+    // 1. Greetings
+    if (/^(hi|hey|hello|hii+|heyy+|good morning|good afternoon|good evening|gm|shalom|grace and peace|namaskaram|namaste|హాయ్|హలో|నమస్కారం|శుభోదయం|వందనాలు)$/.test(low)) {
+      return { kind: 'greeting' };
+    }
+    // 2. How are you / Who are you
+    if (/^(how are you|how r u|how'?s it going|what'?s up|sup|ela unnav|ela unnaru|ఎలా ఉన్నావు|ఎలా ఉన్నారు|who are you|what can you do)$/.test(low)) {
+      return { kind: 'checkin' };
+    }
+    // 3. Thanks / Amen / Positive closure
+    if (/^(thanks|thank you|thank u|thx|ty|amen|that helped|feeling better|feel better|god bless|dhanyavadalu|ధన్యవాదాలు|ఆమెన్|చాలా బాగుంది|bagundi)$/.test(low)) {
+      return { kind: 'thanks' };
+    }
+    // 4. Goodbye
+    if (/^(bye|goodbye|good night|goodnight|gn|see you|take care|వెళ్తున్నా|శుభరాత్రి)$/.test(low)) {
+      return { kind: 'bye' };
+    }
+    // 5. Follow-up: Another verse
+    if (this.session.currentEntry && /^(another|another verse|one more|more|next|next verse|give me another|another one|more verses|ఇంకో వాక్యం|మరొక వాక్యం|inko vakyam)$/.test(low)) {
+      return { kind: 'another_verse' };
+    }
+    // 6. Follow-up: Pray with me
+    if (/^(pray|pray for me|pray with me|say a prayer|short prayer|prayer please|ప్రార్థన|ప్రార్థన చెయ్యి|prarthana|prarthana chey)$/.test(low)) {
+      return { kind: 'prayer_request' };
+    }
+    // 7. Follow-up: Explain / Context / Counsel
+    if (this.session.currentEntry && /^(explain|explain more|tell me more|why|why this verse|context|meaning|counsel|advice|వివరించు|vivarinchu)$/.test(low)) {
+      return { kind: 'explain_more' };
+    }
+    // 8. Follow-up: Repeat in Telugu
+    if (this.session.currentEntry && /^(in telugu|telugu|telugu lo|telugu lo cheppu|తెలుగులో|తెలుగులో చెప్పు)$/.test(low)) {
+      return { kind: 'repeat_telugu' };
+    }
+    // 9. Very vague / short check-in ("not good", "bad day", "idk", "hmm")
+    if (/^(not good|bad day|rough day|not okay|i'?m not okay|idk|i don'?t know|nothing|hmm+|ugh|sigh|heavy|బాగోలేదు|ఏమీ లేదు|emi ledu|bagoledhu)$/.test(low)) {
+      return { kind: 'vague_heavy' };
+    }
+    return null;
+  }
+
   detectMisusedVerseQuery(input) {
     const lower = input.toLowerCase();
     const hits = [];
-    // Direct reference scan in input text
     const refCandidates = input.match(/\b(?:[1-3]\s+)?(?:gen|exod|lev|num|deut|josh|judg|ruth|sam|kgs|chr|chronicles|ezra|neh|esth|job|ps|psalm|psalms|prov|proverbs|eccl|song|isa|isaiah|jer|jeremiah|lam|ezek|dan|hos|joel|amos|obad|jon|mic|nah|hab|zeph|hag|zech|mal|matt|matthew|mk|mark|lk|luke|jn|john|acts|rom|romans|cor|corinthians|gal|eph|ephesians|phil|philippians|col|thess|tim|tit|phlm|heb|jas|james|pet|jude|rev)\.?\s+\d+(?::\d+(?:[–-]\d+)?)?/gi) || [];
     for (const rawRef of refCandidates) {
       const parsed = parseReference(rawRef);
       if (!parsed) continue;
       for (const m of this.misused) {
-        if (overlapsPassage(parsed, m.parsed) && !hits.includes(m)) {
-          hits.push(m);
-        }
+        if (overlapsPassage(parsed, m.parsed) && !hits.includes(m)) hits.push(m);
       }
     }
-    // Common misapplication phrasing triggers
     if (!hits.length) {
       if (/more than (?:i|you|we) can handle|more suffering than/i.test(lower)) {
         const m = this.misused.find(x => x.passage.includes('1 Corinthians 10:13'));
@@ -434,9 +617,6 @@ export class PastoralAIEngine {
     return hits;
   }
 
-  /**
-   * Layer 0.5: Detect if user asks about a Hebrew/Greek/Puritan/KJV term from lexicon_bridge.json
-   */
   detectLexiconQuery(input) {
     const lower = input.toLowerCase();
     const asksMeaning = /\b(what (?:does|is)|meaning of|define|hebrew|greek|word study|term)\b/i.test(lower) || input.trim().split(/\s+/).length <= 3;
@@ -454,10 +634,6 @@ export class PastoralAIEngine {
     return hits;
   }
 
-  /**
-   * Rank all 400 entries using Layer 1 (BM25 + phrase boost + trigram fallback)
-   * and optional Layer 2 (MiniLM cosine similarity).
-   */
   async rankEntries(userInput, topK = 5) {
     const expanded = this._expandQuery(userInput);
     const qTokens = [...new Set(tokenize(expanded))];
@@ -467,11 +643,7 @@ export class PastoralAIEngine {
 
     let qVec = null;
     if (this._embedFn && this._entryVectors) {
-      try {
-        qVec = await this._embedFn(userInput);
-      } catch {
-        qVec = null;
-      }
+      try { qVec = await this._embedFn(userInput); } catch { qVec = null; }
     }
 
     const k1 = 1.4, b = 0.65;
@@ -491,12 +663,10 @@ export class PastoralAIEngine {
         score += idf * ((f * (k1 + 1)) / (f + k1 * (1 - b + b * (dl / this.avgdl))));
       }
 
-      // Exact title match boost
       const nameLower = e.name.toLowerCase();
       if (qLower === nameLower) score += 25;
-      else if (qLower.includes(nameLower) || nameLower.includes(qLower) && qLower.length >= 4) score += 12;
+      else if (qLower.includes(nameLower) || (nameLower.includes(qLower) && qLower.length >= 4)) score += 12;
 
-      // Multi-word keyword phrase boost
       const kws = (e.search_keywords || '').split(',').map(k => k.trim().toLowerCase()).filter(Boolean);
       for (const kw of kws) {
         if (kw.length > 3 && (qLower.includes(kw) || expLower.includes(kw))) {
@@ -504,7 +674,6 @@ export class PastoralAIEngine {
         }
       }
 
-      // Small trigram fuzzy assist for typos (e.g. "scrupulosty", "anxity")
       const fuzzy = jaccard(qTrigrams, this.docTrigrams[i]);
       if (fuzzy > 0.14) score += fuzzy * 8.0;
 
@@ -529,203 +698,422 @@ export class PastoralAIEngine {
   }
 
   /**
-   * Main entry point: takes user message and returns a complete structured pastoral response.
+   * Smartly orders candidate verses for an entry so index 0 is the SINGLE BEST verse
+   * for what the user just wrote (concise, directly relevant, avoiding misused traps).
+   */
+  _rankVersesForUser(entry, userInput, isFreshGrief) {
+    const candidates = [];
+    const seen = new Set();
+
+    // Determine preferred verse keys based on user message
+    const preferredKeys = new Set();
+    for (const hint of VERSE_PREFERENCE_HINTS) {
+      if (hint.rx.test(userInput)) {
+        for (const k of hint.books) preferredKeys.add(k);
+      }
+    }
+
+    let orderIdx = 0;
+    for (const link of (entry.scripture_links || [])) {
+      for (const parsed of splitReferences(link.verses)) {
+        if (seen.has(parsed.clean)) continue;
+        // Guardrail: Never serve Rom 8:28 in fresh acute grief
+        if (isFreshGrief && parsed.usfm === 'ROM' && parsed.segments.some(s => s.chapter === 8 && s.start <= 28 && s.end >= 28)) {
+          continue;
+        }
+        seen.add(parsed.clean);
+
+        // Estimate verse span length (prefer short 1-3 verse anchors first!)
+        let span = 0;
+        for (const seg of parsed.segments) {
+          span += Math.min(20, Math.max(1, seg.end - seg.start + 1));
+        }
+
+        let score = 10 - orderIdx * 0.35;
+        if (span <= 2) score += 3.0;
+        else if (span <= 4) score += 1.5;
+        else if (span >= 8) score -= 2.5;
+
+        // Slight penalty for negative-example verses like "(neg.)"
+        if (parsed.note && /neg/i.test(parsed.note)) score -= 5.0;
+
+        // Boost if verse matches user's concrete situation hints
+        const firstSeg = parsed.segments[0];
+        if (firstSeg) {
+          const vKey = `${parsed.usfm}:${firstSeg.chapter}:${firstSeg.start}`;
+          if (preferredKeys.has(vKey)) score += 7.0;
+        }
+
+        candidates.push({ parsed, link, score });
+        orderIdx++;
+      }
+    }
+
+    candidates.sort((a, b) => b.score - a.score);
+    return candidates;
+  }
+
+  /**
+   * Builds warm, short conversational opener tailored to the user's message.
+   */
+  _buildPersonalOpener(entry, userInput, wantTeTone) {
+    for (const m of PERSONAL_MIRRORS) {
+      if (m.rx.test(userInput)) {
+        return wantTeTone ? m.te : pick(m.en);
+      }
+    }
+    const fn = DOMAIN_SHORT_OPENERS[entry.domain];
+    return fn ? fn(entry.name) : `Thank you for sharing about ${entry.name.toLowerCase()}.`;
+  }
+
+  _buildShortPrayer(entry, crisisTier, wantTeTone) {
+    if (wantTeTone) {
+      if (crisisTier === 'urgent_safety') {
+        return 'ప్రభువా, నా బలం అయిపోయిన ఈ క్షణంలో నన్ను పట్టుకోండి. ఈరోజే ఒక నమ్మకమైన వ్యక్తితో మాట్లాడే ధైర్యం నాకు ఇవ్వండి. ఆమెన్.';
+      }
+      return 'ప్రభువా, నా మనసులో ఉన్న భారమంతా మీకు తెలుసు. ఈరోజు నాకు మీ సమాధానాన్ని, బలాన్ని దయచేయండి. ఆమెన్.';
+    }
+    if (crisisTier === 'urgent_safety') {
+      return 'Lord, hold me steady right now when my strength is gone. Give me courage to reach out to a safe person today. Amen.';
+    }
+    if (crisisTier === 'abuse_safety') {
+      return 'God of refuge and justice, protect me today, give me clear steps toward safety, and surround me with people who will stand with me. Amen.';
+    }
+    if (!entry) {
+      return 'Lord, meet me right where I am today. Quiet my heart and remind me You are close. Amen.';
+    }
+    if (entry.domain === 1 || entry.domain === 5) {
+      return `Lord, thank You for this gift of ${entry.name.toLowerCase()}. Keep my heart close to You today. Amen.`;
+    }
+    return `Lord, You see everything I'm carrying right now. Quiet my heart with Your truth and walk with me through today. Amen.`;
+  }
+
+  /**
+   * Main conversational responder!
+   * Always returns a list of short, natural `messages` (small chat bubbles)
+   * plus optional `passage` (the 1 best verse), `crisis`, `guardrail`, and `quickReplies`.
    */
   async respond(userInput, options = {}) {
     const {
-      langMode = 'bilingual',     // 'bilingual' | 'en' | 'te'
-      enTranslation = 'BSB',      // 'BSB' | 'WEB' | 'KJV'
-      forceEntryId = null,        // Used when user clicks a disambiguation or topic-browser item
-      showAllVerses = false
+      langMode = 'bilingual',
+      enTranslation = 'BSB',
+      forceEntryId = null
     } = options;
 
     const trimmed = (userInput || '').trim();
+    const userUsedTelugu = isTeluguText(trimmed);
+    const wantTeTone = langMode === 'te' || userUsedTelugu;
+    this.session.turnCount++;
+
     if (!trimmed && !forceEntryId) {
-      return { type: 'empty', message: 'Tell me what is on your heart or ask about a situation, feeling, or Bible verse.' };
+      return {
+        type: 'chat',
+        messages: ['Hey, I’m listening. Tell me what’s on your heart today.'],
+        quickReplies: ['I feel stressed', 'I feel lonely', 'Give me hope']
+      };
     }
 
-    // 1) If user clicked a specific entry directly (disambiguation or topic browser)
+    // 1) Direct entry selection (from disambiguation chip or topic browser)
     if (forceEntryId && this.kbById.has(Number(forceEntryId))) {
       const entry = this.kbById.get(Number(forceEntryId));
-      return await this._composeEntryResponse(entry, {
-        langMode, enTranslation, showAllVerses,
-        crisisTier: entry.crisis_flag ? (CRISIS_FLAG_TIER[entry.crisis_flag] || 'clinical_care') : null,
-        alternatives: [],
-        directMisused: [],
-        isFreshGrief: FRESH_GRIEF_IDS.has(entry.id)
+      return await this._respondWithBestVerse(entry, trimmed || entry.name, {
+        langMode, enTranslation, wantTeTone,
+        crisisTier: entry.crisis_flag ? (CRISIS_FLAG_TIER[entry.crisis_flag] || 'clinical_care') : null
       });
     }
 
-    // 2) LAYER 0: Acute Crisis Pre-Scanner (safety ALWAYS runs first)
+    // 2) Conversational small talk & multi-turn follow-up commands
+    const intent = this._detectConversationalIntent(trimmed);
+    if (intent) {
+      return await this._handleConversationalIntent(intent, { langMode, enTranslation, wantTeTone });
+    }
+
+    // 3) LAYER 0: Acute Crisis Pre-Scanner (safety always wins)
     for (const rule of ACUTE_CRISIS_RULES) {
       if (rule.rx.test(trimmed)) {
         const entry = this.kbById.get(rule.entryId);
         if (entry) {
-          return await this._composeEntryResponse(entry, {
-            langMode, enTranslation, showAllVerses,
+          return await this._respondWithBestVerse(entry, trimmed, {
+            langMode, enTranslation, wantTeTone,
             crisisTier: rule.tier,
-            alternatives: [],
-            directMisused: this.detectMisusedVerseQuery(trimmed),
-            isFreshGrief: FRESH_GRIEF_IDS.has(entry.id)
+            directMisused: this.detectMisusedVerseQuery(trimmed)
           });
         }
       }
     }
 
-    // 3) LAYER 0.5: Direct Misused-Verse Audit Question?
+    // 4) LAYER 0.5: Direct Misused-Verse Question
     const directMisused = this.detectMisusedVerseQuery(trimmed);
-    const asksAboutVerse = directMisused.length > 0 && /\b(mean|context|misuse|really say|promise|guarantee|tell|told|quote|about|\?)\b/i.test(trimmed) || (directMisused.length > 0 && trimmed.split(/\s+/).length <= 5);
-    if (asksAboutVerse) {
-      const versesData = await this._resolveMisusedVerses(directMisused, { langMode, enTranslation });
+    const asksVerse = directMisused.length > 0 && (/\b(mean|context|misuse|really say|promise|guarantee|quote|about|\?)\b/i.test(trimmed) || trimmed.split(/\s+/).length <= 5);
+    if (asksVerse) {
+      const a = directMisused[0];
+      const passage = (this.bibleProvider && a.parsed)
+        ? await this.bibleProvider.getPassage(a.parsed, { langMode, enTranslation, maxVersesPerRef: 4 })
+        : null;
       return {
         type: 'misused_audit',
-        query: trimmed,
-        audits: directMisused,
-        passages: versesData,
-        empathy: 'That is an important verse to read carefully in its real biblical context—many people have been hurt or misled when it is quoted out of context.',
-        nextStep: 'If you are carrying a specific feeling or situation tied to this verse, share what you are walking through and I can point you to passages tailored to it.'
+        messages: [
+          `Good question — ${a.passage} gets misquoted a lot.`,
+          `In its real context: ${a.context}`,
+          `A healthier way to hold onto it: ${a.corrective}`
+        ],
+        passage,
+        guardrail: a,
+        quickReplies: ['Pray with me', 'I’m stressed right now', 'I feel discouraged']
       };
     }
 
-    // 4) LAYER 0.5: Direct Hebrew/Greek/Puritan Lexicon Question?
-    const directLexicon = this.detectLexiconQuery(trimmed);
-    if (directLexicon.length > 0) {
-      const linkedEntries = directLexicon[0].mappedIds
-        .map(id => this.kbById.get(id))
-        .filter(Boolean);
+    // 5) LAYER 0.5: Direct Lexicon Word Study
+    const directLex = this.detectLexiconQuery(trimmed);
+    if (directLex.length > 0) {
+      const item = directLex[0];
+      const linked = item.mappedIds.map(id => this.kbById.get(id)).filter(Boolean);
       return {
         type: 'lexicon',
-        query: trimmed,
-        lexiconItems: directLexicon,
-        linkedEntries,
-        empathy: 'Original biblical and historic pastoral terms often carry richer nuance than a single modern English word.'
+        messages: [
+          `That’s a rich biblical word!`,
+          `${item.term} means: ${item.meaning}.`,
+          linked.length ? `Want a verse from "${linked[0].name}" to go with it?` : `Want to share how that connects to your day?`
+        ],
+        linkedEntries: linked.slice(0, 3).map(e => ({ id: e.id, name: e.name })),
+        quickReplies: linked.length ? [`Topic: ${linked[0].name}`] : ['Give me a verse for peace']
       };
     }
 
-    // 5) LAYER 1 + 2: Rank all 400 entries
+    // 6) LAYER 1 + 2: Search all 400 situations
     const ranked = await this.rankEntries(trimmed, 5);
-
-    // 6) LAYER 3: Honesty Gate (do not fake answers for out-of-scope theology/trivia/off-topic queries)
     const top = ranked[0];
-    const isLikelyGeneralTrivia = /\b(who wrote|how many books|explain the trinity|filioque|predestination|council of nicaea|melchizedek|nephilim|book of enoch|capital of|weather|calculate|code for)\b/i.test(trimmed);
-    if (!top || top.score < 3.5 || (isLikelyGeneralTrivia && top.score < 12)) {
+
+    // 7) LAYER 3: Honest boundary if out-of-scope
+    const isTrivia = /\b(who wrote|how many books|explain the trinity|filioque|predestination|council of nicaea|melchizedek|nephilim|book of enoch|capital of|weather|calculate|code for)\b/i.test(trimmed);
+    if (!top || top.score < 3.5 || (isTrivia && top.score < 12)) {
       return {
         type: 'out_of_scope',
-        query: trimmed,
-        message: 'I want to be honest with you: my database is built specifically around 400 human emotions, life situations, and pastoral care topics—not general Bible trivia, systematic theology debates, or unrelated topics. I would rather tell you plainly than guess.',
-        suggestions: ranked.slice(0, 3).map(r => ({ id: r.entry.id, name: r.entry.name, domain_name: r.entry.domain_name }))
+        messages: [
+          wantTeTone
+            ? 'నిజాయితీగా చెప్పాలంటే, ఆ ప్రశ్న నా డేటాబేస్‌లో లేదు. కానీ మీ మనసులోని భావన లేదా పరిస్థితి చెబితే, దానికి తగిన బైబిల్ వాక్యం ఇవ్వగలను.'
+            : 'I want to be honest — I don’t have a reliable answer for that specific question.',
+          wantTeTone
+            ? 'ఇప్పుడు మీకు ఎలా అనిపిస్తోందో ఒక్క మాటలో చెప్పండి.'
+            : 'My database is built for real feelings and life situations. Tell me what you’re feeling or going through, and I’ll find the right verse for it.'
+        ],
+        suggestions: ranked.slice(0, 3).map(r => ({ id: r.entry.id, name: r.entry.name })),
+        quickReplies: ['I feel anxious', 'I feel tired', 'I’m thankful today']
       };
     }
 
-    // Check if the matched entry carries a crisis_flag
     const crisisTier = top.entry.crisis_flag
       ? (CRISIS_FLAG_TIER[top.entry.crisis_flag] || 'clinical_care')
       : null;
 
-    // Disambiguation check: if #2 is close to #1 (and not an urgent safety crisis)
     const second = ranked[1];
-    const needsDisambiguation =
-      !crisisTier &&
-      second &&
-      second.score / top.score >= 0.82 &&
-      top.score < 22;
+    const closePair = (!crisisTier && second && second.score / top.score >= 0.82 && top.score < 22)
+      ? [top.entry, second.entry]
+      : null;
 
-    const alternatives = ranked.slice(1, 4).map(r => ({
-      id: r.entry.id,
-      name: r.entry.name,
-      domain_name: r.entry.domain_name
-    }));
-
-    return await this._composeEntryResponse(top.entry, {
+    return await this._respondWithBestVerse(top.entry, trimmed, {
       langMode,
       enTranslation,
-      showAllVerses,
+      wantTeTone,
       crisisTier,
-      alternatives,
-      needsDisambiguation,
-      disambiguationPair: needsDisambiguation ? [top.entry, second.entry] : null,
-      directMisused,
-      isFreshGrief: FRESH_GRIEF_IDS.has(top.entry.id) || /\b(fresh grief|just died|funeral|died today|died yesterday)\b/i.test(trimmed),
-      confidence: top.score
+      closePair,
+      directMisused
     });
   }
 
-  async _resolveMisusedVerses(audits, { langMode, enTranslation }) {
-    if (!this.bibleProvider) return [];
-    const out = [];
-    for (const a of audits) {
-      if (!a.parsed) continue;
-      const p = await this.bibleProvider.getPassage(a.parsed, { langMode, enTranslation, maxVersesPerRef: 6 });
-      if (p) out.push(p);
+  async _handleConversationalIntent(intent, { langMode, enTranslation, wantTeTone }) {
+    const hour = new Date().getHours();
+    const timeGreet = hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
+
+    switch (intent.kind) {
+      case 'greeting':
+        return {
+          type: 'chat',
+          messages: wantTeTone
+            ? ['నమస్కారం! మీరు వచ్చినందుకు సంతోషం.', 'ఈరోజు మీ మనసు ఎలా ఉంది? ఏదైనా భారం లేదా ఆనందం ఉంటే చెప్పండి.']
+            : [`${timeGreet}! Glad you're here.`, pick(['How is your heart doing today?', 'What’s on your mind right now?', 'How has your day been feeling so far?'])],
+          quickReplies: ['I’m stressed about tomorrow', 'Feeling peaceful', 'నాకు భయంగా ఉంది', 'Pray with me']
+        };
+
+      case 'checkin':
+        return {
+          type: 'chat',
+          messages: wantTeTone
+            ? ['నేను బాగున్నాను, ధన్యవాదాలు! మీ మనసులోని మాట వినడానికి, సరైన బైబిల్ వాక్యం పంచుకోవడానికి నేను ఎప్పుడూ సిద్ధంగా ఉన్నాను.', 'ఇప్పుడు మీకు ఎలా అనిపిస్తోంది?']
+            : ['I’m doing well, thanks for asking!', 'I’m here to listen, share the right Bible verse for what you’re facing, and pray with you if you want.', 'How are you holding up today?'],
+          quickReplies: ['A bit tired today', 'Need peace', 'I’m grateful']
+        };
+
+      case 'thanks':
+        return {
+          type: 'chat',
+          messages: wantTeTone
+            ? ['అది మీకు శాంతిని ఇచ్చినందుకు చాలా సంతోషం.', 'ఆ వాక్యాన్ని ఈరోజు మీ హృదయంలో ఉంచుకోండి. ఎప్పుడు కావాలన్నా మళ్ళీ మాట్లాడండి.']
+            : [pick(['I’m really glad that helped.', 'That makes me glad to hear.']), 'Hold onto that verse today. I’m right here whenever you want to talk again.'],
+          quickReplies: ['Pray with me', 'Another verse']
+        };
+
+      case 'bye':
+        return {
+          type: 'chat',
+          messages: wantTeTone
+            ? ['దేవుని సమాధానం మీకు తోడుగా ఉండును గాక.', 'ప్రశాంతంగా విశ్రాంతి తీసుకోండి!']
+            : ['Peace be with you.', 'Rest well — God is watching over you.'],
+          quickReplies: ['Give me a night verse']
+        };
+
+      case 'vague_heavy':
+        return {
+          type: 'chat',
+          messages: wantTeTone
+            ? ['ఈరోజు కొంచెం భారంగా ఉన్నట్లు అనిపిస్తోంది.', 'అంతా వివరించాల్సిన అవసరం లేదు — మీ మనసుకు దగ్గరగా ఉన్న ఒక్క మాట చెప్పండి (భయం, బాధ, అలసట, ఒంటరితనం).']
+            : ['Sounds like today has been a bit heavy.', 'You don’t have to explain everything — just give me one word for how you feel right now.'],
+          quickReplies: ['Tired', 'Anxious', 'Sad', 'Lonely', 'Numb']
+        };
+
+      case 'prayer_request': {
+        const prayer = this._buildShortPrayer(this.session.currentEntry, this.session.lastCrisisTier, wantTeTone);
+        return {
+          type: 'prayer',
+          messages: [
+            wantTeTone ? 'ఇదిగో, మీ కోసం ఒక చిన్న ప్రార్థన:' : 'Here is a short prayer you can pray right now:',
+            prayer
+          ],
+          quickReplies: this.session.currentEntry ? ['Another verse', 'Thank you'] : ['Give me a verse for peace']
+        };
+      }
+
+      case 'another_verse': {
+        const { currentEntry, orderedRefs, nextVerseIdx } = this.session;
+        if (!orderedRefs.length) {
+          return {
+            type: 'chat',
+            messages: ['Tell me what’s on your heart first, and I’ll find a verse for it.'],
+            quickReplies: ['I feel anxious', 'I need hope']
+          };
+        }
+        const idx = nextVerseIdx % orderedRefs.length;
+        const item = orderedRefs[idx];
+        this.session.nextVerseIdx = idx + 1;
+
+        const passage = this.bibleProvider
+          ? await this.bibleProvider.getPassage(item.parsed, { langMode, enTranslation, maxVersesPerRef: 5 })
+          : { ref: item.parsed, en: null, te: null };
+
+        const intro = idx === 0
+          ? 'We’ve walked through all the verses for this topic — here’s our anchor verse again:'
+          : pick(['Here is another verse for you to sit with:', 'Let this one encourage you too:', 'Here’s one more passage that speaks to this:']);
+
+        return {
+          type: 'verse_followup',
+          entry: currentEntry,
+          messages: [intro],
+          passage,
+          quickReplies: ['Another verse', 'Pray with me', 'Explain context']
+        };
+      }
+
+      case 'repeat_telugu': {
+        const { currentEntry, orderedRefs, nextVerseIdx } = this.session;
+        const idx = Math.max(0, nextVerseIdx - 1);
+        const item = orderedRefs[idx];
+        const passage = (this.bibleProvider && item)
+          ? await this.bibleProvider.getPassage(item.parsed, { langMode: 'te', enTranslation, maxVersesPerRef: 5 })
+          : null;
+        return {
+          type: 'verse_followup',
+          entry: currentEntry,
+          messages: ['ఇదిగో ఆ వాక్యం తెలుగులో:'],
+          passage,
+          quickReplies: ['ఇంకో వాక్యం', 'ప్రార్థన చెయ్యి']
+        };
+      }
+
+      case 'explain_more': {
+        const entry = this.session.currentEntry;
+        const lines = [];
+        for (const link of (entry.scripture_links || [])) {
+          const clean = humanizeCounsel(link.counsel);
+          lines.push(...clean);
+        }
+        const lex = this.lexicon.find(l => l.mappedIds.includes(entry.id));
+        if (lex) {
+          lines.push(`Word insight — ${lex.term}: ${lex.meaning}.`);
+        }
+        const guard = this.session.lastMisusedGuardrails[0];
+        if (guard) {
+          lines.push(`Context note on ${guard.passage}: ${guard.corrective}`);
+        }
+        return {
+          type: 'explain',
+          entry,
+          messages: lines.length ? lines.slice(0, 3) : [`This passage speaks directly into ${entry.name.toLowerCase()} with God’s steady grace.`],
+          quickReplies: ['Another verse', 'Pray with me', 'Thank you']
+        };
+      }
     }
-    return out;
+    return null;
   }
 
-  async _composeEntryResponse(entry, ctx) {
+  async _respondWithBestVerse(entry, userInput, ctx) {
     const {
       langMode,
       enTranslation,
-      showAllVerses,
-      crisisTier,
-      alternatives = [],
-      needsDisambiguation = false,
-      disambiguationPair = null,
-      directMisused = [],
-      isFreshGrief = false
+      wantTeTone,
+      crisisTier = null,
+      closePair = null,
+      directMisused = []
     } = ctx;
 
-    // Collect all verse references across scripture_links (deduplicated)
-    const allRefs = [];
-    const seenClean = new Set();
-    for (const link of (entry.scripture_links || [])) {
-      for (const parsed of splitReferences(link.verses)) {
-        if (seenClean.has(parsed.clean)) continue;
-        // Pastoral Guardrail #4: Never push Rom 8:28 onto someone fresh in grief
-        if (isFreshGrief && parsed.usfm === 'ROM' && parsed.segments.some(s => s.chapter === 8 && s.start <= 28 && s.end >= 28)) {
-          continue;
-        }
-        seenClean.add(parsed.clean);
-        allRefs.push({ parsed, linkName: link.name });
-      }
-    }
+    const isFreshGrief = FRESH_GRIEF_IDS.has(entry.id) || /\b(fresh grief|just died|funeral|died today|died yesterday)\b/i.test(userInput);
+    const orderedRefs = this._rankVersesForUser(entry, userInput, isFreshGrief);
 
-    // Show 2 primary verses first so we never overwhelm someone in distress (all others expandable)
-    const primaryCount = showAllVerses ? allRefs.length : Math.min(2, allRefs.length);
-    const primaryRefs = allRefs.slice(0, primaryCount);
-    const extraRefs = allRefs.slice(primaryCount);
+    // Pick ONLY THE SINGLE BEST verse first!
+    const bestItem = orderedRefs[0] || null;
+    const passage = (bestItem && this.bibleProvider)
+      ? await this.bibleProvider.getPassage(bestItem.parsed, { langMode, enTranslation, maxVersesPerRef: 5 })
+      : (bestItem ? { ref: bestItem.parsed, en: null, te: null } : null);
 
-    // Fetch real English + Telugu verse texts via BibleProvider (offline-cached in IndexedDB)
-    const primaryPassages = [];
-    if (this.bibleProvider) {
-      const fetched = await Promise.all(
-        primaryRefs.map(item =>
-          this.bibleProvider.getPassage(item.parsed, { langMode, enTranslation, maxVersesPerRef: 6 })
-        )
-      );
-      for (let i = 0; i < fetched.length; i++) {
-        primaryPassages.push(fetched[i] || { ref: primaryRefs[i].parsed, en: null, te: null });
-      }
-    } else {
-      for (const item of primaryRefs) {
-        primaryPassages.push({ ref: item.parsed, en: null, te: null });
-      }
-    }
-
-    // Automatically run the 14 Misused-Verses Guardrail on all linked references
+    // Check 14 misused-verse guardrails on the chosen verse
     const triggeredAudits = [...directMisused];
-    for (const item of allRefs) {
+    if (bestItem) {
       for (const audit of this.misused) {
-        if (overlapsPassage(item.parsed, audit.parsed) && !triggeredAudits.includes(audit)) {
+        if (overlapsPassage(bestItem.parsed, audit.parsed) && !triggeredAudits.includes(audit)) {
           triggeredAudits.push(audit);
         }
       }
     }
 
-    // Find linked Hebrew/Greek/Puritan Lexicon insights for this entry
-    const lexiconMatches = this.lexicon.filter(l => l.mappedIds.includes(entry.id));
+    // Update conversational memory for follow-ups ("another verse", "pray with me", "explain")
+    this.session.currentEntry = entry;
+    this.session.orderedRefs = orderedRefs;
+    this.session.nextVerseIdx = orderedRefs.length > 1 ? 1 : 0;
+    this.session.lastUserInput = userInput;
+    this.session.lastCrisisTier = crisisTier;
+    this.session.lastMisusedGuardrails = triggeredAudits;
 
-    // Find related entries via crosswalk.json
-    const relatedEntries = [];
+    // Craft small, warm conversational sentences
+    const opener = this._buildPersonalOpener(entry, userInput, wantTeTone);
+    const verseIntro = wantTeTone
+      ? 'ఇప్పుడు మీ కోసం ఒక మంచి బైబిల్ వాక్యం:'
+      : pick([
+          'Here is a verse I want you to hold onto right now:',
+          'Read these words slowly:',
+          'Let this verse sit with you for a moment:'
+        ]);
+
+    const humanized = humanizeCounsel(bestItem?.link?.counsel || entry.scripture_links?.[0]?.counsel || '');
+    const shortReflection = humanized[0] || '';
+    const gentleClosing = wantTeTone
+      ? 'ఇంకో వాక్యం కావాలా, లేక కలిసి చిన్న ప్రార్థన చేద్దామా?'
+      : pick([
+          'Want another verse, a short prayer, or to talk a bit more about it?',
+          'How does that verse land with you? I can share another one or pray with you.',
+          'Would you like a short prayer for this, or another verse?'
+        ]);
+
+    // Related chips from crosswalk
+    const related = [];
     if (this.crosswalk?.taxonomy_to_scripture && this.crosswalk?.scripture_to_taxonomy) {
       const sIds = this.crosswalk.taxonomy_to_scripture[String(entry.id)] || [];
       const relIds = new Set();
@@ -734,58 +1122,34 @@ export class PastoralAIEngine {
           if (tid !== entry.id) relIds.add(tid);
         }
       }
-      for (const rid of [...relIds].slice(0, 4)) {
+      for (const rid of [...relIds].slice(0, 2)) {
         const rel = this.kbById.get(rid);
-        if (rel) relatedEntries.push({ id: rel.id, name: rel.name });
+        if (rel) related.push({ id: rel.id, name: rel.name });
       }
     }
 
-    // Build warm empathy line, counsel points, and a short grounded prayer/next step
-    const empathyFn = DOMAIN_EMPATHY[entry.domain] || ((n) => `Thank you for sharing honestly about ${n.toLowerCase()}.`);
-    const empathy = empathyFn(entry.name);
-    const counsels = (entry.scripture_links || []).map(l => ({
-      title: l.name,
-      text: l.counsel
-    }));
-
-    const prayer = this._buildGentlePrayer(entry, crisisTier);
-
     return {
-      type: 'entry',
+      type: 'verse_reply',
       entry,
       crisis: crisisTier ? { tier: crisisTier, flag: entry.crisis_flag, ...CRISIS_CARE_CARDS[crisisTier] } : null,
-      needsDisambiguation,
-      disambiguationPair: disambiguationPair
-        ? disambiguationPair.map(e => ({ id: e.id, name: e.name, domain_name: e.domain_name }))
-        : null,
-      empathy,
-      primaryPassages,
-      extraRefs: extraRefs.map(x => x.parsed),
-      misusedGuardrails: triggeredAudits,
-      counsels,
-      lexiconMatches,
-      prayer,
-      relatedEntries,
-      alternatives
+      opener,
+      verseIntro,
+      passage,
+      remainingCount: Math.max(0, orderedRefs.length - 1),
+      reflection: shortReflection,
+      closing: gentleClosing,
+      guardrail: triggeredAudits[0] || null,
+      disambiguationPair: closePair ? closePair.map(e => ({ id: e.id, name: e.name })) : null,
+      relatedEntries: related,
+      quickReplies: wantTeTone
+        ? ['ఇంకో వాక్యం', 'ప్రార్థన చెయ్యి', 'వివరించు']
+        : ['Another verse', 'Pray with me', 'Explain context', 'తెలుగులో చెప్పు']
     };
   }
 
-  _buildGentlePrayer(entry, crisisTier) {
-    if (crisisTier === 'urgent_safety') {
-      return 'Lord, hold me steady right now when my own strength is gone. Give me the courage to reach out to a safe person today, and remind me I do not have to carry this alone. Amen.';
-    }
-    if (crisisTier === 'abuse_safety') {
-      return 'God of refuge and justice, give me clarity, protection, and wise allies today. Lead me toward genuine safety and surround me with people who will stand with me. Amen.';
-    }
-    if (entry.domain === 1 || entry.domain === 5) {
-      return `Lord, thank You for meeting me in ${entry.name.toLowerCase()}. Keep my heart anchored in Your grace and teach me to share this goodness with others. Amen.`;
-    }
-    return `Lord, You see everything I am carrying around ${entry.name.toLowerCase()}. Meet me with Your nearness today, quiet my heart with Your truth, and show me one small faithful step to take next. Amen.`;
-  }
-
   /**
-   * Built-in Verification Suite: tests 400/400 reachability, 31/31 crisis flags,
-   * 14/14 misused verses, 16/16 lexicon terms, and 100% of all verse references.
+   * Built-in Verification Suite: 400/400 reachability, 31/31 crisis flags,
+   * 14/14 misused verses, 16/16 lexicon terms, and 100% of all 3,094 verse refs.
    */
   async runSelfAudit() {
     let top1 = 0, top3 = 0;
@@ -795,7 +1159,7 @@ export class PastoralAIEngine {
       const ids = ranked.map(r => r.entry.id);
       if (ids[0] === e.id) top1++;
       if (ids.includes(e.id)) top3++;
-      else missedEntries.push({ id: e.id, name: e.name, got: ranked.map(r => r.entry.name) });
+      else missedEntries.push({ id: e.id, name: e.name });
     }
 
     let crisisTotal = 0, crisisMapped = 0;
@@ -824,8 +1188,7 @@ export class PastoralAIEngine {
 
     let lexiconOk = 0;
     for (const l of this.lexicon) {
-      const sampleTerm = l.terms[0];
-      const hits = this.detectLexiconQuery(`What does ${sampleTerm} mean?`);
+      const hits = this.detectLexiconQuery(`What does ${l.terms[0]} mean?`);
       if (hits.some(h => h.term === l.term)) lexiconOk++;
     }
 
@@ -838,7 +1201,6 @@ export class PastoralAIEngine {
       crisisMapped,
       totalRefs,
       failedRefCount: failedRefs.length,
-      failedRefs: failedRefs.slice(0, 10),
       misusedTotal: this.misused.length,
       misusedOk,
       lexiconTotal: this.lexicon.length,
@@ -851,4 +1213,4 @@ export class PastoralAIEngine {
         lexiconOk === this.lexicon.length
     };
   }
-}
+  }
