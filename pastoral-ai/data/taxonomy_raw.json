@@ -1,0 +1,3202 @@
+[
+ {
+  "n": 1,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Joy",
+  "alt": "Gladness, rejoicing, delight, simchah, chara, gaudium, fruit of the Spirit",
+  "kw": "joyful, happy in Christ, inner joy, blessedness, spiritual gladness, mirth"
+ },
+ {
+  "n": 2,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Exultation",
+  "alt": "Exceeding joy, jubilation, agalliasis, triumphal rejoicing, shouting for joy",
+  "kw": "jubilant, ecstatic praise, leaping for joy, celebration, victory, exuberant"
+ },
+ {
+  "n": 3,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Happiness",
+  "alt": "Cheerfulness, well-being, osher, me'ushar, ashrei, eftychia, good spirits",
+  "kw": "happy, smiling, upbeat, bright mood, flourishing, feeling good, blessed"
+ },
+ {
+  "n": 4,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Peace",
+  "alt": "Wholeness, harmony, shalom, pax, rest of soul, absence of inner war",
+  "kw": "peaceful, calm, reconciled, unshaken, inner peace, absence of turmoil"
+ },
+ {
+  "n": 5,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Serenity",
+  "alt": "Tranquility, stillness, calm, equanimity, composure, quietude, galini",
+  "kw": "serene, tranquil, mellow, centered, clear-headed, unruffled, settled"
+ },
+ {
+  "n": 6,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Contentment",
+  "alt": "Satisfaction, sufficiency, fulfillment, quiet enoughness, resting in provision",
+  "kw": "content, satisfied, fulfilled, at ease, not coveting, thankful with little"
+ },
+ {
+  "n": 7,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Gratitude",
+  "alt": "Thankfulness, appreciation, yadah, thanksgiving, grateful heart",
+  "kw": "grateful, thankful, appreciative, counting blessings, praise, indebted"
+ },
+ {
+  "n": 8,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Hope",
+  "alt": "Confident expectation, tikvah, qavah, theological virtue of hope, anticipation",
+  "kw": "hopeful, expectant, anchored, future glory, waiting on God, encouraged"
+ },
+ {
+  "n": 9,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Optimism",
+  "alt": "Bright outlook, hopefulness, positive expectancy, buoyant spirit, aisiodoksia",
+  "kw": "optimistic, encouraged, looking forward, upbeat, expectant faith, promising"
+ },
+ {
+  "n": 10,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Relief",
+  "alt": "Unburdening, release, exhale, deliverance, lifted weight, anakoufisi",
+  "kw": "relieved, safe at last, crisis passed, answered prayer, burden lifted"
+ },
+ {
+  "n": 11,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Elation",
+  "alt": "Euphoria, exhilaration, thrill, high spirits, radiant joy",
+  "kw": "elated, thrilled, euphoric, buoyant, overjoyed, soaring, radiant"
+ },
+ {
+  "n": 12,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Ecstasy",
+  "alt": "Rapture, transport, ekstasis, blissful awe, overwhelming joy",
+  "kw": "ecstatic, rapturous, blissful, enthralled, transported, ineffable joy"
+ },
+ {
+  "n": 13,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Delight",
+  "alt": "Pleasedness, savoring, enjoyment, relish, delectable, warm glow",
+  "kw": "delighted, pleased, savoring beauty, enjoying God, tickled, charmed"
+ },
+ {
+  "n": 14,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Confidence",
+  "alt": "Assurance, boldness, trustful poise, secure footing, holy boldness",
+  "kw": "confident, empowered, secure, self-assured in Christ, steady, unafraid"
+ },
+ {
+  "n": 15,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Courage",
+  "alt": "Bravery, fortitude, valor, grit, stout-heartedness, moral resolve",
+  "kw": "courageous, brave, fearless, standing firm, facing danger, resolute"
+ },
+ {
+  "n": 16,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Safety",
+  "alt": "Security, refuge, shelter, protection, shelteredness, divine refuge",
+  "kw": "safe, protected, guarded, under His wings, fortress, secure attachment"
+ },
+ {
+  "n": 17,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Refreshment",
+  "alt": "Renewal, restoration, rejuvenation, revival, restedness, invigorated",
+  "kw": "refreshed, restored, renewed, revived, enlivened, recharged, rested"
+ },
+ {
+  "n": 18,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Awe",
+  "alt": "Reverence, holy fear, yirah, dread-filled wonder, solemn majesty",
+  "kw": "awestruck, reverent, humbled before God, sacred vastness, majesty"
+ },
+ {
+  "n": 19,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Wonder",
+  "alt": "Amazement, astonishment, marveling, thavmasmos, childlike awe",
+  "kw": "amazed, astonished, dazzled, stunned by grace, marveling, bewildered joy"
+ },
+ {
+  "n": 20,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Aesthetic Appreciation",
+  "alt": "Entrancement, spellbound beauty, beholding glory, enchantment",
+  "kw": "enchanted, spellbound, captivated, moved by beauty, creation glory, art"
+ },
+ {
+  "n": 21,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Inspiration",
+  "alt": "Moral elevation, stirred spirit, uplifted aspiration, hwyl",
+  "kw": "inspired, elevated, motivated, moved by goodness, noble calling, fired up"
+ },
+ {
+  "n": 22,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Enthusiasm",
+  "alt": "Zeal, zest, ardor, fervor, vibrancy, lively passion, enthousiasmos",
+  "kw": "enthusiastic, eager, ardent, animated, energetic, lively, zealous, passionate"
+ },
+ {
+  "n": 23,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Interest",
+  "alt": "Curiosity, engagement, absorption, fascination, inquisitiveness",
+  "kw": "curious, intrigued, absorbed, engrossed, attentive, alert, involved, stimulated"
+ },
+ {
+  "n": 24,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Amusement",
+  "alt": "Humor, laughter, mirth, eutrapelia, cheerful pleasantness",
+  "kw": "amused, laughing, lighthearted, witty, joyful banter, comedy, funny"
+ },
+ {
+  "n": 25,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Playfulness",
+  "alt": "Glee, joviality, gaiety, lightheartedness, carefree fun",
+  "kw": "playful, giddy, goofy, impish, mischievous, festive, carefree, vibrant"
+ },
+ {
+  "n": 26,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Sympathetic Joy",
+  "alt": "Vicarious joy, freudenfreude, mudita, gladsomeness, rejoicing with others",
+  "kw": "happy for others, celebrating friends, compersion, generous joy, anti-envy"
+ },
+ {
+  "n": 27,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Cozy Belonging",
+  "alt": "Warm fellowship, gezelligheid, homefulness, comfort, snugness",
+  "kw": "cozy, comfortable, warm hospitality, at home, shared table, snug"
+ },
+ {
+  "n": 28,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Authentic Pride",
+  "alt": "Healthy satisfaction, triumph, accomplishment, nakhes, joyful achievement",
+  "kw": "proud of growth, triumph, milestone achieved, well done, honored"
+ },
+ {
+  "n": 29,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Liberation",
+  "alt": "Freedom in Christ, release, emancipation, chofesh, unshackled",
+  "kw": "free, liberated, chains broken, forgiven, delivered, unburdened"
+ },
+ {
+  "n": 30,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Carefree Rest",
+  "alt": "Unhurried leisure, dolce far niente, Sabbath delight, relaxation",
+  "kw": "relaxed, unhurried, resting, breathing easy, leisure, quiet mind"
+ },
+ {
+  "n": 31,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Admiration",
+  "alt": "Esteem, high regard, honoring excellence, respect, veneration",
+  "kw": "admiring, respecting, honoring mentors, appreciating virtue, esteeming"
+ },
+ {
+  "n": 32,
+  "domain": 1,
+  "domain_name": "Joy, Delight, Peace, and Positive Affective States",
+  "name": "Excitement",
+  "alt": "Thrilled anticipation, eagerness, electrified energy, hitragshoot",
+  "kw": "excited, eager, electrified, looking forward, energized, thrilled"
+ },
+ {
+  "n": 33,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Sacrificial Love",
+  "alt": "Unconditional love, agape, caritas, charity, selfless devotion",
+  "kw": "agape, loving enemies, Christlike love, self-giving, charity, devotion"
+ },
+ {
+  "n": 34,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Covenant Steadfast Love",
+  "alt": "Lovingkindness, loyal love, hesed, unfailing mercy, faithful attachment",
+  "kw": "hesed, covenant loyalty, steadfast love, faithful promise, enduring love"
+ },
+ {
+  "n": 35,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Brotherly Friendship Love",
+  "alt": "Deep affection, philia, phileo, ahavah, camaraderie, kinship",
+  "kw": "friendship, brotherly love, sisterhood, close friend, soul bond, warmth"
+ },
+ {
+  "n": 36,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Familial Love",
+  "alt": "Natural affection, storge, parental tenderness, protective devotion",
+  "kw": "family bond, motherly love, fatherly love, cherishing children, kinship"
+ },
+ {
+  "n": 37,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Romantic Love",
+  "alt": "Passion, eros, dod (beloved), falling in love, marital ardor, hit'ahavut",
+  "kw": "romance, in love, spouse affection, amorous, attraction, infatuation"
+ },
+ {
+  "n": 38,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Tender Affection",
+  "alt": "Fondness, gentleness of heart, chibah, open-heartedness, warmth",
+  "kw": "tender, affectionate, warmhearted, caring, gentle touch, liking, fondness"
+ },
+ {
+  "n": 39,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Compassion",
+  "alt": "Gut-level mercy, splagchnizomai, rachamim, tender mercies, bowels",
+  "kw": "moved with compassion, hurting for others, aching to help, mercy in action"
+ },
+ {
+  "n": 40,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Empathy",
+  "alt": "Empathic pain, feeling with, affective resonance, sumpatheo, weeping with",
+  "kw": "empathetic, feeling another's pain, active listening, solidarity, attuned"
+ },
+ {
+  "n": 41,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Sympathy & Pity",
+  "alt": "Commiseration, oiktirmos, fago, sorrow for another's misery",
+  "kw": "sympathetic, pity, feeling sorry for, tender concern, merciful regard"
+ },
+ {
+  "n": 42,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Mercy",
+  "alt": "Clemency, leniency, eleeo, corporal & spiritual works of mercy",
+  "kw": "merciful, showing grace, withholding punishment, feeding hungry, caring"
+ },
+ {
+  "n": 43,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Forgiveness",
+  "alt": "Pardon, absolution, salach, charizomai, releasing debt, letting go",
+  "kw": "forgiving others, releasing bitterness, pardoning wrongs, grace, mercy"
+ },
+ {
+  "n": 44,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Kindness",
+  "alt": "Benignity, goodwill, benevolence, warmth, sweetness of manner",
+  "kw": "kind, gentle words, thoughtful, helpful, warm hospitality, gracious"
+ },
+ {
+  "n": 45,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Gentleness & Meekness",
+  "alt": "Mildness, strength under control, prautes, lamblike temper",
+  "kw": "gentle, meek, humble strength, non-reactive, soft answer, tenderhearted"
+ },
+ {
+  "n": 46,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Patience with People",
+  "alt": "Longsuffering, forbearance, makrothumia, long-temperedness, bearing with",
+  "kw": "patient with others, slow to anger, tolerating faults, long fuse, calm"
+ },
+ {
+  "n": 47,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Endurance Under Trials",
+  "alt": "Perseverance, steadfastness, fortitude, hupomone, staying power",
+  "kw": "enduring hardship, not quitting, resilience, steadfast under pressure"
+ },
+ {
+  "n": 48,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Humility",
+  "alt": "Lowliness, modesty, tapeinophrosyne, mens humilis, teachability",
+  "kw": "humble, servant-hearted, modest, unpretentious, acknowledging neediness"
+ },
+ {
+  "n": 49,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Hospitality",
+  "alt": "Welcoming strangers, open table, neighborliness, warm reception",
+  "kw": "hospitable, welcoming, hosting, open home, loving the stranger"
+ },
+ {
+  "n": 50,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Generosity",
+  "alt": "Liberality, cheerful giving, charity, tzedakah, almsgiving, openhandedness",
+  "kw": "generous, giving freely, philanthropy, tithing, sharing wealth, selfless"
+ },
+ {
+  "n": 51,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Belonging & Fellowship",
+  "alt": "Community, koinonia, true connection, mutual acceptance, solidarity",
+  "kw": "belonging, connected, known and loved, church family, unity, accepted"
+ },
+ {
+  "n": 52,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Trust & Reliance",
+  "alt": "Faithfulness, aman, pistis, leaning on God, self-trust, vulnerability",
+  "kw": "trusting God, trusting others, relying, surrendering control, secure"
+ },
+ {
+  "n": 53,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Loyalty & Faithfulness",
+  "alt": "Fidelity, dependability, constancy, commitment, keeping vows",
+  "kw": "loyal, faithful, trustworthy, keeping promises, steadfast, reliable"
+ },
+ {
+  "n": 54,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Being Deeply Moved",
+  "alt": "Heartwarming tears, kama muta, synkinisi, touched, melted heart",
+  "kw": "touched, moved to tears, overwhelmed by love, tender awe, sentimental"
+ },
+ {
+  "n": 55,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Receiving Grace & Self-Compassion",
+  "alt": "Forgiving oneself, resting in Christ's verdict, gentle self-regard",
+  "kw": "self-compassion, receiving mercy, releasing self-condemnation, grace"
+ },
+ {
+  "n": 56,
+  "domain": 2,
+  "domain_name": "Love, Compassion, Connection, and Relational Virtues",
+  "name": "Peacemaking & Reconciliation",
+  "alt": "Mediation, restoring breach, bridge-building, harmony-making",
+  "kw": "peacemaker, reconciling enemies, conflict resolution, apology, amends"
+ },
+ {
+  "n": 57,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Sadness",
+  "alt": "Sorrow, heavy-heartedness, lupe, atzuv, low spirits, blue mood",
+  "kw": "sad, down, unhappy, gloomy, glum, heavy heart, downcast, somber"
+ },
+ {
+  "n": 58,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Grief & Bereavement",
+  "alt": "Mourning, yagon, tza'ar, deep loss, sorrow over death",
+  "kw": "grieving, bereaved, mourning loved one, funeral sorrow, loss, devastated"
+ },
+ {
+  "n": 59,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Anguish & Agony",
+  "alt": "Piercing sorrow, odune, Gethsemane torment, soul-crushing distress",
+  "kw": "anguished, in agony, unbearable pain, groaning, tormented, crushed"
+ },
+ {
+  "n": 60,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Heartbreak",
+  "alt": "Brokenheartedness, crushed spirit, shattered heart, emotional wound",
+  "kw": "heartbroken, devastated, broken heart, shattered, wounded, hurting"
+ },
+ {
+  "n": 61,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Weeping & Lamentation",
+  "alt": "Crying out, wailing, dakruo, klaio, bewail, doleful, sobbing",
+  "kw": "weeping, crying, tears, lamenting, sighing, groaning before God"
+ },
+ {
+  "n": 62,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Despair",
+  "alt": "Hopelessness, utter bleakness, tristitia, Giant Despair, bottomless pit",
+  "kw": "despairing, hopeless, no way out, crushed hope, bleak, bleak future"
+ },
+ {
+  "n": 63,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Despondency & Dejection",
+  "alt": "Cast-down soul, Slough of Despond, sinking spirits, low morale",
+  "kw": "despondent, dejected, defeated, crestfallen, crushed, low, sinking"
+ },
+ {
+  "n": 64,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Emotional Depression",
+  "alt": "Persistent gloom, dikaon, low vitality, dark cloud, emptiness",
+  "kw": "depressed, empty, lifeless, joyless, flat, heavy, hopeless sadness"
+ },
+ {
+  "n": 65,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Melancholy",
+  "alt": "Wistful gloom, pensiveness, \"black bile\" heaviness, brooding sadness",
+  "kw": "melancholic, somber, brooding, gray mood, pensive sorrow, moody"
+ },
+ {
+  "n": 66,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Discouragement",
+  "alt": "Disheartening, losing heart, deflated zeal, fainting spirit",
+  "kw": "discouraged, disheartened, losing motivation, wanting to quit, beaten down"
+ },
+ {
+  "n": 67,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Disappointment",
+  "alt": "Letdown, dashed expectations, disillusionment, apogoitefsi, dismay",
+  "kw": "disappointed, let down, unmet expectations, frustrated hope, deflated"
+ },
+ {
+  "n": 68,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Resignation",
+  "alt": "Defeatism, giving up, fatalism, cynical surrender, helplessness",
+  "kw": "resigned, giving up, defeatist, passive surrender, \"why bother\", fatalistic"
+ },
+ {
+  "n": 69,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Loneliness",
+  "alt": "Solitary ache, monaxia, feeling alone, \"bird alone on a roof\" (Ps 102)",
+  "kw": "lonely, isolated, alone in a crowd, craving connection, friendless, unseen"
+ },
+ {
+  "n": 70,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Abandonment",
+  "alt": "Feeling forsaken, deserted, \"My God, why have you forsaken me?\"",
+  "kw": "abandoned, forsaken, left behind, deserted by friends, betrayed, orphaned"
+ },
+ {
+  "n": 71,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Rejection",
+  "alt": "Unwantedness, exclusion, spurned, cast out, outcast (abjects)",
+  "kw": "rejected, unwanted, excluded, left out, unchosen, dismissed, ostracized"
+ },
+ {
+  "n": 72,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Invisibility",
+  "alt": "Feeling unseen, overlooked, forgotten, unimportant, voiceless",
+  "kw": "invisible, overlooked, ignored, unappreciated, forgotten, insignificant"
+ },
+ {
+  "n": 73,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Disconnection & Alienation",
+  "alt": "Estrangement, aloofness, detachment, outsider feeling, dépaysement",
+  "kw": "disconnected, alienated, estranged, distant, withdrawn, fish out of water"
+ },
+ {
+  "n": 74,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Homesickness & Heavenly Longing",
+  "alt": "Exile ache, hiraeth, saudade, toska, kaukokaipuu, pilgrim yearning",
+  "kw": "homesick, longing for heaven, exile, stranger on earth, yearning for home"
+ },
+ {
+  "n": 75,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Nostalgia & Bittersweetness",
+  "alt": "Wistful memory, mono no aware, ruinenlust, longing for the past",
+  "kw": "nostalgic, bittersweet, missing the past, fleeting beauty, sentimental ache"
+ },
+ {
+  "n": 76,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Yearning & Separation Ache",
+  "alt": "Pining, longing, viraha, missing someone deeply, unfulfilled ache",
+  "kw": "yearning, pining, longing, missing a loved one, aching absence, wistful"
+ },
+ {
+  "n": 77,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Self-Pity",
+  "alt": "Wallowing, martyrdom complex, \"poor me\", unowned sadness distortion",
+  "kw": "self-pity, feeling sorry for myself, victimized, bitter sorrow, brooding"
+ },
+ {
+  "n": 78,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Emotional Exhaustion & Weariness",
+  "alt": "Depletion, bone-deep fatigue, \"weary in well-doing\", worn out",
+  "kw": "weary, exhausted, burnt out, depleted, drained, beat, tired, lethargic"
+ },
+ {
+  "n": 79,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Numbness & Detachment",
+  "alt": "Emotional flatness, shutdown, dissociation, anaisthēsia, going through motions",
+  "kw": "numb, shut down, dead inside, disconnected, unfeeling, flat, cold"
+ },
+ {
+  "n": 80,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Helplessness & Powerlessness",
+  "alt": "Utter weakness, at wits' end, inability to fix, desperate need",
+  "kw": "helpless, powerless, trapped, stuck, out of control, overwhelmed, desperate"
+ },
+ {
+  "n": 81,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Vulnerability & Fragility",
+  "alt": "Exposed tenderness, shakiness, guardedness, raw openness",
+  "kw": "vulnerable, fragile, raw, exposed, delicate, sensitive, shaky, tender"
+ },
+ {
+  "n": 82,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Anticipatory Grief",
+  "alt": "Pre-loss mourning, watching decline, dreading inevitable death",
+  "kw": "anticipatory grief, watching parent fade, terminal illness dread, pre-grief"
+ },
+ {
+  "n": 83,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Prolonged & Disenfranchised Grief",
+  "alt": "Complicated bereavement, unacknowledged loss, stuck mourning",
+  "kw": "complicated grief, unvalidated loss, miscarriage grief, long-term mourning"
+ },
+ {
+  "n": 84,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Pain, and Depressive States",
+  "name": "Regret & Wasted-Time Sorrow",
+  "alt": "Remorse over choices, żal, grieving missed opportunities, \"what if\"",
+  "kw": "regretful, remorseful, wishing I could redo, wasted years, sorrow over past"
+ },
+ {
+  "n": 85,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Fear & Fright",
+  "alt": "Afraid, scared, pachad, fobos, affrighted, alarm",
+  "kw": "afraid, scared, frightened, fearful, threatened, intimidated, spooked"
+ },
+ {
+  "n": 86,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Terror & Horror",
+  "alt": "Petrified dread, eimah, extreme fright, nightmares, mortal terror",
+  "kw": "terrified, horrified, petrified, panic-stricken, terror, ghastly shock"
+ },
+ {
+  "n": 87,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Dread & Foreboding",
+  "alt": "Impending doom, ominous unease, heebie-jeebies, dark expectation",
+  "kw": "dread, foreboding, waiting for the other shoe to drop, looming disaster"
+ },
+ {
+  "n": 88,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Panic & Panic Attacks",
+  "alt": "Acute terror, fight-or-flight surge, racing heart, breathlessness",
+  "kw": "panic, panicked, anxiety attack, hyperventilating, spiraling fear"
+ },
+ {
+  "n": 89,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Anxiety & Worry",
+  "alt": "Divided mind, merimna, charadah, carefulness, fretfulness, anchos",
+  "kw": "anxious, worried, overthinking, ruminating, stewing, fretting, nervous"
+ },
+ {
+  "n": 90,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Overwhelm & Flooding",
+  "alt": "Emotional overload, too much at once, drowning, cognitive freeze",
+  "kw": "overwhelmed, flooded, swamped, stretched thin, maxed out, unable to cope"
+ },
+ {
+  "n": 91,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Stress & Pressure",
+  "alt": "Chronic strain, rushedness, frazzled nerves, pressured, tense",
+  "kw": "stressed, stressed-out, frazzled, pressured, rushed, tight, strained"
+ },
+ {
+  "n": 92,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Restlessness & Disquiet",
+  "alt": "Agitation, collywobbles, jitteriness, edginess, inner turmoil, vexation",
+  "kw": "restless, agitated, jittery, edgy, fidgety, uneasy, unsettled, perturbed, rattled"
+ },
+ {
+  "n": 93,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Timidity & Cowardice",
+  "alt": "Craven fear, deilia, faintheartedness, shrinking back, spinelessness",
+  "kw": "timid, cowardly, shrinking back, afraid to speak up, weak-kneed, reticent"
+ },
+ {
+  "n": 94,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Fear of Man & People-Pleasing",
+  "alt": "Approval addiction, craving validation, codependent compliance, greng jai",
+  "kw": "people-pleaser, worried what people think, fear of judgment, approval-seeking"
+ },
+ {
+  "n": 95,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Insecurity & Low Self-Worth",
+  "alt": "Inadequacy, inferiority, self-doubt, feeling small, unworthy",
+  "kw": "insecure, inadequate, inferior, low self-esteem, not good enough, self-doubt"
+ },
+ {
+  "n": 96,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Imposter Syndrome",
+  "alt": "Feeling like a fraud, fear of exposure, hidden inadequacy",
+  "kw": "imposter syndrome, feeling fake, fraud, undeserving, fear of being found out"
+ },
+ {
+  "n": 97,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Suspicion & Paranoia",
+  "alt": "Mistrust, hypervigilance, wariness, guardedness, leery, evil suspicions",
+  "kw": "suspicious, mistrustful, paranoid, wary, guarded, on edge, expecting betrayal"
+ },
+ {
+  "n": 98,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Intolerance of Uncertainty",
+  "alt": "Ambiguphobia, need for control, fear of the unknown, torschlusspanik",
+  "kw": "uncertain, fear of unknown, ambiguity anxiety, controlling, time-running-out panic"
+ },
+ {
+  "n": 99,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Confusion & Perplexity",
+  "alt": "Bewilderment, bafflement, befuddlement, disorientation, confounded, synchysi",
+  "kw": "confused, perplexed, baffled, puzzled, mystified, dazed, lost, unsure"
+ },
+ {
+  "n": 100,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Cognitive Dissonance & Ambivalence",
+  "alt": "Double-mindedness, a double heart, torn loyalties, inner conflict, indecision",
+  "kw": "torn, ambivalent, conflicted, indecisive, double-minded, hesitant, split mind"
+ },
+ {
+  "n": 101,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Shock & Dismay",
+  "alt": "Startled, stunned, astonied, shaken, blindsided, discombobulated",
+  "kw": "shocked, dismayed, startled, stunned, rattled, disconcerted, unnerved"
+ },
+ {
+  "n": 102,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Awkwardness & Self-Consciousness",
+  "alt": "Social discomfort, shyness, blushing, flustered, uneasy presence",
+  "kw": "awkward, self-conscious, shy, flustered, socially anxious, uncomfortable"
+ },
+ {
+  "n": 103,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Anger & Settled Wrath",
+  "alt": "Orge, aph, ka'as, choler, hot displeasure, mad, heated spirit",
+  "kw": "angry, mad, wrathful, upset, hot-tempered, simmering, provoked"
+ },
+ {
+  "n": 104,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Rage & Explosive Fury",
+  "alt": "Thumos, za'am, fits of rage, livid fury, going postal, road rage",
+  "kw": "enraged, furious, livid, irate, incensed, outraged, losing temper, yelling"
+ },
+ {
+  "n": 105,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Righteous Indignation",
+  "alt": "Moral outrage, aganaktesis, ragaz, holy anger at injustice",
+  "kw": "indignant, outraged at evil, angry at abuse, defending vulnerable, moral anger"
+ },
+ {
+  "n": 106,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Irritation & Annoyance",
+  "alt": "Aggravation, miffed, irked, cheesed off, pique, in a huff, cranky",
+  "kw": "irritated, annoyed, aggravated, grumpy, grouchy, cranky, testy, bothered"
+ },
+ {
+  "n": 107,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Frustration & Exasperation",
+  "alt": "Thwarted effort, tiskul, disgruntlement, fed up, hitting a wall",
+  "kw": "frustrated, exasperated, disgruntled, displeased, stuck, fed up, thwarted"
+ },
+ {
+  "n": 108,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Impatience",
+  "alt": "Short fuse, hurried intolerance, restless agitation with delays",
+  "kw": "impatient, hurried, short-tempered, intolerant, rushing, snapping at delays"
+ },
+ {
+  "n": 109,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Bitterness & Resentment",
+  "alt": "Pikria, parorgismos, chafed, han, nursing grudges, poisoned spirit",
+  "kw": "bitter, resentful, unforgiving, holding grudges, sour, rancorous, embittered"
+ },
+ {
+  "n": 110,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Hatred & Malice",
+  "alt": "Animosity, ill will, kakia, sane, enmity, hostility, spite, loathing",
+  "kw": "hateful, hostile, malicious, spiteful, wishing harm, enmity, loathing"
+ },
+ {
+  "n": 111,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Contempt & Scorn",
+  "alt": "Disdain, contemn, looking down on, smug superiority, mocking, cynicism",
+  "kw": "contemptuous, scornful, dismissive, condescending, arrogant disdain, sarcastic"
+ },
+ {
+  "n": 112,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Disgust & Revulsion",
+  "alt": "Loathing, abhorrence, repugnance, toevah (abomination), nauseated",
+  "kw": "disgusted, repulsed, appalled, revolted, sickened, aversion, detesting"
+ },
+ {
+  "n": 113,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Vengefulness & Retaliation",
+  "alt": "Desire for revenge, payback, vindictiveness, requite, getting even",
+  "kw": "vengeful, seeking revenge, payback, vindictive, retaliating, spiteful"
+ },
+ {
+  "n": 114,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "True Guilt & Conviction",
+  "alt": "Godly sorrow for sin, avon, remorse, pricked conscience, contrition",
+  "kw": "guilty, convicted of sin, remorseful, sorry for wronging, conscience"
+ },
+ {
+  "n": 115,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "False Guilt & Condemnation",
+  "alt": "Accusatory shame, neurotic self-blame, legalistic guilt, never enough",
+  "kw": "false guilt, condemned, blaming myself unfairly, spiritual guilt trip"
+ },
+ {
+  "n": 116,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Shame & Toxic Shame",
+  "alt": "Disgrace, malu, ntropi, reproach, feeling defective, self-contempt",
+  "kw": "ashamed, shameful, hiding, unlovable, ruined, worthless, disgrace"
+ },
+ {
+  "n": 117,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Humiliation & Mortification",
+  "alt": "Public disgrace, degraded, infamy, crushed dignity, litost, demeaned",
+  "kw": "humiliated, mortified, ridiculed, shamed publicly, belittled, insulted"
+ },
+ {
+  "n": 118,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame, and Distress States",
+  "name": "Embarrassment",
+  "alt": "Chagrin, social blush, awkward regret, amichania, vergüenza ajena",
+  "kw": "embarrassed, chagrined, cringe, flustered, red-faced, second-hand shame"
+ },
+ {
+  "n": 119,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Conversion & New Birth",
+  "alt": "Salvation, being born again, regeneration, justification, becoming a Christian",
+  "kw": "saved, accepting Christ, new creation, sinner's prayer, baptism, faith"
+ },
+ {
+  "n": 120,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Spiritual Awakening & First Love",
+  "alt": "Fresh zeal, honeymoon faith, enlivened heart, awakening to grace",
+  "kw": "new believer, burning passion, first love, spiritual excitement, alive"
+ },
+ {
+  "n": 121,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Spiritual Consolation",
+  "alt": "Ignatian consolation, felt nearness of God, interior sweetness, warmth",
+  "kw": "feeling God's presence, consolation, spiritual joy, lifted heart, peace"
+ },
+ {
+  "n": 122,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Assurance of Salvation",
+  "alt": "Witness of the Spirit, settled confidence in Christ, Beulah Land",
+  "kw": "assured, knowing I'm saved, eternal security, confidence in grace, peace"
+ },
+ {
+  "n": 123,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Intimacy & Communion with God",
+  "alt": "Abiding in Christ, walking coram Deo, practicing the presence, secret place",
+  "kw": "closeness to God, abiding, quiet time, friendship with Jesus, communion"
+ },
+ {
+  "n": 124,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Hunger & Thirst for God",
+  "alt": "Spiritual longing, panting soul (Ps 42), desiring righteousness, zeal",
+  "kw": "hungry for God, thirsting for Scripture, craving holiness, seeking face"
+ },
+ {
+  "n": 125,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Filling & Anointing of the Spirit",
+  "alt": "Empowered by the Holy Spirit, Spirit-led, walking in the Spirit, Pentecost",
+  "kw": "Holy Spirit filling, anointed, spiritual power, empowerment, guided"
+ },
+ {
+  "n": 126,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Worship & Adoration",
+  "alt": "Praise, doxology, shachah, hallelujah, bowing down, magnifying God",
+  "kw": "worshiping, praising, singing hymns, liturgy, Eucharist, adoration"
+ },
+ {
+  "n": 127,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Prayerfulness & Contemplative Prayer",
+  "alt": "Tefillah, vocal/meditative/contemplative prayer, lectio divina, Jesus Prayer",
+  "kw": "praying, centering prayer, listening to God, prayer journal, breath prayer"
+ },
+ {
+  "n": 128,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Intercession & Travail in Prayer",
+  "alt": "Standing in the gap, groaning in prayer, burdened for souls, petition",
+  "kw": "interceding, praying for others, praying for unsaved loved ones, prayer warrior"
+ },
+ {
+  "n": 129,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Fasting & Spiritual Abstinence",
+  "alt": "Self-denial, abstaining from food/media, Lenten fast, spiritual focus",
+  "kw": "fasting, Daniel fast, abstaining, spiritual hunger, dependence on God"
+ },
+ {
+  "n": 130,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Inner Stillness & Watchfulness",
+  "alt": "Hesychia, nepsis, guard of the heart, spiritual sobriety, attentiveness",
+  "kw": "stillness, silence, watchful mind, sober-minded, guarding heart, listening"
+ },
+ {
+  "n": 131,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Spiritual Discernment",
+  "alt": "Diakrisis, testing the spirits, wisdom in choices, hearing God's voice",
+  "kw": "discernment, God's will, testing thoughts, making godly decisions, wisdom"
+ },
+ {
+  "n": 132,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Compunction & Joyful Mourning",
+  "alt": "Katanyxis, penthos, contrite heart, pricked conscience, tender sorrow",
+  "kw": "contrition, broken and contrite, tears of repentance, godly sorrow, softened"
+ },
+ {
+  "n": 133,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Deep Repentance & Confession",
+  "alt": "Metanoia, teshuva, turning back, absolution, reconciliation, restitution",
+  "kw": "repenting, confessing sin, returning to God, sacrament of reconciliation, change"
+ },
+ {
+  "n": 134,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Surrender & Obedience",
+  "alt": "Hineni (\"Here am I\"), dying to self, living sacrifice, submission, yielding",
+  "kw": "surrendering will, obeying God, yielding control, carrying cross, discipleship"
+ },
+ {
+  "n": 135,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Simplicity & Holy Detachment",
+  "alt": "Apatheia (dispassion), aktemosyne (non-possessiveness), frugality, freedom",
+  "kw": "simplicity, letting go of possessions, detachment, unencumbered, contentment"
+ },
+ {
+  "n": 136,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Solitude & Silence",
+  "alt": "Desert withdrawal, quiet retreat, secret place, unplugging from noise",
+  "kw": "solitude, silence, alone with God, retreat, quiet space, digital fast"
+ },
+ {
+  "n": 137,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Sabbath Rest & Holy Leisure",
+  "alt": "Ceasing work, Lord's Day delight, restorative rhythm, trusting provision",
+  "kw": "Sabbath, resting in God, day of rest, stopping work, unhurried worship"
+ },
+ {
+  "n": 138,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Sanctification & Theosis",
+  "alt": "Spiritual growth, maturity, Christlikeness, transformation, progressive holiness",
+  "kw": "growing spiritually, becoming like Christ, sanctification, bearing fruit"
+ },
+ {
+  "n": 139,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Spiritual Breakthrough & Answered Prayer",
+  "alt": "Deliverance, testimony, Ebenezer stone, sudden clarity, providence",
+  "kw": "answered prayer, breakthrough, miracle, God came through, testimony"
+ },
+ {
+  "n": 140,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Personal & Corporate Revival",
+  "alt": "Renewal, outpouring, awakening, restoration of first love, reformation",
+  "kw": "revival, spiritual renewal, awakened church, fresh fire, repentance movement"
+ },
+ {
+  "n": 141,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Providential \"God Moments\"",
+  "alt": "Divine appointments, kairos moments, unmistakable providence, guidance",
+  "kw": "God moment, divine appointment, open door, answered timing, leading"
+ },
+ {
+  "n": 142,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Epiphany, Dreams & Visions",
+  "alt": "Spiritual illumination, prophetic insight, sudden truth, theoria",
+  "kw": "epiphany, spiritual dream, vision, Scripture coming alive, illumination"
+ },
+ {
+  "n": 143,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Walking in Spiritual Gifts",
+  "alt": "Charismata, serving in grace, prophecy/teaching/mercy/helps/leadership",
+  "kw": "spiritual gifts, ministry calling, tongues/healing debate, serving body"
+ },
+ {
+  "n": 144,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Holy Boldness & Witnessing Zeal",
+  "alt": "Courageous confession of Christ, evangelistic fire, mission, ambassador",
+  "kw": "witnessing, sharing gospel, bold testimony, unashamed of Christ, evangelism"
+ },
+ {
+  "n": 145,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Remembrance of Death & Eternity",
+  "alt": "Keeping death before one's eyes, eternal perspective, heavenly citizenship",
+  "kw": "eternity, heaven, mortality, living for what lasts, pilgrim, Second Coming"
+ },
+ {
+  "n": 146,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Worship, Disciplines, and Mystical States",
+  "name": "Living the Liturgical Seasons",
+  "alt": "Church calendar rhythms: Advent, Christmas, Epiphany, Lent, Holy Week, Easter, Pentecost, Ordinary Time",
+  "kw": "Advent waiting, Lenten penance, Good Friday grief, Easter victory, Ordinary Time"
+ },
+ {
+  "n": 147,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Spiritual Dryness & Aridity",
+  "alt": "Parched soul, dry spell, prayer feels empty, Scripture feels flat",
+  "kw": "spiritually dry, arid, feeling nothing in worship, flat devotion, dry season"
+ },
+ {
+  "n": 148,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Spiritual Desolation",
+  "alt": "Ignatian desolation, darkness of soul, disquiet, tempted to quit routines",
+  "kw": "desolate, distant from God, drained spiritually, gloomy prayer, inward spiral"
+ },
+ {
+  "n": 149,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Spiritual Desertion",
+  "alt": "Puritan \"hidden face of God\", Job's anguish, famine of soul, abandoned feel",
+  "kw": "God feels absent, God hiding His face, deserted soul, where is God?"
+ },
+ {
+  "n": 150,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Dark Night of the Senses",
+  "alt": "Carmelite passive purgation of sense, loss of devotional sweetness",
+  "kw": "dark night of senses, unable to meditate as before, stripped consolations"
+ },
+ {
+  "n": 151,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Dark Night of the Spirit",
+  "alt": "Carmelite deep purification, divestment, Mother Teresa's darkness",
+  "kw": "dark night of soul, feeling undone, pure faith in darkness, profound silence"
+ },
+ {
+  "n": 152,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Spiritual Depression",
+  "alt": "Cast-down believer (Lloyd-Jones), joyless faith, lingering spiritual gloom",
+  "kw": "spiritual depression, unhappy Christian, cast down, weary faith, melancholy"
+ },
+ {
+  "n": 153,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Wilderness Season & Waiting on God",
+  "alt": "Desert wandering, limbo, prolonged delay, in-between season",
+  "kw": "wilderness, waiting on God, delayed promise, feeling stuck, unanswered timing"
+ },
+ {
+  "n": 154,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Unanswered Prayer & \"God Says No\"",
+  "alt": "Silent heaven, healing didn't come, unmet petition, wrestling with mystery",
+  "kw": "unanswered prayer, God said no, miracle didn't happen, silent God, lament"
+ },
+ {
+  "n": 155,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Disappointment with God",
+  "alt": "Theodicy crisis, feeling God is unfair/hidden/silent (Yancey), problem of evil",
+  "kw": "angry at God, disappointed with God, why did God allow this, innocent suffering"
+ },
+ {
+  "n": 156,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Spiritual Apathy & Lukewarmness",
+  "alt": "Tepidity, complacency, Laodicean spirit, spiritual indifference, cold heart",
+  "kw": "lukewarm, apathetic, complacent, indifferent to God, coasting, unmotivated"
+ },
+ {
+  "n": 157,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Acedia & Spiritual Sloth",
+  "alt": "\"Noonday devil\", akedia, listlessness, spiritual tedium, restive disgust",
+  "kw": "acedia, spiritual laziness, bored with praying, restless disgust, tedium"
+ },
+ {
+  "n": 158,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Monotony & Boredom of Ordinary Life",
+  "alt": "Ecclesiastes weariness, flatness of routine, feeling faith is drudgery",
+  "kw": "bored, monotonous, routine, ordinary life feels meaningless, unexcited"
+ },
+ {
+  "n": 159,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Hardened Heart & Spiritual Insensibility",
+  "alt": "Anaisthēsia, seared conscience, callousness, deadening of soul, numbness",
+  "kw": "hardened heart, callous, seared conscience, unmoved by sin, spiritually numb"
+ },
+ {
+  "n": 160,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Backsliding & Spiritual Declension",
+  "alt": "Drifting away, prodigal wandering, losing first love, sliding into old habits",
+  "kw": "backsliding, drifting from God, falling back, carnal Christian, straying"
+ },
+ {
+  "n": 161,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Crisis of Faith & Intellectual Doubt",
+  "alt": "Skepticism, questioning Scripture/God, apologetic stumbling, shaken beliefs",
+  "kw": "doubting God, questioning faith, skeptical, science vs faith, Bible doubts"
+ },
+ {
+  "n": 162,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Faith Deconstruction",
+  "alt": "Dismantling inherited beliefs, exvangelical questioning, worldview collapse",
+  "kw": "deconstructing faith, questioning upbringing, losing old certainties, crisis"
+ },
+ {
+  "n": 163,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Faith Reconstruction & Renewal",
+  "alt": "Religious reconstruction, rebuilding honest faith, spiritual maturity",
+  "kw": "reconstructing faith, rebuilding belief, open exploration, renewed conviction"
+ },
+ {
+  "n": 164,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Doubting Salvation & Lack of Assurance",
+  "alt": "Doubting Castle, Giant Despair, fear of reprobation, \"Am I really saved?\"",
+  "kw": "not feeling saved, assurance doubts, fear of false conversion, reprobation fear"
+ },
+ {
+  "n": 165,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Spiritual Attack & Warfare",
+  "alt": "Demonic harassment, fiery darts, Valley of Humiliation (Apollyon), oppression",
+  "kw": "spiritual warfare, under attack, enemy lies, nightmares, full armor of God"
+ },
+ {
+  "n": 166,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Intrusive & Blasphemous Thoughts",
+  "alt": "Unwanted logismoi, prosvoli, ego-dystonic sacrilegious flashes",
+  "kw": "intrusive thoughts, blasphemous thoughts, cursing God involuntarily, panic"
+ },
+ {
+  "n": 167,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Scrupulosity & Religious OCD",
+  "alt": "Compulsive confession/prayer, hyper-moral fear, checking sincerity",
+  "kw": "scrupulosity, religious OCD, afraid I prayed wrong, obsessive guilt, perfection"
+ },
+ {
+  "n": 168,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Fear of the Unpardonable Sin",
+  "alt": "Blasphemy against the Holy Spirit terror, \"Have I gone too far?\"",
+  "kw": "unpardonable sin, unforgivable sin, terrified I'm damned, beyond mercy"
+ },
+ {
+  "n": 169,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Rapture Anxiety & Fear of Hell",
+  "alt": "Hadephobia, fear of being left behind, end-times dread, apocalyptic panic",
+  "kw": "rapture anxiety, left behind, fear of hell, end times panic, prophecy dread"
+ },
+ {
+  "n": 170,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Spiritual Delusion & False Consolation",
+  "alt": "Prelest, plani, self-deception, spiritual conceit, counterfeit mysticism",
+  "kw": "prelest, spiritual pride, trusting dreams wrongly, false visions, delusion"
+ },
+ {
+  "n": 171,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Spiritual Bondage & Strongholds",
+  "alt": "Enslavement to sin/fear, demonic foothold, feeling trapped spiritually",
+  "kw": "stronghold, bondage, captive to sin, need deliverance, broken chains"
+ },
+ {
+  "n": 172,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Presumption Upon God's Mercy",
+  "alt": "Taking grace for granted, sinning deliberately expecting easy pardon",
+  "kw": "presumption, cheap grace, abusing forgiveness, testing God, reckless sin"
+ },
+ {
+  "n": 173,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Fear of Apostasy & Falling Away",
+  "alt": "Terror of renouncing Christ, Hebrews 6 anxiety, watching leaders fall away",
+  "kw": "apostasy, falling away, losing salvation, deconversion fear, leader renounced"
+ },
+ {
+  "n": 174,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, and Dark-Night States",
+  "name": "Prayerlessness & Distraction in Worship",
+  "alt": "Wandering mind, rushing prayers, spiritual drowsiness, Enchanted Ground",
+  "kw": "distracted in prayer, can't focus in church, sleepy faith, neglecting prayer"
+ },
+ {
+  "n": 175,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Pride & Hubris",
+  "alt": "Hyperēphania, superbia, arrogance, conceit, egotism, narcissism, haughtiness",
+  "kw": "proud, arrogant, self-important, unteachable, narcissistic, looking down"
+ },
+ {
+  "n": 176,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Vainglory & Boasting",
+  "alt": "Kenodoxia, vanagloria, vanity, vaunt, showing off, craving applause",
+  "kw": "boastful, vain, attention-seeking, bragging, humblebrag, status chasing"
+ },
+ {
+  "n": 177,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Self-Righteousness & Legalism",
+  "alt": "Pharisaism, moral superiority, smugness, judgmentalism, works-righteousness",
+  "kw": "self-righteous, legalistic, judgmental, critical spirit, Pharisee, holier-than-thou"
+ },
+ {
+  "n": 178,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Antinomianism & License",
+  "alt": "Libertinism, lawlessness, abusing grace, moral laxity, \"sin that grace may abound\"",
+  "kw": "antinomian, reckless grace, excuses for sin, carnal license, no boundaries"
+ },
+ {
+  "n": 179,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Idolatry & Misplaced Priorities",
+  "alt": "Strange gods, loving creation over Creator, functional savior, anthropolatry",
+  "kw": "idolatry, modern idols, career/money/person before God, false worship"
+ },
+ {
+  "n": 180,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Greed & Covetousness",
+  "alt": "Philargyria, avaritia, love of money, miserliness, stinginess, urge to hoard",
+  "kw": "greedy, covetous, avarice, hoarding, stingy, materialistic, never enough"
+ },
+ {
+  "n": 181,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Envy & Malicious Coveting",
+  "alt": "Sorrow at another's good, schadenfreude, \"evil eye\", emulation, comparison",
+  "kw": "envious, envying others' blessings, gloating at rivals' fall, comparison trap"
+ },
+ {
+  "n": 182,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Jealousy & Possessiveness",
+  "alt": "Qinah, zilia, rivalry, suspicious clinging, Othello syndrome",
+  "kw": "jealous, possessive, threatened by rivals, territorial, bitter competition"
+ },
+ {
+  "n": 183,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Gluttony & Overindulgence",
+  "alt": "Gastrimargia, gula, overeating, excessive luxury (laute/nimis), comfort slave",
+  "kw": "gluttony, bingeing, slave to stomach, lavish excess, food idolatry, indulgence"
+ },
+ {
+  "n": 184,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Sloth, Laziness & Procrastination",
+  "alt": "Idleness, negligence, avoiding duty, wasting time, idle hands, lethargy",
+  "kw": "lazy, procrastinating, idle, shirking work, passive, wasting hours, slack"
+ },
+ {
+  "n": 185,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Lust & Impure Fantasies",
+  "alt": "Porneia, concupiscence, objectifying gaze, doting, sensual obsession",
+  "kw": "lust, impure thoughts, wandering eyes, romantic/sensual fantasy, objectifying"
+ },
+ {
+  "n": 186,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Pornography & Digital Impurity",
+  "alt": "Internet pornography addiction, sexting, illicit digital media, secret viewing",
+  "kw": "porn addiction, viewing pornography, digital lust, relapse, accountability, shame"
+ },
+ {
+  "n": 187,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Solitary Impurity & Self-Control Struggle",
+  "alt": "Self-gratification, onanism, secret compulsive habit, purity struggle",
+  "kw": "masturbation, solitary purity battle, secret habit, fleeing temptation, shame"
+ },
+ {
+  "n": 188,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Fornication & Premarital Sexual Temptation",
+  "alt": "Unmarried intimacy outside covenant, cohabitation, promiscuity, porneia",
+  "kw": "premarital sex, living together unmarried, fornication, chastity, boundaries"
+ },
+ {
+  "n": 189,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Adultery & Emotional Affairs",
+  "alt": "Marital unfaithfulness, cheating, inappropriate flirting, open marriage",
+  "kw": "adultery, affair, emotional infidelity, cheating on spouse, betrayal, vows"
+ },
+ {
+  "n": 190,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Sexual Abuse, Exploitation & Violence",
+  "alt": "Assault, harassment, predatory harm, commercial exploitation, human trafficking",
+  "kw": "sexual violence, abuse, assault, exploitation, human trafficking, justice"
+ },
+ {
+  "n": 191,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Drunkenness & Alcohol Abuse",
+  "alt": "Intoxication, alcoholism, binge drinking, revellings, carousing, dependency",
+  "kw": "drinking too much, drunk, alcoholism, sober recovery, substance struggle"
+ },
+ {
+  "n": 192,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Drug Abuse & Chemical Dependency",
+  "alt": "Illicit drugs, opioid/prescription abuse, recreational marijuana, pharmakeia",
+  "kw": "drug addiction, substance abuse, pills, weed, chemical dependency, relapse"
+ },
+ {
+  "n": 193,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Smoking, Vaping & Bodily Neglect",
+  "alt": "Tobacco addiction, vaping, reckless driving, harming God's temple",
+  "kw": "smoking, vaping, nicotine, reckless endangerment, neglecting health"
+ },
+ {
+  "n": 194,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Gambling & Reckless Speculation",
+  "alt": "Sports betting, poker, casino/lottery compulsion, risking family livelihood",
+  "kw": "gambling addiction, betting, sportsbook, financial recklessness, greed"
+ },
+ {
+  "n": 195,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Lying, Deception & Perjury",
+  "alt": "False witness, white lies, leasing, fraud, guile, self-deception, broken vows",
+  "kw": "lying, deceit, dishonest, perjury, breaking promises, cheating, half-truths"
+ },
+ {
+  "n": 196,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Gossip, Rumors & Busybodying",
+  "alt": "Whispering, meddling, nosiness, eavesdropping, idle talk, spilling secrets",
+  "kw": "gossip, spreading rumors, busybody, nosy, betraying confidence, tattling"
+ },
+ {
+  "n": 197,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Slander, Calumny & Libel",
+  "alt": "False accusation, backbiting, character assassination, malicious speech",
+  "kw": "slander, defamation, lying about others, ruining reputation, libel"
+ },
+ {
+  "n": 198,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Detraction & Rash Judgment",
+  "alt": "Exposing real faults needlessly, assuming worst motives, cynical criticism",
+  "kw": "detraction, judging motives, fault-finding, exposing flaws, rash suspicion"
+ },
+ {
+  "n": 199,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Blasphemy & Profanity",
+  "alt": "Taking God's name in vain, cursing, swearing, sacrilege, irreverent speech",
+  "kw": "blasphemy, cussing, swearing, profanity, disrespecting sacred things"
+ },
+ {
+  "n": 200,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Coarse Joking & Verbal Cruelty",
+  "alt": "Filthy language, obscenity, mocking, teasing, sarcasm, reviler, churlish",
+  "kw": "vulgar speech, crude jokes, yelling, insulting, belittling, harsh words"
+ },
+ {
+  "n": 201,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Complaining & Ingratitude",
+  "alt": "Murmuring, grumbling, chode, entitlement, nagging, cynical whining",
+  "kw": "complaining, grumbling against God, ungrateful, entitled, nagging, whining"
+ },
+ {
+  "n": 202,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Flattery, Manipulation & Gaslighting",
+  "alt": "Controlling others, passive-aggression, bribery, blame-shifting, Machiavellianism",
+  "kw": "manipulative, gaslighting, controlling, passive-aggressive, flattery, blame"
+ },
+ {
+  "n": 203,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Theft, Fraud & Cheating",
+  "alt": "Stealing, shoplifting, embezzlement, plagiarism, copyright piracy, unpaid debts",
+  "kw": "stealing, theft, fraud, tax cheating, plagiarism, vandalism, defrauding"
+ },
+ {
+  "n": 204,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Stubbornness & Rebellion",
+  "alt": "Stiff-neckedness, self-will, obstinacy, defiance, disrespecting authority",
+  "kw": "stubborn, rebellious, obstinate, unteachable, defiant, resisting correction"
+ },
+ {
+  "n": 205,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Hypocrisy & Living a Double Life",
+  "alt": "False piety, posing, insincerity, fake Christian, compartmentalized faith",
+  "kw": "hypocrite, two-faced, double life, Sunday mask, performative religion"
+ },
+ {
+  "n": 206,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Unforgiveness & Holding Grudges",
+  "alt": "Refusing pardon, implacable, nursing injury, silent treatment, remembrance of wrongs",
+  "kw": "unforgiving, grudge, refusing to speak, nursing wounds, bitter memory"
+ },
+ {
+  "n": 207,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Strife, Quarreling & Divisiveness",
+  "alt": "Variance, factions, schism, contentiousness, chiding, party spirit, tribalism",
+  "kw": "quarreling, arguing, divisive, stirring up conflict, gossip splits, factions"
+ },
+ {
+  "n": 208,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Cowardice & Compromise Under Pressure",
+  "alt": "Peer-pressure capitulation, denying Christ to fit in, silence before evil",
+  "kw": "peer pressure, compromising values, fitting in, ashamed of faith, silent"
+ },
+ {
+  "n": 209,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Prejudice, Racism & Partiality",
+  "alt": "Favoritism, bigotry, discrimination, stereotyping, classism, xenophobia, sexism",
+  "kw": "racism, prejudice, favoritism, stereotyping, exclusion, bigotry, bias"
+ },
+ {
+  "n": 210,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Occult, Superstition & Divination",
+  "alt": "Witchcraft, sorcery, astrology, horoscopes, tarot, Ouija, mediums, New Age",
+  "kw": "occult, horoscopes, tarot, psychic, superstition, lucky charms, séances"
+ },
+ {
+  "n": 211,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Sin of Omission & Negligence",
+  "alt": "Withholding help from needy, failing duties, incontinent apathy, laziness",
+  "kw": "sin of omission, failing to act, ignoring the poor, neglecting duty"
+ },
+ {
+  "n": 212,
+  "domain": 7,
+  "domain_name": "Capital Vices, Moral Temptations, and Sins of Heart, Tongue, and Flesh",
+  "name": "Habitual Sin & Relapse Cycle",
+  "alt": "Besetting sin, unmortified lust, repetitive failure, stumbling block to others",
+  "kw": "can't stop sinning, habitual sin, relapse, besetting sin, enabling sin"
+ },
+ {
+  "n": 213,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Singleness & Unmarried Life",
+  "alt": "Solo season, unmarried contentment, longing for a spouse, loneliness",
+  "kw": "single Christian, waiting for marriage, lonely single, thriving single"
+ },
+ {
+  "n": 214,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Celibacy & Consecrated Singleness",
+  "alt": "Gift of celibacy, monastic/vowed life, undivided devotion (1 Cor 7)",
+  "kw": "celibacy, lifelong singleness, chastity, vocation, religious life"
+ },
+ {
+  "n": 215,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Christian Dating & Courtship",
+  "alt": "Seeking a godly partner, online dating discernment, missionary dating",
+  "kw": "Christian dating, boyfriend/girlfriend, courting, dating apps, discernment"
+ },
+ {
+  "n": 216,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Unrequited Love & Romantic Rejection",
+  "alt": "One-sided crush, unreciprocated romantic interest, longing",
+  "kw": "crush, unrequited love, romantic rejection, waiting on someone, heartache"
+ },
+ {
+  "n": 217,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Breakups & Broken Engagement",
+  "alt": "Ended relationship, heartbreak recovery, moving on, severed bond",
+  "kw": "breakup, dumped, broken engagement, healing after breakup, letting go"
+ },
+ {
+  "n": 218,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Relationship Anxiety & Rushing Commitment",
+  "alt": "Fear of ending up alone, settling, idolizing marriage, timeline panic",
+  "kw": "relationship anxiety, pressure to marry, settling, fear of being alone"
+ },
+ {
+  "n": 219,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Purity Culture Wounds & Shame",
+  "alt": "Shame around healthy affection, fear of marital intimacy, performance guilt",
+  "kw": "purity culture, purity ring trauma, relational shame, guilt in marriage"
+ },
+ {
+  "n": 220,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Physical Boundaries While Dating",
+  "alt": "\"How far is too far?\", resisting premarital temptation, chastity, basorexia",
+  "kw": "dating boundaries, physical temptation, virginity, abstinence, staying pure"
+ },
+ {
+  "n": 221,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Engagement & Premarital Preparation",
+  "alt": "Premarital counseling, prenuptial questions, wedding stress, cold feet",
+  "kw": "engaged, premarital counseling, preparing for marriage, financial readiness"
+ },
+ {
+  "n": 222,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Interfaith & Interdenominational Dating",
+  "alt": "\"Unequally yoked\" (2 Cor 6:14), dating an unbeliever, mixed traditions",
+  "kw": "unequally yoked, dating non-Christian, Catholic-Protestant dating, faith gap"
+ },
+ {
+  "n": 223,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Wedding Vows & Covenant Celebration",
+  "alt": "Christian marriage ceremony, eloping dilemmas, marriage covenant",
+  "kw": "wedding, marriage vows, eloping, Christian ceremony, covenant celebration"
+ },
+ {
+  "n": 224,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Early Marriage Adjustment",
+  "alt": "\"Leave and cleave\", merging habits/finances, newlywed disillusionment",
+  "kw": "newlywed, first year of marriage, leaving parents, merging lives"
+ },
+ {
+  "n": 225,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Marital Communication & Conflict",
+  "alt": "Chronic arguing, stonewalling, defensiveness, unmet expectations",
+  "kw": "marriage conflict, fighting, husband won't talk, poor communication"
+ },
+ {
+  "n": 226,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Marital Neglect & Emotional Disconnection",
+  "alt": "Drifting apart, roommate syndrome, overcommitment, busyness crowding love",
+  "kw": "disconnected marriage, drifting apart, loneliness in marriage, neglected"
+ },
+ {
+  "n": 227,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Loveless or Unhappy Marriage",
+  "alt": "Lost romance, chronic resentment, feeling trapped in covenant, enduring",
+  "kw": "unhappy marriage, loveless marriage, fallen out of love, marriage restoration"
+ },
+ {
+  "n": 228,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Marital Intimacy & Compatibility Struggles",
+  "alt": "Differing needs, intimacy-deprived marriage, withholding, frustration",
+  "kw": "sexless marriage, differing marital needs, intimacy struggle, restoration"
+ },
+ {
+  "n": 229,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Marital Family Planning & Contraception",
+  "alt": "Openness to life, natural family planning vs. artificial birth control, sterilization",
+  "kw": "birth control, contraception, permanent sterilization, NFP, family planning"
+ },
+ {
+  "n": 230,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Marital Infidelity & Post-Affair Trauma",
+  "alt": "Betrayal trauma, confessing adultery, affair child, rebuilding shattered trust",
+  "kw": "affair, cheating spouse, infidelity, betrayal recovery, broken vows"
+ },
+ {
+  "n": 231,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Spouse's Secret Addiction",
+  "alt": "Betrayal by secret sin, married to alcoholic/drug addict, codependent partner",
+  "kw": "spouse porn addiction, married to addict, alcoholic spouse, betrayal trauma"
+ },
+ {
+  "n": 232,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Married to an Unbeliever",
+  "alt": "Spiritually mismatched home (1 Cor 7), praying for unsaved spouse, separate churches",
+  "kw": "unbelieving spouse, unequally yoked marriage, praying for husband/wife"
+ },
+ {
+  "n": 233,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Domestic Violence & Physical Spousal Abuse",
+  "alt": "Wife/husband battering, coercive marital violence, safety planning, shelter",
+  "kw": "domestic violence, physical abuse, abusive marriage, safety, protection"
+ },
+ {
+  "n": 234,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Emotional, Verbal & Financial Marital Abuse",
+  "alt": "Controlling spouse, coercive manipulation, spiritualizing submission, gaslighting",
+  "kw": "emotional abuse, verbal abuse, destructive marriage, weaponized submission"
+ },
+ {
+  "n": 235,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Trial Separation & Spousal Abandonment",
+  "alt": "Desertion, living apart, protective separation, broken household",
+  "kw": "separation, abandoned by spouse, desertion, protective boundaries"
+ },
+ {
+  "n": 236,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Divorce & Post-Divorce Healing",
+  "alt": "Biblical grounds debate, annulment, custody battles, divorce shame/grief",
+  "kw": "divorce, grounds for divorce, custody, ex-spouse, healing after divorce"
+ },
+ {
+  "n": 237,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Remarriage After Divorce or Loss",
+  "alt": "Second marriage blended dynamics, remarriage conscience, widow remarrying",
+  "kw": "remarriage, second marriage, dating after divorce, marrying again"
+ },
+ {
+  "n": 238,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Marriage, and Sexual Integrity",
+  "name": "Same-Sex Attraction & Gender Identity Questions",
+  "alt": "SSA, Side A/B/X/Y views, gender dysphoria, spouse coming out",
+  "kw": "same-sex attraction, gay Christian, gender dysphoria, transgender, identity"
+ },
+ {
+  "n": 239,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Desiring Children & Family Size Tension",
+  "alt": "Procreation calling, spouse disagrees on having kids, Quiverfull debate",
+  "kw": "wanting a baby, family planning, spouse doesn't want kids, quiverfull"
+ },
+ {
+  "n": 240,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Infertility & Childlessness Grief",
+  "alt": "Barrenness ache (Hannah), Mother's Day pain, waiting for a child",
+  "kw": "infertility, can't conceive, childless, yearning for baby, grief"
+ },
+ {
+  "n": 241,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Miscarriage, Stillbirth & Infant Loss",
+  "alt": "Pregnancy loss, silent bereavement, empty crib, death of a baby",
+  "kw": "miscarriage, stillbirth, lost baby, pregnancy grief, bereaved parents"
+ },
+ {
+  "n": 242,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Reproductive Bioethics (IVF & Surrogacy)",
+  "alt": "In-vitro fertilization, frozen embryos, embryo adoption, egg/sperm donors",
+  "kw": "IVF ethics, embryo adoption, surrogacy, artificial insemination, bioethics"
+ },
+ {
+  "n": 243,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Unplanned or Teen Pregnancy",
+  "alt": "Crisis pregnancy, fear and shame, choosing life, parental shock",
+  "kw": "unplanned pregnancy, pregnant out of wedlock, teen pregnancy, pro-life"
+ },
+ {
+  "n": 244,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Post-Abortion Grief & Healing",
+  "alt": "Regret after abortion, seeking forgiveness and restoration, silent shame",
+  "kw": "abortion recovery, post-abortion guilt, healing after abortion, mercy"
+ },
+ {
+  "n": 245,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Pregnancy, Childbirth & New-Parent Overwhelm",
+  "alt": "Expectant joy, birth fears, sleepless newborn season, identity shift",
+  "kw": "pregnancy, childbirth, new baby, overwhelmed mom/dad, exhausted parents"
+ },
+ {
+  "n": 246,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Baby Dedication & Childhood Faith Milestones",
+  "alt": "Infant baptism, First Bible, Communion, family faith talks, zakhar",
+  "kw": "baby dedication, infant baptism, faith milestones, blessing children"
+ },
+ {
+  "n": 247,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Adoption & Foster Care Journeys",
+  "alt": "Orphan care, welcoming adopted child, foster heartbreak, attachment work",
+  "kw": "adoption, foster care, adoptive parenting, trauma-informed parenting"
+ },
+ {
+  "n": 248,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Raising Young Children & Family Worship",
+  "alt": "Daily discipleship, family devotions, homemaker/stay-at-home calling",
+  "kw": "Christian parenting, family devotions, teaching kids Bible, homemaking"
+ },
+ {
+  "n": 249,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Parenting Guilt, Discipline & Exasperation",
+  "alt": "Losing temper with kids, \"spare the rod\" vs. gentle parenting, mom guilt",
+  "kw": "parenting failure, yelling at kids, discipline, not enjoying motherhood"
+ },
+ {
+  "n": 250,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Parenting a Child with Disability or Special Needs",
+  "alt": "Down syndrome, autism, ADHD, learning disabilities, chronic care advocacy",
+  "kw": "special needs child, autistic child, Down syndrome, dyslexia, caregiver"
+ },
+ {
+  "n": 251,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Parenting Teenagers & Puberty",
+  "alt": "Navigating rebellion, autonomy struggles, teen mental health, letting go",
+  "kw": "raising teens, puberty, disrespectful teen, rebellious teenager, conflict"
+ },
+ {
+  "n": 252,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Christian Education Dilemmas",
+  "alt": "Public school vs. private Christian school vs. homeschooling, sex education",
+  "kw": "homeschooling, public school faith, Christian education, curriculum"
+ },
+ {
+  "n": 253,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Prodigal Child & Adult Child Leaving Faith",
+  "alt": "Wayward son/daughter, apostate child, waiting and praying in grief",
+  "kw": "prodigal child, kid left church, rebellious adult child, praying parent"
+ },
+ {
+  "n": 254,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Child Coming Out as LGBTQ+",
+  "alt": "Parental shock, loving without compromising conviction, family tension",
+  "kw": "gay child, transgender child, Christian parent, family rift, loving well"
+ },
+ {
+  "n": 255,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Single Parenting & Co-Parenting",
+  "alt": "Solo mom/dad exhaustion, child support conflict, unappreciated labor",
+  "kw": "single mother, single father, solo parent, co-parenting with ex, tired"
+ },
+ {
+  "n": 256,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Blended Families & Step-Parenting",
+  "alt": "Step-parent rejection, loyalty binds, preventing re-divorce, step-siblings",
+  "kw": "blended family, stepparenting, stepchildren, remarriage family conflict"
+ },
+ {
+  "n": 257,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Sibling Rivalry & Family Favoritism",
+  "alt": "Childhood jealousy, adult sibling feuds, inheritance disputes, estrangement",
+  "kw": "sibling rivalry, fighting kids, estranged brother/sister, unfair parents"
+ },
+ {
+  "n": 258,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "In-Law Conflict & Extended Family Boundaries",
+  "alt": "Meddling mother-in-law, enmeshment, holiday tension, divided loyalties",
+  "kw": "mother-in-law, in-laws, family boundaries, holiday stress, extended family"
+ },
+ {
+  "n": 259,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Honoring Difficult or Abusive Parents",
+  "alt": "Fifth Commandment dilemma, \"daddy issues\", controlling/narcissistic parent",
+  "kw": "abusive parent, honoring toxic parents, boundaries with mom/dad, estrangement"
+ },
+ {
+  "n": 260,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Adult Children of Family Dysfunction",
+  "alt": "Codependency, walking on eggshells, early adult roles, generational trauma",
+  "kw": "dysfunctional family, codependency, childhood wounds, breaking cycles"
+ },
+ {
+  "n": 261,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Sandwich Generation Caregiving",
+  "alt": "Caretaking times two (kids + aging parents), role reversal, sibling tension",
+  "kw": "sandwich generation, caring for elderly parents, overwhelmed adult child"
+ },
+ {
+  "n": 262,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Empty Nest & Launching Adult Children",
+  "alt": "Quiet house loneliness, loss of parental purpose, marital re-adjustment",
+  "kw": "empty nest, kids moved out, letting go of adult children, second half"
+ },
+ {
+  "n": 263,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Teen Peer Pressure & Integrity Battles",
+  "alt": "Cheating on exams, party scene pull, teasing for faith, double life",
+  "kw": "teen peer pressure, Christian teenager, academic honesty, bullied for faith"
+ },
+ {
+  "n": 264,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "College Faith Testing & Campus Isolation",
+  "alt": "Secular professors, dorm loneliness, graduation uncertainty, campus ministry",
+  "kw": "college student, campus faith, doubting in university, post-grad direction"
+ },
+ {
+  "n": 265,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Youth Identity & Body/Tech Pressures",
+  "alt": "Early smartphone regret, comparison, anxiety, seeking safe mentors",
+  "kw": "teen anxiety, teen smartphones, youth identity, fitting in, mentors"
+ },
+ {
+  "n": 266,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, and Generational Dynamics",
+  "name": "Grandparenting & Generational Legacy",
+  "alt": "Passing down faith, blessing grandchildren, wisdom in older years",
+  "kw": "grandparents, spiritual legacy, praying grandmother, mentoring youth"
+ },
+ {
+  "n": 267,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Acute Medical Crisis & Hospitalization",
+  "alt": "Heart attack, stroke, emergency surgery, ICU vigil, sudden injury",
+  "kw": "hospital, before surgery, medical emergency, heart attack, stroke, fear"
+ },
+ {
+  "n": 268,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Cancer Diagnosis & Treatment",
+  "alt": "\"Don't Waste Your Cancer\", chemotherapy exhaustion, remission/relapse",
+  "kw": "cancer, diagnosis shock, chemo, tumor, terminal prognosis, healing prayer"
+ },
+ {
+  "n": 269,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Chronic Illness & Invisible Pain",
+  "alt": "Long-term disease, fibromyalgia, Paul's \"thorn in the flesh\", bodily decline",
+  "kw": "chronic pain, fibromyalgia, invisible illness, lifelong disease, healing prayer"
+ },
+ {
+  "n": 270,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Physical Disability & Rehabilitation",
+  "alt": "Acquired injury, mobility loss, paralysis, adaptive living, bodily grief",
+  "kw": "disability, wheelchair, rehab, chronic condition, body limitations, dignity"
+ },
+ {
+  "n": 271,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Sleep Disorders & Insomnia",
+  "alt": "Sleepless nights, racing thoughts at 3 AM, nightmares, sleep deprivation",
+  "kw": "insomnia, can't sleep, nightmares, restless nights, exhausted, peace at bed"
+ },
+ {
+  "n": 272,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Body Image & Body Dysmorphia",
+  "alt": "Hatred of appearance, aging anxiety, comparison, BDD, vanity vs. shame",
+  "kw": "body image, body dysmorphia, hating my body, weight shame, appearance"
+ },
+ {
+  "n": 273,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Eating Disorders & Disordered Eating",
+  "alt": "Anorexia nervosa, bulimia, binge eating, orthorexia, ARFID, food control",
+  "kw": "eating disorder, anorexia, bulimia, bingeing, purging, food addiction"
+ },
+ {
+  "n": 274,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Clinical Anxiety & Phobias",
+  "alt": "Generalized anxiety disorder (GAD), social anxiety, agoraphobia, claustrophobia",
+  "kw": "GAD, social anxiety, phobia, separation anxiety, chronic panic, therapy"
+ },
+ {
+  "n": 275,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Clinical Depression & Mood Disorders",
+  "alt": "Major depressive disorder, persistent depression, PMDD, seasonal darkness",
+  "kw": "clinical depression, medication stigma, psychiatric care, darkness, numbness"
+ },
+ {
+  "n": 276,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Bipolar Disorder & Mood Instability",
+  "alt": "Manic highs, depressive crashes, emotional volatility, medical management",
+  "kw": "bipolar, mania, mood swings, mental illness in church, stability, support"
+ },
+ {
+  "n": 277,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Trauma, PTSD & Flashbacks",
+  "alt": "Post-traumatic stress, hyperarousal, body memory, avoidance, startle reflex",
+  "kw": "PTSD, trauma, flashbacks, triggers, nervous system, trauma counseling"
+ },
+ {
+  "n": 278,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Childhood Abuse Survival",
+  "alt": "Surviving sexual, physical, or emotional abuse; child maltreatment recovery",
+  "kw": "childhood abuse, survivor, healing trauma, broken trust, safety"
+ },
+ {
+  "n": 279,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Moral Injury & Spiritual Wounding",
+  "alt": "Soul wound from combat, betrayal, or witnessed atrocity; shattered worldview",
+  "kw": "moral injury, military trauma, veteran guilt, betrayed conscience, chaplain"
+ },
+ {
+  "n": 280,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Suicidal Ideation & Self-Harm",
+  "alt": "Wanting to die, cutting, self-injury, desire to disappear, crisis survival",
+  "kw": "suicidal thoughts, suicide prevention, self-harm, cutting, wanting to end life"
+ },
+ {
+  "n": 281,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Survivor Guilt",
+  "alt": "Guilt after surviving accident, war, illness, or loved one's suicide",
+  "kw": "survivor guilt, why did I live, suicide bereavement, heavy conscience"
+ },
+ {
+  "n": 282,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Postpartum & Perinatal Mental Health",
+  "alt": "Perinatal depression, postnatal/postpartum depression (PPD), postpartum psychosis, PMDD",
+  "kw": "postpartum depression, postnatal anxiety, maternal mental health, support"
+ },
+ {
+  "n": 283,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Neurodivergence in Christian Life",
+  "alt": "ADHD, autism spectrum, high-masking, sensory overload in loud worship",
+  "kw": "ADHD, autism, neurodivergent Christian, sensory overwhelm, focus in prayer"
+ },
+ {
+  "n": 284,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Psychosis & Severe Mental Illness",
+  "alt": "Schizophrenia, delusions, hallucinations, psychiatric hospitalization",
+  "kw": "schizophrenia, psychosis, mental illness, stigma, discerning medical vs spiritual"
+ },
+ {
+  "n": 285,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Personality & Attachment Disorders",
+  "alt": "Borderline (BPD), avoidant, histrionic, obsessive-compulsive personality, insecure attachment",
+  "kw": "BPD, attachment wounds, fear of abandonment, emotional dysregulation"
+ },
+ {
+  "n": 286,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Addiction Recovery & Relapse Prevention",
+  "alt": "12-Step faith recovery, Celebrate Recovery, sobriety, crossover addictions",
+  "kw": "addiction recovery, sobriety, sponsor, accountability, relapse prevention"
+ },
+ {
+  "n": 287,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Aging & Cultural Invisibility",
+  "alt": "Growing old, bodily decline, losing independence, Psalm 92 fruitfulness",
+  "kw": "aging, elderly, senior citizen, feeling forgotten, declining strength"
+ },
+ {
+  "n": 288,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Dementia, Alzheimer's & Memory Loss",
+  "alt": "Neurocognitive decline, forgetting family, nursing home transition, dignity",
+  "kw": "dementia, Alzheimer's, memory loss, parent forgetting me, nursing home"
+ },
+ {
+  "n": 289,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Caregiver Fatigue & Exhaustion",
+  "alt": "Caring for ill spouse/parent, resentment and guilt, isolation, respite need",
+  "kw": "caregiver burnout, caregiving stress, caring for sick spouse, exhausted"
+ },
+ {
+  "n": 290,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Hospice & Palliative Care",
+  "alt": "Comfort-focused terminal care, pain management, palliative sedation",
+  "kw": "hospice, palliative care, managing severe pain, terminal illness support"
+ },
+ {
+  "n": 291,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "End-of-Life Medical Decisions",
+  "alt": "Pulling life support, ventilators, feeding tubes, DNR orders, brain death",
+  "kw": "life support, advance directives, DNR, feeding tube, extraordinary care"
+ },
+ {
+  "n": 292,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Euthanasia, Assisted Suicide & Organ Donation",
+  "alt": "Mercy killing debate, right-to-die pressure, organ/tissue donation ethics",
+  "kw": "euthanasia, assisted suicide, organ donation, sanctity of life, bioethics"
+ },
+ {
+  "n": 293,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Facing One's Own Impending Death",
+  "alt": "Terminal peace vs. death-bed fear, Puritan death-bed assurance, preparing to die",
+  "kw": "dying, facing death, fear of dying, heaven hope, final testament"
+ },
+ {
+  "n": 294,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Loss of a Spouse (Widowhood)",
+  "alt": "Widow/widower grief, solitary meals, financial/identity upheaval",
+  "kw": "widow, widower, spouse died, grieving husband/wife, lonely after loss"
+ },
+ {
+  "n": 295,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Loss of a Child",
+  "alt": "Bereaved parent nightmare, shattering grief, enduring lament",
+  "kw": "child died, loss of son/daughter, bereaved mother/father, tragic loss"
+ },
+ {
+  "n": 296,
+  "domain": 10,
+  "domain_name": "Physical Health, Mental Health, Trauma, and End-of-Life",
+  "name": "Loss of a Parent, Friend & Funeral Grief",
+  "alt": "Burial vs. cremation questions, memorial service, grief milestones",
+  "kw": "parent died, friend died, funeral, cremation ethics, mourning, comfort"
+ },
+ {
+  "n": 297,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Discerning Calling & Career Direction",
+  "alt": "Vocation, purpose in life, choosing a profession, using God-given talents",
+  "kw": "calling, career choice, God's will for job, vocation, purpose, graduation"
+ },
+ {
+  "n": 298,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Work Feeling Meaningless",
+  "alt": "Vocational disillusionment, mundane labor, thorns and thistles, drudgery",
+  "kw": "meaningless work, bored at job, dead-end job, glorifying God in monotony"
+ },
+ {
+  "n": 299,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Workplace Moments of Conscience",
+  "alt": "Ethical compromise pressure, lying for company, convictions vs. paycheck",
+  "kw": "workplace ethics, compromised values, forced to lie, standing firm at work"
+ },
+ {
+  "n": 300,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Toxic Workplace & Hostile Boss",
+  "alt": "Bullying manager, office politics, blame rolling down, fear-based culture",
+  "kw": "toxic workplace, harsh boss, difficult coworker, quitting toxic job"
+ },
+ {
+  "n": 301,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Workplace Discrimination & Unfairness",
+  "alt": "Passed over for faith/race/sex/disability, stereotyping, retaliation",
+  "kw": "workplace discrimination, unfair treatment, bias, advocating for rights"
+ },
+ {
+  "n": 302,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Whistleblowing & Resigning on Principle",
+  "alt": "Reporting corruption, speaking truth to power, costly integrity, firing",
+  "kw": "whistleblowing, resigning for conscience, fired for faith, integrity"
+ },
+ {
+  "n": 303,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Workaholism & Career Idolatry",
+  "alt": "Defining self-worth by job, overworking, busyness idol, neglecting soul/family",
+  "kw": "workaholic, overworking, careerism, identity in job, never resting"
+ },
+ {
+  "n": 304,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Work-Life & Family Imbalance",
+  "alt": "Chronic exhaustion, absent parent, sacrificing home for promotion",
+  "kw": "work-life balance, too busy, tired parents, priorities, time management"
+ },
+ {
+  "n": 305,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Job Loss, Layoffs & Unemployment",
+  "alt": "Redundancy, prolonged job search, rejection emails, provider anxiety",
+  "kw": "unemployed, laid off, fired, job hunting, financial fear, trusting God"
+ },
+ {
+  "n": 306,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Career Failure & Setback",
+  "alt": "Failed business, demotion, unrealized ambition, \"success through failure\"",
+  "kw": "failure, business collapsed, demoted, humbled ambition, starting over"
+ },
+ {
+  "n": 307,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Financial Hardship & Poverty",
+  "alt": "Inability to pay rent/bills, food insecurity, scraping by, economic strain",
+  "kw": "financial crisis, poverty, can't pay bills, rent worry, God's provision"
+ },
+ {
+  "n": 308,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Debt Burden & Bankruptcy",
+  "alt": "Crushing loans, credit card stress, bankruptcy conscience, debt repayment",
+  "kw": "in debt, bankruptcy, loans, credit cards, financial bondage, repayment"
+ },
+ {
+  "n": 309,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Foreclosure, Inflation & Bad Economy",
+  "alt": "Losing home, rising living costs, recession fear, economic instability",
+  "kw": "foreclosure, inflation, recession, losing house, economic anxiety"
+ },
+ {
+  "n": 310,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Materialism & Consumerism",
+  "alt": "Lifestyle creep, buying to cope, shopping addiction, Vanity Fair, status",
+  "kw": "materialism, consumerism, overspending, shopping addiction, discontent"
+ },
+ {
+  "n": 311,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Wealth Stewardship & Temptations of Affluence",
+  "alt": "Rich Christian dilemmas, complacency, trust in riches, guarding humility",
+  "kw": "wealth, rich Christian, affluence, investing, stock market, stewardship"
+ },
+ {
+  "n": 312,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Tithing, Offerings & Generous Giving",
+  "alt": "Firstfruits, gross vs. net debate, cheerful giver, giving during debt",
+  "kw": "tithing, offering, how much to give, charity, supporting church/missions"
+ },
+ {
+  "n": 313,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Financial Conflict in Marriage",
+  "alt": "Separate accounts debate, spending clashes, disagreeing on giving, secrecy",
+  "kw": "money fights, marital finances, budgeting together, financial betrayal"
+ },
+ {
+  "n": 314,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Lending, Borrowing & Fraud Dilemmas",
+  "alt": "Co-signing loans, usury, unpaid debts, business partnership with unbelievers",
+  "kw": "lending money, co-signing, business partner, contracts, honesty, taxes"
+ },
+ {
+  "n": 315,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Christian Entrepreneurship & Business Ethics",
+  "alt": "Building an honest company, ethical marketing, MLM discernment, profit",
+  "kw": "entrepreneurship, Christian business, ethical sales, MLM, integrity"
+ },
+ {
+  "n": 316,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Employer Ethics & Worker Exploitation",
+  "alt": "Paying fair living wages, treating employees justly, corporate greed",
+  "kw": "Christian employer, fair wages, leadership ethics, worker justice"
+ },
+ {
+  "n": 317,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Working in Morally Gray Industries",
+  "alt": "Jobs selling alcohol/tobacco, acting/modeling, military/law enforcement",
+  "kw": "career ethics, entertainment industry, bartender, military service, gray areas"
+ },
+ {
+  "n": 318,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Homelessness & Benevolence Ministry",
+  "alt": "Housing loss, responding to beggars, enabling vs. helping, shelters",
+  "kw": "homeless, benevolence, helping beggars, housing crisis, mercy ministry"
+ },
+ {
+  "n": 319,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Retirement Transition & Loss of Identity",
+  "alt": "\"Rethinking Retirement\", losing daily structure/usefulness, aging purpose",
+  "kw": "newly retired, retirement anxiety, losing role, finishing strong for Christ"
+ },
+ {
+  "n": 320,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Finances, and Stewardship",
+  "name": "Estate Planning, Inheritance & Wills",
+  "alt": "Last will and testament, leaving an inheritance, stewardship after death",
+  "kw": "estate planning, will, inheritance disputes, legacy giving, stewardship"
+ },
+ {
+  "n": 321,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Finding a Healthy Church",
+  "alt": "Discerning sound doctrine, relocating, consumer churchianity, loneliness",
+  "kw": "finding a church, healthy church, new city, visiting churches, belonging"
+ },
+ {
+  "n": 322,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Accountability, Mentoring & Discipleship",
+  "alt": "\"Iron sharpens iron\", spiritual direction, small groups, vulnerable friendship",
+  "kw": "accountability partner, mentor, spiritual director, small group, discipleship"
+ },
+ {
+  "n": 323,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Serving & Finding Place in Church",
+  "alt": "Volunteering, using gifts, feeling underutilized or unappreciated in ministry",
+  "kw": "serving church, volunteering, spiritual gifts, finding ministry fit"
+ },
+ {
+  "n": 324,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Worship Style & Liturgical Disagreements",
+  "alt": "Hymns vs. contemporary music, liturgy, dress codes, instruments, traditions",
+  "kw": "worship music, liturgy, church traditions, instruments, drums, head coverings"
+ },
+ {
+  "n": 325,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Evangelism Anxiety & Witnessing Fear",
+  "alt": "Afraid to share faith, offending family/friends, feeling inadequate to answer",
+  "kw": "fear of witnessing, sharing testimony, evangelism, apologetics, workplace witness"
+ },
+ {
+  "n": 326,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Discipling New Converts",
+  "alt": "Helping new believers, guarding against false conversion, mentoring",
+  "kw": "new Christian, follow-up, baptism prep, teaching basics, spiritual parenting"
+ },
+ {
+  "n": 327,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Church Conflict, Cliques & Gossip",
+  "alt": "Petty disputes, insider cliques, power struggles, critical congregants",
+  "kw": "church conflict, cliques, church gossip, difficult church members, disunity"
+ },
+ {
+  "n": 328,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Church Splits & Denominational Division",
+  "alt": "Leaving a church, secondary-issue fights, sheep stealing, theological rifts",
+  "kw": "church split, leaving church, denominational fight, cessationist debate, rift"
+ },
+ {
+  "n": 329,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Church Discipline & Excommunication",
+  "alt": "Matthew 18 confrontation, disfellowshipping, shunning, restoration of fallen",
+  "kw": "church discipline, confrontation, rebuking sin, excommunication, shunning"
+ },
+ {
+  "n": 330,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Church Hurt & Betrayal by Believers",
+  "alt": "Wounded by church family, hypocrisy of Christians, trust shattered",
+  "kw": "church hurt, hurt by Christians, betrayed at church, walking away, healing"
+ },
+ {
+  "n": 331,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Spiritual Abuse & Authoritarian Control",
+  "alt": "High-control church/cult, coercive shepherd, weaponized Scripture, fear",
+  "kw": "spiritual abuse, controlling pastor, cult, authoritarian church, manipulation"
+ },
+ {
+  "n": 332,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Religious Trauma Syndrome (RTS)",
+  "alt": "Faith-induced C-PTSD, fear conditioning, nightmares, identity loss after exit",
+  "kw": "religious trauma, RTS, recovering from cult, high-control group trauma"
+ },
+ {
+  "n": 333,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Clergy Scandal & Abuse Cover-Ups",
+  "alt": "Fallen pastor, moral failure of respected leader, institutional betrayal",
+  "kw": "pastor scandal, moral failure, church cover-up, fallen leader, disillusioned"
+ },
+ {
+  "n": 334,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Pastor Worship & Celebrity Church Culture",
+  "alt": "Idolizing charismatic leaders, platform ego, consumer churchianity",
+  "kw": "celebrity pastor, pastor worship, personality cult, megachurch consumerism"
+ },
+ {
+  "n": 335,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Spiritual Bypassing & Toxic Positivity",
+  "alt": "\"Just pray more\", suppressing pain with Bible clichés, forced Sunday smile",
+  "kw": "spiritual bypassing, toxic positivity, minimizing grief, fake Christian smile"
+ },
+ {
+  "n": 336,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Prosperity Gospel Disillusionment",
+  "alt": "Word of Faith recovery, \"name it and claim it\" trauma, blamed for sickness",
+  "kw": "prosperity gospel, word of faith, health and wealth, blamed for lack of faith"
+ },
+ {
+  "n": 337,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Pastoral & Ministry Burnout",
+  "alt": "Clergy exhaustion, emotional depletion, cynicism, wanting to quit ministry",
+  "kw": "pastoral burnout, ministry exhaustion, exhausted pastor, leaving ministry"
+ },
+ {
+  "n": 338,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Compassion Fatigue & Vicarious Trauma",
+  "alt": "Secondary traumatic stress, helper numbness, fixer exhaustion, over-empathy",
+  "kw": "compassion fatigue, vicarious trauma, counselor burnout, caring too much"
+ },
+ {
+  "n": 339,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Ministry Discontentment & Comparison",
+  "alt": "Korah's envy, comparing church size/stats, feeling overlooked in calling",
+  "kw": "ministry envy, discontent in ministry, numbers idol, feeling unsuccessful"
+ },
+ {
+  "n": 340,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Ministry Financial & Organizational Strain",
+  "alt": "Shrinking offerings, church debt, governance clashes, staff layoffs",
+  "kw": "church budget crisis, ministry finances, church board conflict, mission drift"
+ },
+ {
+  "n": 341,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Bi-Vocational & Small-Church Exhaustion",
+  "alt": "Tentmaking fatigue, doing everything alone, rural/small church discouragement",
+  "kw": "bi-vocational pastor, tentmaking, small church stress, overworked leader"
+ },
+ {
+  "n": 342,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Pastor's Kid (PK) & Clergy Family Pressure",
+  "alt": "Living in the fishbowl, perfectionism, borrowed faith, frequent moves, doubt",
+  "kw": "pastor's kid, PK struggles, preacher's kid, clergy wife, fishbowl life"
+ },
+ {
+  "n": 343,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Missionary Calling & Cross-Cultural Service",
+  "alt": "Leaving home, support raising, short-term vs. long-term missions, unreached",
+  "kw": "missionary, world missions, support raising, cross-cultural calling, 10/40"
+ },
+ {
+  "n": 344,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Missionary Culture Shock, Team Conflict & MKs",
+  "alt": "Third-culture kids, missionary attrition, language fatigue, re-entry grief",
+  "kw": "culture shock, missionary kid, MK struggles, mission team conflict, attrition"
+ },
+ {
+  "n": 345,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Sabbatical & Pastoral Restoration",
+  "alt": "Stepping back to rest, healing after failure or burnout, church renewal",
+  "kw": "sabbatical, pastoral restoration, rest for ministers, recovery, renewal"
+ },
+ {
+  "n": 346,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Ministry, and Spiritual Trauma",
+  "name": "Ecumenism & Interdenominational Tension",
+  "alt": "Cooperating across traditions without compromising truth, unity vs. doctrine",
+  "kw": "ecumenism, Catholic-Protestant-Orthodox dialogue, church unity, non-essentials"
+ },
+ {
+  "n": 347,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Social Media Idolatry & Compulsive Scrolling",
+  "alt": "Phone addiction, reaching for screen before prayer, digital distraction",
+  "kw": "social media addiction, phone idol, Instagram/TikTok, screen boundaries"
+ },
+ {
+  "n": 348,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Doomscrolling & News/Disaster Anxiety",
+  "alt": "Compulsive bad-news consumption, algorithmic dread, crisis overload",
+  "kw": "doomscrolling, anxious from news, war headlines, disaster content, fear"
+ },
+ {
+  "n": 349,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Online Comparison & Curated Perfectionism",
+  "alt": "Highlight-reel envy, selfie culture, idealized identity distress, adequacy",
+  "kw": "social media comparison, envy online, selfie culture, feeling inadequate"
+ },
+ {
+  "n": 350,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Digital Boredom & Dopamine Fatigue",
+  "alt": "\"Brain rot\", short attention span, overstimulated numbness, hollow pleasure",
+  "kw": "digital boredom, brain rot, dopamine fatigue, can't focus, restless scrolling"
+ },
+ {
+  "n": 351,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "FOMO, Ringxiety & Technostress",
+  "alt": "Fear of missing out, phantom notification anxiety, constant-alert fatigue",
+  "kw": "FOMO, ringxiety, technostress, always-on stress, unable to unplug"
+ },
+ {
+  "n": 352,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Connected Loneliness & Disembodied Faith",
+  "alt": "Virtual relationships replacing presence, Gnostic screen living, hollow ties",
+  "kw": "lonely online, disembodied relationships, texting without friends, isolation"
+ },
+ {
+  "n": 353,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "AI & Faith Dilemmas",
+  "alt": "Turning to AI for spiritual guidance, AI sermons, chatbot companionship, ethics",
+  "kw": "AI and Christianity, AI pastor/confessional, AI sermons, chatbot loneliness"
+ },
+ {
+  "n": 354,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Online Echo Chambers & Parasocial Bonds",
+  "alt": "Algorithmic tribalism, one-way influencer dependency, blocking dissent",
+  "kw": "echo chamber, parasocial influencer, Christian social media bubble"
+ },
+ {
+  "n": 355,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Online Outrage Addiction & Quarreling",
+  "alt": "Calling fellow believers heretics online, keyboard cruelty, polemic fights",
+  "kw": "online arguments, Christian social media fights, outrage addiction, tribalism"
+ },
+ {
+  "n": 356,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Cyberbullying, Trolling & Digital Cruelty",
+  "alt": "Online harassment, anonymous attacks, hate speech, digital exploitation",
+  "kw": "cyberbullying, online hate, trolled for faith, digital harassment, cruelty"
+ },
+ {
+  "n": 357,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Misinformation & Conspiracy Theories",
+  "alt": "Fake news, QAnon/apocalyptic rabbit holes, speed over truth, gullibility",
+  "kw": "misinformation, fake news, conspiracy theories, discernment, truth online"
+ },
+ {
+  "n": 358,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Video Gaming Addiction & Virtual Escapism",
+  "alt": "Internet gaming disorder (IGD), escaping real responsibilities into worlds",
+  "kw": "gaming addiction, video games, escapism, neglecting family for gaming"
+ },
+ {
+  "n": 359,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Entertainment & Media Discernment",
+  "alt": "Secular music, movies, anime, fiction, violence/obscenity boundaries",
+  "kw": "secular music, movies, TV, anime, Christian entertainment, conscience"
+ },
+ {
+  "n": 360,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Performative Faith & Personal Branding",
+  "alt": "Collecting clicks instead of disciples, monetizing spirituality, vanity",
+  "kw": "Christian influencer, personal branding, virtue signaling, clout chasing"
+ },
+ {
+  "n": 361,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Attention Fragmentation & Biblical Illiteracy",
+  "alt": "Inability to read long Scripture, fragmented prayer, bite-sized faith",
+  "kw": "short attention span, biblical illiteracy, distracted devotions, shallow faith"
+ },
+ {
+  "n": 362,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Digital Compartmentalization",
+  "alt": "Living fractured online vs. Sunday persona, hidden browser life, integrity",
+  "kw": "compartmentalization, secret online life, digital hypocrisy, wholeness"
+ },
+ {
+  "n": 363,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Cyberchondria & Health-Search Anxiety",
+  "alt": "Compulsive symptom Googling, medical panic loops, fear of illness",
+  "kw": "cyberchondria, Googling symptoms, health anxiety, hypochondria, panic"
+ },
+ {
+  "n": 364,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Smartphone Parenting & Online Predation",
+  "alt": "Giving phone too early, teen safety, filters, modeling offline presence",
+  "kw": "kids and smartphones, screen time parenting, online predators, digital safety"
+ },
+ {
+  "n": 365,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Virtual/Hybrid Church vs. Embodied Assembly",
+  "alt": "Zoom church convenience vs. physical sacraments, homebound access",
+  "kw": "online church, livestreaming church, skipping physical gathering, hybrid"
+ },
+ {
+  "n": 366,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Secular Culture Clash & Cancel Culture Fear",
+  "alt": "Social ostracism for biblical ethics, censorship, walking on eggshells",
+  "kw": "cancel culture, anti-Christian culture, woke/DEI debates, fear of speaking"
+ },
+ {
+  "n": 367,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Self-Help, Therapy Culture & Personality Typing",
+  "alt": "Enneagram/MBTI discernment, \"live your truth\", psychologizing sin",
+  "kw": "therapy culture, self-help, Enneagram, MBTI, \"be yourself\", worldview"
+ },
+ {
+  "n": 368,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Modesty, Tattoos, Piercings & Appearance",
+  "alt": "Clothing standards, makeup, hair, body art, cultural expression vs. vanity",
+  "kw": "modesty, tattoos, piercings, fashion, Christian appearance, legalism"
+ },
+ {
+  "n": 369,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Holiday Stress, Commercialism & Holiday Grief",
+  "alt": "Christmas perfectionism, Valentine's loneliness, Halloween conscience, empty chair",
+  "kw": "holiday depression, Christmas stress, alone on holidays, Halloween debate"
+ },
+ {
+  "n": 370,
+  "domain": 13,
+  "domain_name": "Digital Age, Technology, Media, and Cultural Pressures",
+  "name": "Eco-Anxiety, Climate Grief & Creation Care",
+  "alt": "Ecological grief, eco-spiritual grief, environmental guilt, fatalism vs. hope",
+  "kw": "eco-anxiety, climate grief, creation care, environment, doom, hope"
+ },
+ {
+  "n": 371,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Authoritarian Surveillance & State Repression",
+  "alt": "Secret police, state-controlled churches, Sinicization, banning Bibles",
+  "kw": "state persecution, surveillance, police raid, authoritarian regime, censorship"
+ },
+ {
+  "n": 372,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Religious Nationalism & \"Otherisation\"",
+  "alt": "Treated as anti-national/foreign, vigilante harassment, cultural erasure",
+  "kw": "religious nationalism, second-class citizen, otherisation, nationalist mob"
+ },
+ {
+  "n": 373,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Extremist Violence & Church Arson",
+  "alt": "Militant raids, village burning, bombed churches, mass killings, terror",
+  "kw": "extremist attack, church burned, mob violence, terrorists, displaced village"
+ },
+ {
+  "n": 374,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Martyrdom & Readiness to Die for Christ",
+  "alt": "Faithful witness unto death, homologetis (confessor), costly confession",
+  "kw": "martyrdom, dying for Jesus, refusing to deny Christ, persecuted courage"
+ },
+ {
+  "n": 375,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Underground Church & Secret Believers",
+  "alt": "Crypto-Christians, house-church hiding, fear of betrayal, secret worship",
+  "kw": "underground church, secret Christian, hidden Bible, house church raid"
+ },
+ {
+  "n": 376,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Anti-Conversion Laws & False Charges",
+  "alt": "Fabricated \"forced conversion\" claims, police harassment, bail/court cycles",
+  "kw": "anti-conversion law, false accusation, arrested for prayer meeting, legal fees"
+ },
+ {
+  "n": 377,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Blasphemy Accusations & Unjust Imprisonment",
+  "alt": "Mob threats over blasphemy laws, imprisoned for faith, solitary cell",
+  "kw": "blasphemy law, Christian prisoner, jailed for faith, wrongful arrest"
+ },
+ {
+  "n": 378,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Forced Reconversion & Burial Denial",
+  "alt": "Ghar Wapsi coercion, barred from village cemetery, casteist burial bans",
+  "kw": "forced reconversion, denial of burial rights, village banishment, intimidation"
+ },
+ {
+  "n": 379,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Economic Boycott & Livelihood Loss for Faith",
+  "alt": "Refused rations/water/wood, fired for converting, degrading forced labor",
+  "kw": "economic boycott, fired for faith, denied rations, poverty from persecution"
+ },
+ {
+  "n": 380,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Abduction, Forced Conversion & Forced Marriage",
+  "alt": "Kidnapping of Christian girls/women, captive trauma, ransom/rescue",
+  "kw": "abducted Christian, forced marriage, kidnapping, rescuing persecuted women"
+ },
+ {
+  "n": 381,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Convert Family Rejection & Ostracism",
+  "alt": "Disowned by parents, cut off from weddings/community, exile from home",
+  "kw": "disowned for faith, family rejected me, convert ostracism, lonely convert"
+ },
+ {
+  "n": 382,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Polite Persecution & Cultural Marginalization",
+  "alt": "Legal restrictions on religious liberty, workplace/campus ridicule, fines",
+  "kw": "polite persecution, religious freedom, mocked for faith, marginalized"
+ },
+ {
+  "n": 383,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Caste Discrimination Inside & Outside Church",
+  "alt": "Dalit/tribal marginalization, caste endogamy, segregated worship/burial",
+  "kw": "caste discrimination, Dalit Christian, untouchability, church casteism"
+ },
+ {
+  "n": 384,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Syncretism & Mixing Folk Religion",
+  "alt": "Blending animism/idolatry with gospel, dual allegiance, compromised worship",
+  "kw": "syncretism, folk religion, mixing faiths, dual allegiance, cultural idols"
+ },
+ {
+  "n": 385,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Fear of Witchcraft, Curses & Evil Eye",
+  "alt": "Witch accusations, generational curses, fear of shamans/spirits, deliverance",
+  "kw": "witchcraft fear, generational curse, evil eye, accused of witchcraft, spirits"
+ },
+ {
+  "n": 386,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Cultural Festivals, Rites & Food Offered to Idols",
+  "alt": "Navigating Diwali/Holi/Navratri/Mardi Gras/traditional rites, idol food",
+  "kw": "cultural festivals, traditional customs, idol food, honoring elders biblically"
+ },
+ {
+  "n": 387,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Arranged Marriage, Dowry & Family Honor",
+  "alt": "Coerced matchmaking, dowry pressure, honor-shame conflict, inter-caste",
+  "kw": "arranged marriage, dowry ethics, honor-shame culture, marrying in Christ"
+ },
+ {
+  "n": 388,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Diaspora Faith & Generational Conflict",
+  "alt": "Immigrant church enclaves, second-gen identity, homeland nostalgia",
+  "kw": "diaspora Christian, immigrant church, generational clash, cultural identity"
+ },
+ {
+  "n": 389,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Political Polarization & Partisan Idolatry",
+  "alt": "Toxic partisan hate, fractured church over elections, \"us vs. them\" tribalism",
+  "kw": "political polarization, election anxiety, partisan church, peacemaking"
+ },
+ {
+  "n": 390,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Christian Nationalism & Ideological Extremism",
+  "alt": "Fusing gospel with national/ethnic dominance, triumphalism, political rage",
+  "kw": "Christian nationalism, political violence, triumphalism, kingdom vs empire"
+ },
+ {
+  "n": 391,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Voting & Civic Conscience Dilemmas",
+  "alt": "\"Lesser of two evils\", running for office, jury duty, patriotism vs. heaven",
+  "kw": "voting ethics, politics, civic duty, flag allegiance, public square"
+ },
+ {
+  "n": 392,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Civil Disobedience vs. Submitting to Government",
+  "alt": "Romans 13 vs. Acts 5:29 (\"obey God rather than men\"), unjust laws, protest",
+  "kw": "civil disobedience, obeying government, peaceful protest, unjust laws"
+ },
+ {
+  "n": 393,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Racial Reconciliation & Systemic Injustice",
+  "alt": "Healing historical wounds, multi-ethnic church challenges, restorative justice",
+  "kw": "racial reconciliation, social justice, multi-ethnic ministry, reparations"
+ },
+ {
+  "n": 394,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "War, Combat & Military Deployment",
+  "alt": "Deployment separation, post-deployment reintegration, combat grief, chaplaincy",
+  "kw": "military deployment, soldier faith, war anxiety, military family, chaplain"
+ },
+ {
+  "n": 395,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Conscientious Objection, Pacifism & Just War",
+  "alt": "Killing in war conscience, self-defense ethics, nuclear dread, peacemaking",
+  "kw": "just war, pacifism, conscientious objector, self-defense, weapons ethics"
+ },
+ {
+  "n": 396,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Refugees, Immigration & Forced Displacement",
+  "alt": "Asylum care, internally displaced persons (IDPs), border ethics, exile trauma",
+  "kw": "refugee crisis, displaced believers, asylum, immigration ethics, stranger care"
+ },
+ {
+  "n": 397,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Natural Disasters & Community Catastrophe",
+  "alt": "Earthquakes, floods, fires, pandemics, collective trauma, disaster relief",
+  "kw": "natural disaster, earthquake, flood, pandemic, collective grief, relief"
+ },
+ {
+  "n": 398,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Crime Victimization, False Accusation & Lawsuits",
+  "alt": "Violent crime trauma, wrongful arrest, litigation vs. mediation, restitution",
+  "kw": "victim of crime, robbery, falsely accused, lawsuit, mediation, justice"
+ },
+ {
+  "n": 399,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Prison Incarceration & Reentry",
+  "alt": "Behind bars isolation, prison conversion, stigma after release, prison ministry",
+  "kw": "prison, incarcerated, inmate ministry, reentry, family of prisoner, grace"
+ },
+ {
+  "n": 400,
+  "domain": 14,
+  "domain_name": "Persecution, Global Church, Justice, and Public-Square Realities",
+  "name": "Global Poverty, Hunger & Human Rights Advocacy",
+  "alt": "Caring for \"the least of these\", fighting oppression, humanitarian mercy",
+  "kw": "global poverty, hunger, human rights, orphan care, charity, advocacy"
+ }
+]

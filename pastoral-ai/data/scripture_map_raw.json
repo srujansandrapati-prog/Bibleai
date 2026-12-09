@@ -1,0 +1,3602 @@
+[
+ {
+  "n": 1,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Joy & Exultation",
+  "kw": "joy, gladness, simchah, chara, agalliasis, delight",
+  "verses": "Neh 8:10; Ps 16:11; Jn 15:11; 1 Pet 1:8; Jude 24",
+  "counsel": "Anchor joy in God's presence and salvation, not fluctuating moods; never weaponize joy to silence lament."
+ },
+ {
+  "n": 2,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Deep Gladness & Cheerfulness",
+  "kw": "glad, cheerful, happy, ashrei, me'ushar, osher",
+  "verses": "Ps 1:1–2; Prov 17:22; Acts 2:46; Rom 12:8; 2 Cor 9:7",
+  "counsel": "Distinguish gladness grown from honest emotional living from forced toxic positivity."
+ },
+ {
+  "n": 3,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Peace & Wholeness",
+  "kw": "peace, wholeness, harmony, shalom, eirene",
+  "verses": "Num 6:24–26; Isa 26:3; Jn 14:27; Rom 5:1; Col 3:15",
+  "counsel": "Teach shalom as holistic restoration with God and neighbor, not mere conflict avoidance."
+ },
+ {
+  "n": 4,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Serenity, Calm & Tranquility",
+  "kw": "calm, serene, tranquil, quiet, still, galene",
+  "verses": "Ps 23:2; Ps 131:2; Isa 30:15; Mk 4:39; 1 Thess 4:11",
+  "counsel": "Invite savoring safe stillness as a gift of trust rather than demanding serene feelings during panic."
+ },
+ {
+  "n": 5,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Contentment & Sufficiency",
+  "kw": "content, satisfied, enough, autarkeia",
+  "verses": "Ps 23:1; Phil 4:11–13; 1 Tim 6:6–8; Heb 13:5",
+  "counsel": "Frame contentment as Christ-strengthened trust in plenty or need—not passive resignation to injustice."
+ },
+ {
+  "n": 6,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Gratitude & Thanksgiving",
+  "kw": "grateful, thankful, appreciative, eucharistia, yadah",
+  "verses": "Ps 100:4; Ps 103:1–5; Col 3:15–17; 1 Thess 5:18",
+  "counsel": "Notice 1 Thess 5:18 says give thanks in—not for—all circumstances; honor grief alongside gratitude."
+ },
+ {
+  "n": 7,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Hope & Expectant Waiting",
+  "kw": "hope, expectant, resilient, tikvah, qavah, elpis",
+  "verses": "Ps 42:5; Isa 40:31; Lam 3:21–24; Rom 5:3–5; Heb 6:19",
+  "counsel": "Explain qavah as active, taut expectancy anchored in resurrection—not wishful thinking."
+ },
+ {
+  "n": 8,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Awe, Wonder & Reverence",
+  "kw": "awe, wonder, amazed, revered, yirah, thambos",
+  "verses": "Exod 15:11; Job 38:1–7; Ps 8:3–4; Ps 33:8; Heb 12:28",
+  "counsel": "Cultivate creaturely wonder at God's vastness to shrink self-absorption and digital boredom."
+ },
+ {
+  "n": 9,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Adoration & Worshipful Delight",
+  "kw": "adore, praise, magnify, shachah, halel, proskuneo",
+  "verses": "Ps 27:4; Ps 63:1–5; Ps 145:1–3; Rev 4:11; Rev 5:12",
+  "counsel": "Direct delight toward God's own beauty and holiness, not merely His material gifts."
+ },
+ {
+  "n": 10,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Aesthetic Appreciation",
+  "kw": "beauty, nature, art, craftsmanship, yafah, tov",
+  "verses": "Gen 1:31; Exod 31:3–5; Ps 19:1–4; Ps 104:24; Eccl 3:11",
+  "counsel": "Affirm sensory beauty and artistry as pointers to the Creator's goodness, countering Gnostic disembodiment."
+ },
+ {
+  "n": 11,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Relief & Deliverance",
+  "kw": "relieved, rescued, freed, yeshuah, anakoufisi",
+  "verses": "Ps 30:11; Ps 40:1–3; Ps 116:7–8; Ps 126:1–3; 2 Cor 1:10",
+  "counsel": "Pause to name and commemorate deliverance (\"Ebenezer\") before rushing into the next crisis."
+ },
+ {
+  "n": 12,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Security, Safety & Refuge",
+  "kw": "safe, secure, protected, refuge, tsur, machseh",
+  "verses": "Deut 33:27; Ps 46:1–3; Ps 91:1–4; Prov 18:10; Jn 10:28–29",
+  "counsel": "Ground safety in God's unbreakable keeping, not immunity from earthly danger or loss."
+ },
+ {
+  "n": 13,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Confidence & Holy Boldness",
+  "kw": "confident, bold, courageous, parrhesia",
+  "verses": "Josh 1:9; Prov 28:1; Acts 4:29–31; Eph 3:12; Heb 4:16",
+  "counsel": "Root boldness in Christ's blood and Spirit, distinguishing humble courage from prideful brashness."
+ },
+ {
+  "n": 14,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Triumph & Victory in Christ",
+  "kw": "victory, overcoming, conqueror, triumph, nikao",
+  "verses": "1 Cor 15:57; 2 Cor 2:14; Rom 8:37; 1 Jn 5:4; Rev 12:11",
+  "counsel": "Frame triumph through the Lamb's cross, guarding against worldly triumphalism or arrogance."
+ },
+ {
+  "n": 15,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Inspiration & Moral Elevation",
+  "kw": "inspired, uplifted, elevated, moved, kama muta",
+  "verses": "Phil 4:8; Heb 10:24; Heb 11:32–40; Heb 12:1–2",
+  "counsel": "Channel admiration of saintly excellence into concrete imitation of Christ rather than hero-worship."
+ },
+ {
+  "n": 16,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Enthusiasm, Zeal & Fervor",
+  "kw": "eager, ardent, fervent, zealous, zelos, hwyl",
+  "verses": "Ps 69:9; Rom 12:11; Gal 4:18; Tit 2:14; Col 3:23",
+  "counsel": "Pair spiritual fervor with wisdom and rest so zeal does not curdle into fanaticism or burnout."
+ },
+ {
+  "n": 17,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Curiosity & Desire to Learn",
+  "kw": "curious, interested, engaged, inquiry, study",
+  "verses": "Prov 2:1–6; Prov 18:15; Prov 25:2; Acts 17:11; Lk 2:46",
+  "counsel": "Welcome honest intellectual inquiry as faithful discipleship, steering clear of nosy gossip or occult curiosity."
+ },
+ {
+  "n": 18,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Amusement, Laughter & Play",
+  "kw": "humor, laughter, playful, eutrapelia, cheerful",
+  "verses": "Gen 21:6; Ps 126:2; Prov 15:13; Eccl 3:4; Zech 8:5",
+  "counsel": "Honor wholesome humor as refreshing social glue while guarding against coarse joking or cruelty (Eph 5:4)."
+ },
+ {
+  "n": 19,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Refreshment & Rejuvenation",
+  "kw": "refreshed, renewed, restored, revived, rested",
+  "verses": "Ps 23:3; Prov 11:25; Jer 31:25; Matt 11:28–30; Phlm 7",
+  "counsel": "Receive bodily and spiritual renewal gratefully as God's design for finite creatures."
+ },
+ {
+  "n": 20,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Fulfillment & Soul Satisfaction",
+  "kw": "fulfilled, satisfied, abundant life, saba",
+  "verses": "Ps 34:8; Ps 63:5; Ps 107:9; Isa 55:1–2; Jn 6:35",
+  "counsel": "Contrast fleeting dopamine hits with enduring spiritual feasting where there is no harmful excess."
+ },
+ {
+  "n": 21,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Anticipation & Eager Expectancy",
+  "kw": "eager, looking forward, longing, apokaradokia",
+  "verses": "Ps 130:5–6; Rom 8:19–25; Phil 1:20; Tit 2:13; Rev 22:20",
+  "counsel": "Orient anticipation toward Christ's return and faithful daily obedience rather than anxious control."
+ },
+ {
+  "n": 22,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Belonging & Welcomed Acceptance",
+  "kw": "belonging, welcomed, home, huiothesia",
+  "verses": "Ps 68:6; Rom 15:7; Eph 1:5–6; Eph 2:19; 1 Pet 2:9–10",
+  "counsel": "Distinguish gospel belonging (being fully known and loved) from anxious \"fitting in\" through conformity."
+ },
+ {
+  "n": 23,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Feeling Seen, Known & Cherished",
+  "kw": "seen, known, treasured, beloved, El Roi, dod",
+  "verses": "Gen 16:13; Ps 139:1–18; Isa 43:1–4; Zeph 3:17; 1 Jn 3:1",
+  "counsel": "Reinforce that God delights in His children by grace, healing performative insecurity."
+ },
+ {
+  "n": 24,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Vicarious Joy (Rejoicing with Others)",
+  "kw": "freudenfreude, mudita, gladsomeness, shared joy",
+  "verses": "Lk 1:58; Lk 15:6–10; Rom 12:15; 1 Cor 12:26; Phil 2:17–18",
+  "counsel": "Cultivate celebrating another's blessing as a direct spiritual antidote to envy and comparison."
+ },
+ {
+  "n": 25,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Parental & Communal Pride (Nakhes)",
+  "kw": "healthy pride, joyful honor, nakhes, kauchema",
+  "verses": "Prov 23:24; 2 Cor 7:4; 1 Thess 2:19–20; 3 Jn 4",
+  "counsel": "Affirm humble delight in a child's or disciple's faithfulness while guarding against boastful status-seeking."
+ },
+ {
+  "n": 26,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Warm Hospitality & Fellowship",
+  "kw": "cozy fellowship, gezelligheid, koinonia, warmth",
+  "verses": "Ps 133:1; Acts 2:42–47; Rom 12:13; 1 Jn 1:3",
+  "counsel": "Celebrate embodied meals and unhurried presence as tangible remedies for digital-age isolation."
+ },
+ {
+  "n": 27,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Surprised Astonishment at Grace",
+  "kw": "surprised, stunned, amazed, unexpected mercy",
+  "verses": "Ps 126:1; Isa 43:19; Lk 5:26; Acts 3:10; Eph 3:20",
+  "counsel": "Let unexpected mercies deepen worship without turning surprises into entitled expectations."
+ },
+ {
+  "n": 28,
+  "domain": 1,
+  "domain_name": "Positive Emotions and Uplifting States",
+  "name": "Foreboding Joy",
+  "kw": "waiting for the other shoe to drop, bracing for loss",
+  "verses": "Ps 112:7; Ps 118:24; Lam 3:22–23; Matt 6:34; Jas 1:17",
+  "counsel": "Name trauma-learned dread of happiness gently; practice gratitude in the present without demanding future control."
+ },
+ {
+  "n": 29,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Covenant Steadfast Love",
+  "kw": "agape, hesed, unconditional, sacrificial love",
+  "verses": "Exod 34:6; Jn 13:34–35; Rom 5:8; 1 Cor 13:4–7; 1 Jn 4:7–19",
+  "counsel": "Root agape in God's prior love; clarify that keeping \"no record of wrongs\" never forbids documenting abuse."
+ },
+ {
+  "n": 30,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Brotherly Affection & Friendship",
+  "kw": "friendship, philia, ahavah, loyalty, chaver",
+  "verses": "1 Sam 18:1; Prov 17:17; Prov 27:6, 9; Jn 15:13–15; Rom 12:10",
+  "counsel": "Cultivate mutual, embodied Christian friendships that carry joy and sorrow together."
+ },
+ {
+  "n": 31,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Familial Bond & Affection",
+  "kw": "family love, storge, protective care, mishpacha",
+  "verses": "Ruth 1:16–17; Ps 103:13; Isa 49:15; Rom 1:31 (neg.); 1 Tim 5:8",
+  "counsel": "Honor natural family affection while placing loyalty to Christ above idolatrous tribalism (Matt 10:37)."
+ },
+ {
+  "n": 32,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Visceral Compassion & Mercy",
+  "kw": "compassion, mercy, splagchnizomai, rachamim",
+  "verses": "Ps 145:8–9; Matt 9:36; Lk 7:13; Lk 10:33; Col 3:12",
+  "counsel": "Distinguish incarnational compassion from patronizing pity; let gut-level mercy drive tangible relief."
+ },
+ {
+  "n": 33,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Empathy & Sympathetic Presence",
+  "kw": "empathy, solidarity, weeping with, sumpatheo",
+  "verses": "Job 2:13; Jn 11:35; Rom 12:15; 1 Cor 12:26; Heb 4:15",
+  "counsel": "Sit in pain without fixing, minimizing, or competing; presence validates sufferers before words are spoken."
+ },
+ {
+  "n": 34,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Kindness & Benevolent Warmth",
+  "kw": "kindness, tenderhearted, chrestotes, gentle care",
+  "verses": "Prov 11:17; Prov 31:26; Rom 2:4; Eph 4:32; Tit 3:4",
+  "counsel": "Pair kindness with honesty; true kindness never hides sin or flatters to keep false peace."
+ },
+ {
+  "n": 35,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Goodness & Moral Integrity",
+  "kw": "goodness, uprightness, tov, agathosune, wholeness",
+  "verses": "Ps 15:1–5; Prov 10:9; Rom 15:14; Gal 5:22; Eph 5:9",
+  "counsel": "Define integrity as undivided wholeness across public, private, and digital compartments."
+ },
+ {
+  "n": 36,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Patience with People",
+  "kw": "forbearance, long-tempered, makrothumia, slow to anger",
+  "verses": "Prov 15:18; Prov 16:32; 1 Cor 13:4; Eph 4:2; 1 Thess 5:14",
+  "counsel": "Remind counselees how patiently God bears with them; patience is strong restraint, not enabling harm."
+ },
+ {
+  "n": 37,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Endurance Under Trials",
+  "kw": "perseverance, steadfastness, hupomone, fortitude",
+  "verses": "Rom 5:3–4; 2 Cor 4:16–18; Jas 1:2–4; Heb 12:1–3",
+  "counsel": "Frame endurance as hope-filled remaining under pressure—not white-knuckled stoicism alone."
+ },
+ {
+  "n": 38,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Gentleness & Meekness",
+  "kw": "meekness, gentleness, strength under control, prautes",
+  "verses": "Num 12:3; Matt 5:5; Matt 11:29; Gal 6:1; 1 Pet 3:15",
+  "counsel": "Clarify meekness is harnessed strength modeled by Christ, never passivity or cowardice."
+ },
+ {
+  "n": 39,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Humility & Lowliness",
+  "kw": "humble, lowly, realistic self-view, tapeinophrosune",
+  "verses": "Mic 6:8; Isa 57:15; Phil 2:3–8; Jas 4:6; 1 Pet 5:5–6",
+  "counsel": "Define humility as honest dependence on God—neither arrogance nor toxic self-hatred."
+ },
+ {
+  "n": 40,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Self-Control & Temperance",
+  "kw": "self-control, mastery, sobriety, egkrateia",
+  "verses": "Prov 25:28; 1 Cor 9:25–27; Gal 5:23; 2 Tim 1:7; 2 Pet 1:6",
+  "counsel": "Frame temperance as Spirit-enabled freedom from addiction and impulse, not joyless austerity."
+ },
+ {
+  "n": 41,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Faithfulness & Loyalty",
+  "kw": "faithful, reliable, trustworthy, emunah, pistis",
+  "verses": "Prov 20:6; Lam 3:23; Matt 25:21; Lk 16:10; 1 Cor 4:2",
+  "counsel": "Encourage steady fidelity in small unseen duties rather than chasing dramatic spiritual highs."
+ },
+ {
+  "n": 42,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Forgiveness & Releasing Debt",
+  "kw": "forgive, pardon, release, charizomai, aphiemi, salach",
+  "verses": "Ps 103:12; Matt 18:21–35; Eph 4:32; Col 3:13",
+  "counsel": "Clearly separate forgiveness (releasing vengeance to God) from reconciliation (which requires repentance and safety)."
+ },
+ {
+  "n": 43,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Reconciliation & Peacemaking",
+  "kw": "peacemaker, restore, mend, bridge-building, eirenopoios",
+  "verses": "Matt 5:9, 23–24; Rom 12:18; 2 Cor 5:18–20; Jas 3:17–18",
+  "counsel": "Honor Rom 12:18's guardrail (\"if possible, as far as it depends on you\"); never coerce false peace."
+ },
+ {
+  "n": 44,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Generosity & Charity",
+  "kw": "generous, almsgiving, tzedakah, cheerful giving",
+  "verses": "Deut 15:7–11; Prov 11:24–25; Lk 6:38; 2 Cor 8:1–9; 2 Cor 9:6–11",
+  "counsel": "Root giving in Christ's poverty for our sake—never in transactional \"give-to-get\" prosperity claims."
+ },
+ {
+  "n": 45,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Hospitality to Strangers",
+  "kw": "hospitality, welcome, philoxenia, open table",
+  "verses": "Lev 19:33–34; Job 31:32; Lk 14:12–14; Rom 12:13; Heb 13:2; 1 Pet 4:9",
+  "counsel": "Shift from curated entertaining to humble table-sharing with outsiders, singles, and the vulnerable."
+ },
+ {
+  "n": 46,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Courage & Fortitude",
+  "kw": "brave, fortitude, steadfast, fearless, andreia",
+  "verses": "Deut 31:6; Josh 1:6–9; Ps 27:1, 14; 1 Cor 16:13; Acts 4:13",
+  "counsel": "Frame courage not as absence of fear, but faithful obedience in Christ's presence despite fear."
+ },
+ {
+  "n": 47,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Wisdom, Prudence & Discernment",
+  "kw": "wisdom, prudent, discerning, chokhmah, diakrisis",
+  "verses": "Prov 1:7; Prov 3:5–6; Matt 10:16; Phil 1:9–10; Jas 1:5; Jas 3:17",
+  "counsel": "Seek wisdom through Scripture, prayer, and godly counselors rather than chasing secret signs."
+ },
+ {
+  "n": 48,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Justice, Fairness & Equity",
+  "kw": "justice, righteous advocacy, mishpat, fairness",
+  "verses": "Deut 16:20; Prov 31:8–9; Isa 1:17; Mic 6:8; Matt 23:23",
+  "counsel": "Hold justice and mercy together; defend the voiceless as worship of the God who hates oppression."
+ },
+ {
+  "n": 49,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Honesty & Truthfulness",
+  "kw": "truth, honesty, candor, emet, no deceit",
+  "verses": "Prov 12:22; Zech 8:16; Jn 8:32; Eph 4:15, 25; Col 3:9",
+  "counsel": "Pair truth with love (Eph 4:15); reject both cowardly evasion and brutal \"truth-telling\" without grace."
+ },
+ {
+  "n": 50,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Diligence & Stewardship",
+  "kw": "diligent, steady labor, faithful management",
+  "verses": "Prov 6:6–8; Prov 10:4; Prov 21:5; Col 3:23–24; 2 Pet 1:5",
+  "counsel": "Encourage steady, sustainable craftsmanship without tipping into anxious workaholism."
+ },
+ {
+  "n": 51,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Vulnerability & Relational Courage",
+  "kw": "open-hearted, honest weakness, transparent",
+  "verses": "Ps 62:8; 2 Cor 6:11–13; 2 Cor 12:9–10; Jas 5:16; 1 Jn 1:7",
+  "counsel": "Teach wise vulnerability in safe, trustworthy community—not reckless oversharing with unsafe people."
+ },
+ {
+  "n": 52,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Healthy Relational Boundaries",
+  "kw": "boundaries, saying no, stewardship, limits",
+  "verses": "Prov 4:23; Prov 25:17; Mk 1:35–38; Lk 5:16; Gal 6:2, 5",
+  "counsel": "Distinguish heavy burdens we share (Gal 6:2) from personal loads each must carry (Gal 6:5); Jesus Himself withdrew."
+ },
+ {
+  "n": 53,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Trust & Trustworthiness",
+  "kw": "trust, reliability, keeping oaths, aman, batach",
+  "verses": "Ps 37:3–5; Ps 56:3; Prov 3:5; Matt 5:37; 1 Cor 13:7",
+  "counsel": "Remember trust in God is unconditional, whereas human trust after betrayal must be rebuilt through fruit."
+ },
+ {
+  "n": 54,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Admiration & Honoring Others",
+  "kw": "honor, esteem, respect, timao, kabed",
+  "verses": "Rom 12:10; Rom 13:7; Phil 2:3; 1 Thess 5:12–13; 1 Pet 2:17",
+  "counsel": "Practice sincere appreciation without flattery, envy, or idolizing human leaders."
+ },
+ {
+  "n": 55,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Magnanimity & Greatness of Soul",
+  "kw": "noble-minded, generous spirit, greatness in service",
+  "verses": "Ps 131:1; Isa 32:8; Mk 10:43–45; Phil 3:13–14",
+  "counsel": "Pursue high Christlike excellence guided by humility, serving the lowly rather than seeking status."
+ },
+ {
+  "n": 56,
+  "domain": 2,
+  "domain_name": "Love, Relational Virtues and Moral Character",
+  "name": "Respect, Courtesy & Civility",
+  "kw": "courteous, gracious speech, honor, gentle answer",
+  "verses": "Prov 15:1; Rom 12:17; Col 4:6; Tit 3:2; 1 Pet 3:8",
+  "counsel": "Model charitable civility that holds firm conviction without contempt or dehumanization."
+ },
+ {
+  "n": 57,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Acute Grief & Bereavement",
+  "kw": "grief, mourning, bereavement, loss, klaio, dakruo",
+  "verses": "Ps 34:18; Matt 5:4; Jn 11:35; 1 Thess 4:13–18; Rev 21:4",
+  "counsel": "Sit quietly and weep first; never say \"they are in a better place\" to shut down fresh tears."
+ },
+ {
+  "n": 58,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Deep Consuming Sorrow & Anguish",
+  "kw": "anguish, agony, crushed, yagon, odune, agonia",
+  "verses": "Job 6:2–4; Ps 6:6–7; Ps 31:9–10; Isa 53:3; Lk 22:44; Rom 9:2",
+  "counsel": "Validate physical and spiritual depletion in yagon; point to Gethsemane where Christ knew visceral anguish."
+ },
+ {
+  "n": 59,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Brokenheartedness & Crushed Spirit",
+  "kw": "brokenhearted, shattered, crushed, shabar, daka",
+  "verses": "Ps 34:18; Ps 51:17; Ps 147:3; Isa 61:1–3; Lk 4:18",
+  "counsel": "Assure sufferers that God draws closer to broken hearts rather than pulling back in disappointment."
+ },
+ {
+  "n": 60,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Prolonged / Complicated Grief",
+  "kw": "persistent grief, unending sorrow, stuck mourning",
+  "verses": "Ps 13:1–2; Ps 77:1–9; Ps 88:1–18; Rom 8:26",
+  "counsel": "Normalize non-linear grief timelines; encourage grief therapy when sorrow becomes clinically impairing."
+ },
+ {
+  "n": 61,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Anticipatory Grief",
+  "kw": "watching slow decline, terminal waiting, dread of loss",
+  "verses": "Ps 31:14–15; Ps 56:8; Lam 3:22–26; 2 Cor 4:16–18",
+  "counsel": "Name the hidden exhaustion of grieving someone still alive; honor both tears and daily tender presence."
+ },
+ {
+  "n": 62,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Disenfranchised Grief",
+  "kw": "unrecognized loss, silent grief, unvalidated sorrow",
+  "verses": "1 Sam 1:10–15; Ps 38:9; Ps 56:8; Ps 142:3–4",
+  "counsel": "Validate losses society overlooks (infertility, dementia caregiving, estranged relatives, lost dreams)."
+ },
+ {
+  "n": 63,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Holiday & Anniversary Grief",
+  "kw": "empty chair, holiday blues, anniversary pain",
+  "verses": "Eccl 3:1–4; Ps 42:4; Isa 43:2; Matt 11:28–30; Mk 6:31",
+  "counsel": "Release pressure to perform \"magical holidays\"; encourage simple, sustainable remembrance rituals."
+ },
+ {
+  "n": 64,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Melancholy & Heavy-Heartedness",
+  "kw": "melancholy, gloomy, downcast, lype, tristitia",
+  "verses": "Ps 42:5, 11; Ps 43:5; Prov 14:13; Prov 15:13; 2 Cor 6:10",
+  "counsel": "Avoid shaming melancholic temperaments; practice gentle self-talk toward God while checking physical health."
+ },
+ {
+  "n": 65,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Disappointment & Unmet Dreams",
+  "kw": "disappointed, let down, hope deferred, thwarted",
+  "verses": "Prov 13:12; Prov 19:21; Hab 3:17–19; Lk 24:17–21",
+  "counsel": "Let people voice dashed hopes like the Emmaus disciples before tracing how Christ walks beside them."
+ },
+ {
+  "n": 66,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Disappointment with God",
+  "kw": "God seems unfair/silent/hidden, unanswered prayer",
+  "verses": "Job 23:1–10; Ps 10:1; Ps 22:1–2; Hab 1:2–4; Matt 11:2–6",
+  "counsel": "Never label honest disappointment as fake faith; invite bold lament while remembering the cross anchors confidence in God's care."
+ },
+ {
+  "n": 67,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Discouragement & Loss of Heart",
+  "kw": "discouraged, fainthearted, losing steam, athumia",
+  "verses": "Deut 31:8; Josh 1:9; Isa 40:29–31; 2 Cor 4:1, 16; Gal 6:9",
+  "counsel": "Address physical depletion alongside spiritual encouragement; remind believers God does not despise small starts."
+ },
+ {
+  "n": 68,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Hopelessness & Despair",
+  "kw": "despair, pit, wits' end, Slough of Despond, hopeless",
+  "verses": "Ps 40:1–3; Ps 88:1–18; Lam 3:18–24; 2 Cor 1:8–10; 2 Cor 4:8–9",
+  "counsel": "Do not argue a despairing soul out of pain; lend your hope, stay physically present, and check for suicide risk."
+ },
+ {
+  "n": 69,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Resignation & Defeated Passivity",
+  "kw": "giving up, fatalism, numb surrender, helplessness",
+  "verses": "Ps 27:13–14; Isa 42:3; Matt 12:20; Rom 15:13; Heb 10:35–36",
+  "counsel": "Distinguish faithful surrender (active trust in God) from hopeless resignation (stopping prayer and care)."
+ },
+ {
+  "n": 70,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Regret Over Past Choices",
+  "kw": "regret, \"if only,\" missed chances, remorse",
+  "verses": "Ps 103:10–14; Isa 43:18–19; Rom 8:1; Phil 3:13–14",
+  "counsel": "Acknowledge real loss honestly without rehearsing self-punishment; bring regret under Christ's finished grace."
+ },
+ {
+  "n": 71,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Grief Over \"Wasted Years\"",
+  "kw": "locust years, late start, squandered youth/time",
+  "verses": "Joel 2:25–27; Matt 20:1–16; Rom 8:28–29; Eph 5:15–16",
+  "counsel": "Apply Joel 2:25 faithfully: time does not rewind, yet God deepens communion and multiplies future fruitfulness."
+ },
+ {
+  "n": 72,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Nostalgia & Longing for the Past",
+  "kw": "nostalgia, bittersweet memory, \"good old days\"",
+  "verses": "Eccl 7:10; Ps 42:4; Ps 77:10–12; Isa 43:18–19; Hag 2:3–9",
+  "counsel": "Honor cherished memories without letting romanticized yesterdays blind believers to God's present work."
+ },
+ {
+  "n": 73,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Homesickness & Spiritual Exile",
+  "kw": "hiraeth, saudade, toska, pilgrim ache, exile",
+  "verses": "Ps 84:1–2; Ps 137:1–4; Jn 14:1–3; Heb 11:13–16; 1 Pet 2:11",
+  "counsel": "Frame deep earthly longing as a pointer to our true home with God (C. S. Lewis's \"made for another world\")."
+ },
+ {
+  "n": 74,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Loneliness & Social Isolation",
+  "kw": "lonely, alone, isolated, alienated, desert owl",
+  "verses": "Gen 2:18; Ps 25:16; Ps 68:6; Ps 102:6–7; Jn 14:18; 2 Tim 4:16–17",
+  "counsel": "Never bypass loneliness with \"you have Jesus, so you aren't alone\"; embody Acts 2:42–47 community actively."
+ },
+ {
+  "n": 75,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Feeling Invisible or Overlooked",
+  "kw": "unseen, forgotten, insignificant, El Roi",
+  "verses": "Gen 16:13; Ps 139:1–4; Isa 49:14–16; Lk 12:6–7; Mk 12:41–44",
+  "counsel": "Affirm personal dignity by noticing, naming, and inviting overlooked members into meaningful church life."
+ },
+ {
+  "n": 76,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Rejection & Abandonment",
+  "kw": "rejected, unwanted, cast off, forsaken",
+  "verses": "Ps 27:10; Isa 53:3; Isa 54:6–10; Jn 6:37; Heb 13:5",
+  "counsel": "Point to the rejected Savior who bore abandonment on the cross so believers will never be cast out."
+ },
+ {
+  "n": 77,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Betrayal by a Close Friend",
+  "kw": "betrayal, Judas wound, treachery, backstabbing",
+  "verses": "Ps 41:9; Ps 55:12–14; Matt 26:47–50; 2 Tim 4:16–18",
+  "counsel": "Validate why betrayal by intimates cuts far deeper than enemy hostility; Christ shares this exact scar."
+ },
+ {
+  "n": 78,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Heartbreak & Romantic Breakup",
+  "kw": "broken heart, breakup, unrequited grief, devastation",
+  "verses": "Ps 34:18; Ps 73:25–26; Ps 147:3; Lam 3:22–24; 2 Cor 1:3–4",
+  "counsel": "Give space to mourn the shattered dream honestly; avoid rushing to \"God has someone better for you\"."
+ },
+ {
+  "n": 79,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Self-Pity & Victim Spiraling",
+  "kw": "self-pity, wallowing, \"woe is me,\" martyr complex",
+  "verses": "1 Kgs 19:10, 18; Ps 42:5; Jon 4:1–11; 2 Cor 12:9–10",
+  "counsel": "Distinguish honest grief (turning to God) from self-pity (turning inward); gently re-anchor in God's broader story."
+ },
+ {
+  "n": 80,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Emotional Numbness & Detachment",
+  "kw": "numb, empty, flat, dissociated, shut down",
+  "verses": "Ps 22:14–15; Ps 143:4; Ezek 36:26; Mk 9:24; Rom 8:26",
+  "counsel": "Recognize numbness as a common trauma/grief protective response, not hardhearted rebellion; move slowly."
+ },
+ {
+  "n": 81,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Bittersweetness",
+  "kw": "mingled joy and tears, mono no aware, sorrowful yet rejoicing",
+  "verses": "Ezra 3:12–13; Jn 16:20–22; 2 Cor 6:10; 1 Pet 1:6–8",
+  "counsel": "Celebrate Scripture's realism: Christians do not have to choose between weeping and rejoicing—both coexist."
+ },
+ {
+  "n": 82,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Comparative Suffering",
+  "kw": "\"others have it worse,\" minimizing own pain",
+  "verses": "Ps 62:8; Matt 11:28; 1 Cor 12:26; Heb 4:15–16",
+  "counsel": "Stop minimizing suffering—as Ed Welch warns, shrinking pain keeps us from bringing it honestly to Jesus."
+ },
+ {
+  "n": 83,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Existential Boredom & Monotony",
+  "kw": "bored, weary routine, emptiness, hebel, vanity",
+  "verses": "Eccl 1:2–8; Eccl 3:11–13; Ps 90:17; Col 3:17, 23",
+  "counsel": "Use Ecclesiastes to frame boredom as a God-ordained hunger pang pointing to eternity, not a flaw to medicate with screens."
+ },
+ {
+  "n": 84,
+  "domain": 3,
+  "domain_name": "Sorrow, Grief, Disappointment and Suffering",
+  "name": "Weariness from Prolonged Trials",
+  "kw": "exhausted, worn out, battle-weary, depleted",
+  "verses": "Exod 17:12; Ps 6:2–3; Isa 40:28–31; Matt 11:28–30; Heb 12:3",
+  "counsel": "Offer Aaron-and-Hur practical support to hold up weary arms alongside rest, food, and short prayers."
+ },
+ {
+  "n": 85,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Everyday Worry & Divided Mind",
+  "kw": "worry, anxious care, distracted, merimna, carefulness",
+  "verses": "Ps 55:22; Prov 12:25; Matt 6:25–34; Phil 4:5–7; 1 Pet 5:7",
+  "counsel": "Begin with God's nearness and care before giving commands; guide concrete casting via prayer and community."
+ },
+ {
+  "n": 86,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Acute Fear & Quaking Dread",
+  "kw": "afraid, dread, quaking, pachad, charadah, phobos",
+  "verses": "Ps 27:1–3; Ps 34:4; Ps 56:3–4; Isa 41:10, 13; Isa 43:1–2",
+  "counsel": "Distinguish protective warning fear from paralyzing dread; trust coexists with fear and gradually quiets it."
+ },
+ {
+  "n": 87,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Panic, Terror & Overwhelm",
+  "kw": "panic, terror, flooding, eimah, overwhelmed",
+  "verses": "Ps 55:4–5; Ps 61:2; Ps 91:5; Ps 142:3; Mk 4:37–40",
+  "counsel": "Calm the body first (slow breathing, safe presence); offer one short anchor phrase rather than long lectures."
+ },
+ {
+  "n": 88,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Cowardice & Timidity",
+  "kw": "timid, cowardly, shrinking back, deilia",
+  "verses": "Josh 1:6–9; Prov 29:25; 2 Tim 1:7; Heb 10:39; Acts 4:29",
+  "counsel": "Note 2 Tim 1:7 addresses ministry cowardice, not anxiety disorders; pray for Spirit-given power, love, and steadiness."
+ },
+ {
+  "n": 89,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Fear of the Future & Uncertainty",
+  "kw": "uncertainty, ambiguphobia, catastrophic \"what ifs\"",
+  "verses": "Prov 3:5–6; Matt 6:34; Jas 4:13–15; Heb 13:8; Ps 31:15",
+  "counsel": "Redirect \"gifted prophet\" catastrophic imagination back to daily bread and God's unchanging character."
+ },
+ {
+  "n": 90,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Fear of Man & People-Pleasing",
+  "kw": "peer pressure, approval-seeking, codependent fear",
+  "verses": "Prov 29:25; Isa 51:12–13; Jn 12:43; Gal 1:10; 1 Thess 2:4",
+  "counsel": "Apply Ed Welch's lens: shrink bloated human opinions by growing awe of God's loving gaze."
+ },
+ {
+  "n": 91,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Fear of Failure & Perfectionism",
+  "kw": "perfectionism, never enough, performance dread",
+  "verses": "Ps 103:13–14; Ps 130:3–4; Rom 5:1–2; 2 Cor 12:9; Phil 1:6",
+  "counsel": "Expose perfectionism as subtle self-salvation; rest in Christ's finished righteousness and gradual growth."
+ },
+ {
+  "n": 92,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Fear of Death & Mortality",
+  "kw": "thanatophobia, dying dread, fear of the grave",
+  "verses": "Ps 23:4; Jn 11:25–26; 1 Cor 15:54–57; Heb 2:14–15",
+  "counsel": "Preach Spurgeon's comfort: Christ entered the grave ahead of us, stripping death of its sting and bondage."
+ },
+ {
+  "n": 93,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Fear of Hell & Damnation",
+  "kw": "hadephobia, fear of judgment, terror of wrath",
+  "verses": "Jn 3:16–18; Jn 5:24; Rom 8:1, 31–39; 1 Jn 4:17–18",
+  "counsel": "Address childhood fear-based religious conditioning gently; somatic safety and gospel assurance heal what debate cannot."
+ },
+ {
+  "n": 94,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Rapture Anxiety & End-Times Dread",
+  "kw": "left behind fear, apocalyptic panic, prophecy terror",
+  "verses": "Matt 24:36; Jn 14:1–3; 1 Thess 4:13–18; 1 Thess 5:4–11",
+  "counsel": "Emphasize 1 Thess 4:18—eschatology was written to comfort believers, never terrify them; limit apocalyptic media."
+ },
+ {
+  "n": 95,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Imposter Syndrome & Inadequacy",
+  "kw": "fraud feeling, unqualified, inferior, self-doubt",
+  "verses": "Exod 4:10–12; Judg 6:14–16; 1 Cor 1:26–29; 2 Cor 3:5; Eph 2:10",
+  "counsel": "Shift focus from self-inspection to Christ's sufficiency: God qualifies the weak rather than recruiting the flawless."
+ },
+ {
+  "n": 96,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Insecurity & Low Self-Worth",
+  "kw": "insecure, worthless, unlovable, fragile ego",
+  "verses": "Gen 1:27; Ps 139:13–16; Isa 43:4; Eph 1:3–6; 1 Jn 3:1",
+  "counsel": "Ground worth in imago Dei and costly redemption, not shifting social approval or metrics."
+ },
+ {
+  "n": 97,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Righteous Moral Indignation",
+  "kw": "moral outrage, aganaktesis, anger at injustice",
+  "verses": "Mk 3:5; Mk 10:14; Jn 2:13–17; Ps 97:10; Eph 4:26",
+  "counsel": "Validate holy anger at abuse and cruelty while guarding against self-righteousness or sinful retaliation."
+ },
+ {
+  "n": 98,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Settled Lingering Anger",
+  "kw": "simmering anger, orge, ka'as, smoldering hurt",
+  "verses": "Ps 4:4; Prov 14:29; Eph 4:26–27; Jas 1:19–20",
+  "counsel": "Probe beneath anger for underlying hurt, fear, or unmet idolatrous desires; resolve before sunset."
+ },
+ {
+  "n": 99,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Explosive Rage & Outbursts",
+  "kw": "rage, fury, temper, thumos, za'am, road rage",
+  "verses": "Prov 15:18; Prov 22:24–25; Prov 29:11; Gal 5:20; Eph 4:31; Col 3:8",
+  "counsel": "Name uncontrolled thumos plainly as destructive sin; combine repentance with safety plans and anger counseling."
+ },
+ {
+  "n": 100,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Provoked Resentment",
+  "kw": "resentful, nursing grudges, parorgismos, score-keeping",
+  "verses": "Lev 19:18; Prov 19:11; Eph 4:26–27; Col 3:13; 1 Pet 2:23",
+  "counsel": "Expose how rehearsed grievances hand the devil a foothold; choose honest confrontation or gracious release."
+ },
+ {
+  "n": 101,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Corrosive Bitterness",
+  "kw": "bitter, poisoned spirit, pikria, marah, unforgiving",
+  "verses": "Acts 8:23; Rom 3:14; Eph 4:31–32; Heb 12:15",
+  "counsel": "Uproot bitterness early before it defiles many; replace rehearsed wrongs with cross-centered grace and lament."
+ },
+ {
+  "n": 102,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Frustration, Irritation & Impatience",
+  "kw": "annoyed, exasperated, cranky, tiskul, short fuse",
+  "verses": "Prov 14:29; Prov 19:11; Eccl 7:8–9; 1 Cor 13:4–5; Jas 1:19",
+  "counsel": "Pause to diagnose bodily fatigue and hidden control expectations beneath everyday irritability."
+ },
+ {
+  "n": 103,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Contempt, Scorn & Disgust",
+  "kw": "contempt, looking down, moral superiority, CAD triad",
+  "verses": "Prov 11:12; Matt 5:22; Lk 18:9–14; Rom 14:10; Jas 3:9",
+  "counsel": "Confront contempt as dehumanizing pride that corrodes marriages and churches; recover awe at shared imago Dei."
+ },
+ {
+  "n": 104,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Hatred & Vengefulness",
+  "kw": "hate, malice, revenge, payback, retaliation",
+  "verses": "Lev 19:18; Prov 20:22; Matt 5:43–44; Rom 12:17–21; 1 Jn 3:15",
+  "counsel": "Entrust ultimate vengeance to God's just court (Rom 12:19), breaking the chain of retaliatory evil."
+ },
+ {
+  "n": 105,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Anger Toward God",
+  "kw": "mad at God, blaming God, protesting Providence",
+  "verses": "Job 7:11; Ps 10:1; Ps 44:23–24; Jer 20:7; Jon 4:1–4",
+  "counsel": "Distinguish humble lament (toward God) from hardened defiance (against God); invite raw honesty without lecturing."
+ },
+ {
+  "n": 106,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Convicted Moral Guilt",
+  "kw": "godly sorrow, conscience prick, lupe kata Theon",
+  "verses": "Ps 32:1–5; Ps 51:1–12; 2 Cor 7:10; 1 Jn 1:8–9",
+  "counsel": "Welcome healthy guilt as a signpost toward confession, restitution, and liberating grace—not self-loathing."
+ },
+ {
+  "n": 107,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Remorse After Repentance",
+  "kw": "self-condemnation, unable to \"forgive oneself\"",
+  "verses": "Ps 103:12; Isa 1:18; Isa 43:25; Mic 7:18–19; Rom 8:1; 1 Jn 3:20",
+  "counsel": "Point out that self-punishment subtly treats Christ's cross as insufficient; receive God's verdict over feelings."
+ },
+ {
+  "n": 108,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Toxic Shame & Worthlessness",
+  "kw": "ashamed, defiled, hiding, bosheth, core defect",
+  "verses": "Gen 3:21; Ps 34:5; Isa 54:4; Isa 61:7; Heb 12:2; 1 Pet 2:6",
+  "counsel": "Separate guilt (act) from shame (identity); show how Jesus touched the unclean and bore our naked shame."
+ },
+ {
+  "n": 109,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Honor-Shame Disgrace",
+  "kw": "loss of face, family dishonor, collective shame",
+  "verses": "Isa 53:3–5; Lk 15:22; Heb 2:11; 1 Pet 2:6–10; 1 Pet 4:14",
+  "counsel": "Proclaim the honor-restoring gospel: Christ absorbs disgrace and confers royal family honor on believers."
+ },
+ {
+  "n": 110,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Humiliation & Public Exposure",
+  "kw": "humiliated, mortified, embarrassed, mocked",
+  "verses": "Ps 25:2–3; Ps 69:7–9; Isa 50:6–7; Lk 13:10–17; Heb 13:13",
+  "counsel": "Distinguish godly humility from abusive humiliation; stand beside the shamed as Christ stood with the woman in John 8."
+ },
+ {
+  "n": 111,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Defensiveness & Blame-Shifting",
+  "kw": "excuses, self-justification, stonewalling, hiding",
+  "verses": "Gen 3:12–13; Prov 28:13; Ps 139:23–24; 1 Jn 1:8–10",
+  "counsel": "Frame confession as safe in the gospel: because Christ covers us, we no longer need fragile fig leaves."
+ },
+ {
+  "n": 112,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Suspicion, Paranoia & Hypervigilance",
+  "kw": "mistrustful, scanning for danger, guarded, wary",
+  "verses": "Ps 4:8; Ps 112:7–8; Prov 3:24–26; 1 Cor 13:7; 1 Jn 4:18",
+  "counsel": "Recognize hypervigilance in trauma survivors as learned survival, not sinful suspicion; rebuild safety slowly."
+ },
+ {
+  "n": 113,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Feeling Trapped or Claustrophobic",
+  "kw": "hemmed in, no escape, suffocating, aporia",
+  "verses": "Ps 18:19; Ps 31:8; Ps 118:5; 2 Cor 4:8; 1 Cor 10:13",
+  "counsel": "Meet the \"wide-open space\" longing of Ps 18:19; help discern concrete options rather than offering platitudes."
+ },
+ {
+  "n": 114,
+  "domain": 4,
+  "domain_name": "Fear, Anxiety, Anger, Shame and Guilt",
+  "name": "Sleeplessness & Night Rumination",
+  "kw": "insomnia, 3 a.m. worry, night terrors, tossing",
+  "verses": "Ps 4:8; Ps 63:6; Ps 121:3–4; Ps 127:2; Prov 3:24",
+  "counsel": "Remind the sleepless that the Keeper of Israel never slumbers; address physical sleep hygiene alongside quiet prayer."
+ },
+ {
+  "n": 115,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Spiritual Consolation",
+  "kw": "felt presence, interior joy, Ignatian consolation",
+  "verses": "Ps 34:8; Ps 63:1–5; Rom 5:5; 1 Pet 1:8; 2 Cor 1:5",
+  "counsel": "Receive consolation with gratitude and store strength for future dryness (Ignatius Rule 10); never idolize the feeling."
+ },
+ {
+  "n": 116,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Conversion & New Birth",
+  "kw": "born again, new creation, salvation, awakened",
+  "verses": "Ezek 36:26; Jn 3:3–8; 2 Cor 5:17; Eph 2:4–10; Tit 3:5",
+  "counsel": "Celebrate new life while grounding new converts in patient discipleship rather than expecting instant perfection."
+ },
+ {
+  "n": 117,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Assurance of Salvation & Adoption",
+  "kw": "Abba, child of God, sealed, secure in Christ",
+  "verses": "Jn 10:28–29; Rom 8:15–17; Eph 1:13–14; 1 Jn 5:13",
+  "counsel": "Anchor assurance in Christ's objective promise first, not fluctuating inward sensations."
+ },
+ {
+  "n": 118,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Union with Christ (Theosis)",
+  "kw": "abiding, vine and branches, participation in grace",
+  "verses": "Jn 15:4–9; Rom 6:5; Gal 2:20; Col 3:1–4; 2 Pet 1:4",
+  "counsel": "Clarify theosis as sharing in God's grace/energies, never becoming God by essence; emphasize relational abiding."
+ },
+ {
+  "n": 119,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Compunction & Godly Brokenness",
+  "kw": "katanyxis, penthos, pricked heart, tender sorrow",
+  "verses": "Ps 51:17; Isa 66:2; Zech 12:10; Matt 5:4; Acts 2:37",
+  "counsel": "Frame katanyxis as mingled sorrow over sin and tender joy in mercy—never morbid self-flagellation."
+ },
+ {
+  "n": 120,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "True Repentance (Metanoia)",
+  "kw": "turning back, teshuvah, metanoia, renewal",
+  "verses": "Joel 2:12–13; Lk 15:17–24; Acts 3:19–20; 2 Cor 7:10",
+  "counsel": "Teach repentance as joyful returning to the Father's embrace, not mere emotional regret."
+ },
+ {
+  "n": 121,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Surrender & Abandonment to God",
+  "kw": "yielding will, trustful surrender, hineni, \"Here am I\"",
+  "verses": "Isa 6:8; Lk 1:38; Lk 22:42; Rom 12:1; Gal 2:20",
+  "counsel": "Distinguish gospel surrender (trusting a loving Father) from fatalistic collapse or enduring abuse."
+ },
+ {
+  "n": 122,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Spiritual Hunger & Thirst",
+  "kw": "longing for God, panting soul, nephesh thirst",
+  "verses": "Ps 42:1–2; Ps 63:1; Ps 84:2; Isa 55:1–2; Matt 5:6",
+  "counsel": "Affirm longing itself as evidence of spiritual life—even during dry seasons when fulfillment feels distant."
+ },
+ {
+  "n": 123,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Vocal & Corporate Prayer",
+  "kw": "spoken prayer, tefillah, Lord's Prayer, praying aloud",
+  "verses": "Ps 5:1–3; Matt 6:9–13; Lk 11:1–13; Acts 4:24–31; 1 Jn 5:14",
+  "counsel": "Encourage honest, simple spoken prayer as embodied communion, not rhetorical performance or magic incantation."
+ },
+ {
+  "n": 124,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Meditative Reading (Lectio Divina)",
+  "kw": "sacred reading, chewing the Word, meditatio",
+  "verses": "Josh 1:8; Ps 1:2; Ps 119:97–105; Lk 2:19; Col 3:16",
+  "counsel": "Slow down to read, ponder, pray, and rest in a brief passage rather than rushing chapters for information."
+ },
+ {
+  "n": 125,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Contemplative Stillness (Hesychia)",
+  "kw": "quiet rest, hesychia, wordless gaze of love",
+  "verses": "1 Kgs 19:12; Ps 46:10; Ps 62:1, 5; Ps 131:2; Lk 10:39–42",
+  "counsel": "Teach stillness as attentive openness to the personal Christ—not dissociative escape from real emotion."
+ },
+ {
+  "n": 126,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Intercession & Prayerful Travail",
+  "kw": "standing in the gap, groaning intercession",
+  "verses": "Exod 32:11–14; Rom 8:26–27; Gal 4:19; Eph 6:18; 1 Tim 2:1–4",
+  "counsel": "Remember Christ and the Spirit intercede continually (Heb 7:25); we join their burden without playing savior."
+ },
+ {
+  "n": 127,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Fasting & Embodied Self-Denial",
+  "kw": "fasting, abstinence, spiritual appetite, hunger",
+  "verses": "Isa 58:6–9; Dan 1:12; Matt 6:16–18; Acts 13:2–3",
+  "counsel": "Pair fasting with humility and justice; exempt those with eating disorders, pregnancy, or medical vulnerabilities."
+ },
+ {
+  "n": 128,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Silence & Solitude",
+  "kw": "withdrawing to lonely places, quiet time, unplugging",
+  "verses": "Mk 1:35; Lk 4:42; Lk 5:16; Lam 3:28; Isa 30:15",
+  "counsel": "Distinguish life-giving solitude (stepping away with God) from depressive isolation (cutting off community)."
+ },
+ {
+  "n": 129,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Sabbath Rest & Holy Inaction",
+  "kw": "Sabbath, weekly rest, stopping, trustful leisure",
+  "verses": "Gen 2:2–3; Exod 20:8–11; Deut 5:15; Mk 2:27; Heb 4:9–11",
+  "counsel": "Treat rest as an act of faith declaring God sustains the world without our frantic toil."
+ },
+ {
+  "n": 130,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Simplicity & Uncluttered Life",
+  "kw": "frugality, simplicity, contentment, single eye",
+  "verses": "Prov 30:8–9; Matt 6:19–24; Lk 12:15; 1 Tim 6:6–8",
+  "counsel": "Clear material and schedule clutter to restore undivided attention to Christ and generosity to neighbors."
+ },
+ {
+  "n": 131,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Watchfulness (Nepsis)",
+  "kw": "vigilance, guarding the heart, nepsis, sobriety",
+  "verses": "Prov 4:23; Matt 26:41; 1 Cor 16:13; 1 Pet 5:8",
+  "counsel": "Practice calm attentiveness to heart motives without descending into anxious OCD hyper-monitoring."
+ },
+ {
+  "n": 132,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Confession & Accountability",
+  "kw": "confessing sins, transparency, safe brotherhood",
+  "verses": "Prov 28:13; Ps 32:5; Jas 5:16; 1 Jn 1:7–9",
+  "counsel": "Guide confession into safe, grace-filled relationships; discourage compulsive re-confession of already forgiven sins."
+ },
+ {
+  "n": 133,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Corporate Worship & Singing",
+  "kw": "liturgy, praise, psalms/hymns, gathering",
+  "verses": "Ps 95:1–6; Ps 100:1–5; Eph 5:19; Col 3:16; Heb 10:25",
+  "counsel": "Let gathered worship carry weak believers who feel unable to sing on their own."
+ },
+ {
+  "n": 134,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Baptism & Public Covenant",
+  "kw": "baptism, buried and raised, new identity",
+  "verses": "Matt 28:19; Acts 2:38; Rom 6:3–4; Gal 3:27; 1 Pet 3:21",
+  "counsel": "Celebrate baptism as union with Christ's death and resurrection, not a graduation badge of sinlessness."
+ },
+ {
+  "n": 135,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Lord's Supper / Eucharist",
+  "kw": "Communion, breaking bread, table fellowship",
+  "verses": "Lk 22:19–20; Acts 2:42; 1 Cor 10:16–17; 1 Cor 11:23–28",
+  "counsel": "Calm scrupulous fear over \"unworthy manner\" (1 Cor 11:27 addressed selfish division, not weak repentant sinners)."
+ },
+ {
+  "n": 136,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Exercising Spiritual Gifts",
+  "kw": "service, ministry gifts, body of Christ, charismata",
+  "verses": "Rom 12:4–8; 1 Cor 12:4–27; Eph 4:11–16; 1 Pet 4:10–11",
+  "counsel": "Encourage others by naming gifts you observe in them; serve from grace rather than earning worth."
+ },
+ {
+  "n": 137,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Evangelistic Zeal & Witness",
+  "kw": "sharing faith, Great Commission, gentle defense",
+  "verses": "Matt 28:18–20; Acts 1:8; 2 Cor 5:14–20; Col 4:5–6; 1 Pet 3:15",
+  "counsel": "Replace guilt-driven sales tactics with warm friendship, story, and respectful, unashamed witness."
+ },
+ {
+  "n": 138,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Advent Posture (Waiting in Dark)",
+  "kw": "Advent, watchful hope, longing for Messiah",
+  "verses": "Isa 9:2–6; Isa 40:1–5; Lk 1:46–55; Rom 13:11–12",
+  "counsel": "Honor Advent as a season of honest longing in darkness rather than bypassing straight to Christmas cheer."
+ },
+ {
+  "n": 139,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Christmas & Incarnational Wonder",
+  "kw": "Nativity, Word made flesh, Immanuel, kenosis",
+  "verses": "Isa 7:14; Lk 2:1–20; Jn 1:14; Gal 4:4–5; Phil 2:5–8",
+  "counsel": "Ground comfort in God entering our fragile flesh and poverty, validating embodied human experience."
+ },
+ {
+  "n": 140,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Epiphany & Missional Light",
+  "kw": "Epiphany, light to nations, revelation, mission",
+  "verses": "Isa 60:1–3; Matt 2:1–12; Lk 2:29–32; Jn 8:12; Acts 13:47",
+  "counsel": "Lift eyes outward to God's global mission across all tribes, languages, and cultures."
+ },
+ {
+  "n": 141,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Lenten Self-Examination",
+  "kw": "Lent, 40 days, ash humility, wilderness renewal",
+  "verses": "Ps 51:10; Ps 139:23–24; Joel 2:12–13; Matt 4:1–11",
+  "counsel": "Practice penitence anchored in baptismal grace, not gloomy self-absorption."
+ },
+ {
+  "n": 142,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Holy Week Solidarity",
+  "kw": "Palm Sunday, Maundy Thursday, Good Friday, Holy Saturday",
+  "verses": "Isa 53:3–7; Matt 26:36–46; Matt 27:46; Jn 13:1–17; Heb 2:18",
+  "counsel": "Stay in the silence of Holy Saturday when counseling sufferers whose grief has not yet reached Easter."
+ },
+ {
+  "n": 143,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Easter Resurrection Joy",
+  "kw": "Pascha, empty tomb, death defeated, new life",
+  "verses": "Lk 24:1–12; Jn 20:1–18; 1 Cor 15:20–26, 54–57; 1 Pet 1:3",
+  "counsel": "Proclaim Chrysostom's Paschal welcome: mercy greets both first-hour and eleventh-hour laborers alike."
+ },
+ {
+  "n": 144,
+  "domain": 5,
+  "domain_name": "Spiritual Consolation, Affections, Disciplines and Liturgical Life",
+  "name": "Pentecost & Ordinary Time Growth",
+  "kw": "Holy Spirit fire, everyday faithfulness, green growth",
+  "verses": "Acts 2:1–4, 17; Rom 8:9–11; Gal 5:16, 22–25; Col 2:6–7",
+  "counsel": "Celebrate steady, unglamorous daily discipleship as the Spirit's primary workshop."
+ },
+ {
+  "n": 145,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Ordinary Spiritual Dryness",
+  "kw": "dry spell, aridity, flat devotions, desert",
+  "verses": "Ps 63:1; Ps 143:6; Isa 44:3; Jn 7:37–38; Gal 6:9",
+  "counsel": "Rule out fatigue, stress, or medical issues first; normalize dryness as a training ground for steady love beyond feelings."
+ },
+ {
+  "n": 146,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Ignatian Spiritual Desolation",
+  "kw": "desolation, darkness of soul, drained energy",
+  "verses": "Ps 42:5–11; Ps 77:1–12; 2 Cor 12:9; Heb 10:35–36",
+  "counsel": "Apply Ignatian Rules 5–8: make no major life changes in desolation, stay connected to community, and wait patiently."
+ },
+ {
+  "n": 147,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Dark Night of the Senses",
+  "kw": "weaned from sweetness, unable to meditate as before",
+  "verses": "Ps 131:2; Hos 2:14; 2 Cor 5:7; 1 Pet 1:6–8",
+  "counsel": "Reassure maturing believers that losing emotional \"milk\" invites deeper love for God Himself rather than His consolations."
+ },
+ {
+  "n": 148,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Dark Night of the Spirit",
+  "kw": "deep purgation, felt abandonment, trans-luminous dark",
+  "verses": "Job 23:8–10; Ps 18:4–6; Ps 22:1; Matt 27:46; Rom 8:38–39",
+  "counsel": "Avoid mislabeling clinical depression as a rare mystical night; combine spiritual direction with therapy as needed."
+ },
+ {
+  "n": 149,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Puritan Spiritual Desertion",
+  "kw": "God hiding His face, \"walking in darkness,\" black clouds",
+  "verses": "Num 6:24–26; Song 8:6; Isa 50:10; Isa 54:7–8",
+  "counsel": "Share Goodwin and Watson's balm: when God's felt smile withdraws, His covenant heart remains firmly toward His child."
+ },
+ {
+  "n": 150,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Spiritual Depression",
+  "kw": "downcast soul, joyless faith, persistent gloom",
+  "verses": "Ps 42:5, 11; Isa 42:3; Matt 12:20; 2 Cor 7:6",
+  "counsel": "Follow Lloyd-Jones and Sibbes: preach gospel truth gently to the downcast soul while checking biology, rest, and trauma."
+ },
+ {
+  "n": 151,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Lukewarmness & Tepidity",
+  "kw": "complacent, apathetic, coasting, half-hearted",
+  "verses": "Prov 1:32; Amos 6:1; Matt 24:12; Rev 2:4–5; Rev 3:15–19",
+  "counsel": "Note Jesus's call in Rev 3:19–20 is loving discipline inviting renewed table fellowship, not hopeless rejection."
+ },
+ {
+  "n": 152,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Acedia (Spiritual Sloth)",
+  "kw": "\"noonday devil,\" restless listlessness, aversion to prayer",
+  "verses": "Ps 91:6; Ps 119:28; Rom 12:11; Heb 6:11–12; Heb 12:12–13",
+  "counsel": "Apply Evagrius's remedies: persevere in place, resist escapist distraction, talk back with Scripture, and recover rhythm."
+ },
+ {
+  "n": 153,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Backsliding & Spiritual Drift",
+  "kw": "wandering, cold heart, returning prodigal",
+  "verses": "Ps 119:176; Jer 3:22; Hos 14:1–4; Lk 15:20; Heb 2:1",
+  "counsel": "Emphasize the Father's running embrace; invite small, immediate steps back into honest worship and community."
+ },
+ {
+  "n": 154,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Intellectual Doubt & Questions",
+  "kw": "apologetic doubts, skepticism, historical questions",
+  "verses": "Prov 2:1–6; Jn 20:24–29; Acts 17:11; 1 Pet 3:15; Jude 22",
+  "counsel": "Welcome hard questions without panic; Jesus offered Thomas eyewitness evidence rather than demanding blind faith."
+ },
+ {
+  "n": 155,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Emotional Doubt Amid Suffering",
+  "kw": "\"Does God care?\", John the Baptist in prison",
+  "verses": "Job 3:1–11; Ps 13:1–2; Ps 77:7–9; Matt 11:2–6; Mk 9:24",
+  "counsel": "Distinguish doubt (wrestling tension) from hardened unbelief (rejection); Jesus honored John and the father's cry."
+ },
+ {
+  "n": 156,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Faith Deconstruction",
+  "kw": "questioning inherited beliefs, dismantling toxic rules",
+  "verses": "Ps 73:1–17; Acts 17:11; 1 Thess 5:21; Jude 22–24",
+  "counsel": "Show mercy without scorn (Jude 22); help disentangle human hypocrisy or abuse from the real Jesus of Scripture."
+ },
+ {
+  "n": 157,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Faith Reconstruction",
+  "kw": "rebuilding trust, returning to essentials, renewed anchor",
+  "verses": "Ps 73:23–28; Matt 7:24–25; Jn 6:68; 1 Cor 3:11; Eph 3:17–19",
+  "counsel": "Rebuild slowly around Christ crucified and risen—not cultural trappings—within a safe, non-coercive congregation."
+ },
+ {
+  "n": 158,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Scrupulosity / Religious OCD",
+  "kw": "obsessive guilt, fear of offending God, doubting disease",
+  "verses": "Ps 103:13–14; Isa 42:3; Rom 8:1; 1 Jn 3:20; Heb 10:14",
+  "counsel": "Name OCD as a treatable clinical condition, not weak faith; refer for faith-informed ERP therapy."
+ },
+ {
+  "n": 159,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Intrusive Blasphemous Thoughts",
+  "kw": "ego-dystonic thoughts, unwanted profanity, mental spikes",
+  "verses": "Ps 139:1–4; 2 Cor 10:5; Phil 4:8; Heb 4:15; 1 Jn 3:20",
+  "counsel": "Teach prosvoli (provocation ≠ assent): horrified distress indicates the thought is alien to your conscious loyalties; stop debating it."
+ },
+ {
+  "n": 160,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Fear of the Unpardonable Sin",
+  "kw": "blasphemy against Spirit, \"I went too far,\" Bunyan dread",
+  "verses": "Matt 12:31–32; Jn 6:37; Rom 8:38–39; 1 Tim 1:15–16",
+  "counsel": "Reassure clearly: the unpardonable sin is hardened refusal to repent; grieving fear signals tenderness of conscience, not apostate defiance."
+ },
+ {
+  "n": 161,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Compulsive Re-Confession Loops",
+  "kw": "repetitive praying, checking rituals, reassurance seeking",
+  "verses": "Ps 32:5; Ps 103:12; Heb 10:14; 1 Jn 1:9; 1 Jn 3:20",
+  "counsel": "Point to Christ's finished forgiveness once, then kindly stop feeding reassurance rituals (\"Let's leave it with God\")."
+ },
+ {
+  "n": 162,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Obsessional Decision Paralysis",
+  "kw": "fearing wrong choice, misreading Rom 14:23",
+  "verses": "Prov 3:5–6; Rom 14:1–23; 1 Cor 10:31; Jas 1:5; 1 Jn 3:20",
+  "counsel": "Correct Rom 14:23 misuse (it governs willful conscience violation, not OCD doubt); practice moving forward in uncertainty."
+ },
+ {
+  "n": 163,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Spiritual Warfare & Logismoi",
+  "kw": "demonic temptation, flaming darts, armor of God",
+  "verses": "Matt 4:1–11; 2 Cor 10:3–5; Eph 6:10–18; Jas 4:7; 1 Pet 5:8–9",
+  "counsel": "Reject sensationalist demon-hunting; fight with ordinary gospel armor—truth, righteousness, prayer, and antirrhesis."
+ },
+ {
+  "n": 164,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Spiritual Delusion (Prelest)",
+  "kw": "self-deception, chasing visions, false certainty",
+  "verses": "Prov 11:14; Jer 17:9; 2 Cor 11:14; Gal 6:3; 1 Jn 4:1",
+  "counsel": "Warn against trusting private impressions over Scripture and wise community; humility and accountability cure prelest."
+ },
+ {
+  "n": 165,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Legalism & Works Righteousness",
+  "kw": "earning God's favor, rule-keeping, performance trap",
+  "verses": "Rom 3:21–28; Gal 2:16, 21; Gal 5:1; Eph 2:8–9; Col 2:20–23",
+  "counsel": "Restore gospel order: grace comes before obedience; spiritual disciplines flow from adoption, never earn it."
+ },
+ {
+  "n": 166,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Antinomianism & Cheap Grace",
+  "kw": "presuming on mercy, \"grace as license to sin\"",
+  "verses": "Rom 6:1–4, 14–15; Gal 5:13; Tit 2:11–14; Jude 4",
+  "counsel": "Clarify that union with Christ frees us from sin's slavery, not for self-destruction."
+ },
+ {
+  "n": 167,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Spiritual Pride & Pharisaism",
+  "kw": "self-righteousness, judging others, spiritual snobbery",
+  "verses": "Isa 66:2; Lk 18:9–14; 1 Cor 4:7; Phil 3:4–9; Jas 4:6",
+  "counsel": "Remember Edwards's warning: pride is the most secret viper, hiding even inside fasting and orthodoxy."
+ },
+ {
+  "n": 168,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Spiritual Bypassing & Toxic Positivity",
+  "kw": "forced smiles, fake peace, minimizing pain with clichés",
+  "verses": "Job 16:2; Ps 62:8; Jer 6:14; Jn 11:35; 2 Cor 1:8–9",
+  "counsel": "Repent of silencing tears with slogans; invite raw honesty before God so genuine healing can begin."
+ },
+ {
+  "n": 169,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Prosperity Gospel Disillusionment",
+  "kw": "Word-of-Faith trauma, \"name it and claim it\" betrayal",
+  "verses": "Job 1:21; Matt 6:19–24; 2 Cor 8:9; Phil 4:11–13; 1 Tim 6:5–10",
+  "counsel": "Deconstruct false formulas (Isa 53:5; 3 Jn 2; Mal 3:10); introduce the Suffering Servant who gives Himself, not riches."
+ },
+ {
+  "n": 170,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Unanswered Healing Prayer",
+  "kw": "miracle didn't happen, faith-healing guilt",
+  "verses": "2 Cor 12:7–10; Phil 2:25–27; 2 Tim 4:20; Heb 11:35–40",
+  "counsel": "Refuse cruel claims of \"not enough faith\"; note Paul left Trophimus sick and received sufficient grace for his own thorn."
+ },
+ {
+  "n": 171,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Fear of Apostasy & Falling Away",
+  "kw": "terrified of Heb 6:4–6, fear of losing salvation",
+  "verses": "Jn 6:37–40; Jn 10:27–29; Phil 1:6; Heb 6:9; Jude 24–25",
+  "counsel": "Note Heb 6:9 immediately reassures struggling readers (\"we feel sure of better things\"); desiring Christ signals life, not hardening."
+ },
+ {
+  "n": 172,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Envy of the Prosperous Wicked",
+  "kw": "\"why do evildoers thrive?\", justice crisis, Ps 73",
+  "verses": "Ps 37:1–9; Ps 73:1–28; Mal 3:14–18; Lk 16:19–31",
+  "counsel": "Walk through Asaph's journey in Ps 73: bring raw envy into worship, regain eternal perspective, make God your portion."
+ },
+ {
+  "n": 173,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Inability to Pray / \"Empty Words\"",
+  "kw": "tongue-tied in prayer, distracted mind, too tired to pray",
+  "verses": "Ps 38:9; Ps 141:2; Matt 6:7–8; Rom 8:26–27",
+  "counsel": "Relieve performance pressure: a sigh is a prayer, the Spirit translates groans, and reading one Psalm line suffices."
+ },
+ {
+  "n": 174,
+  "domain": 6,
+  "domain_name": "Spiritual Dryness, Doubt, Warfare, Scrupulosity and Faith Deconstruction",
+  "name": "Spiritual Insensibility (Anaisthesia)",
+  "kw": "deadened conscience, dull heart, spiritual coma",
+  "verses": "Ps 51:10; Ezek 36:26; Eph 4:18–19; Heb 3:12–13; Rev 3:17",
+  "counsel": "Gently awaken dulled hearts through daily mutual exhortation (Heb 3:13) and honest remembrance of mortality."
+ },
+ {
+  "n": 175,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Pride, Hubris & Self-Sufficiency",
+  "kw": "pride, arrogance, superbia, huperephania, hubris",
+  "verses": "2 Chr 26:16; Prov 11:2; Prov 16:18; Phil 2:5–8; Jas 4:6; 1 Pet 5:5",
+  "counsel": "Expose pride as the root vice; invite downward mobility modeled by Christ's cross rather than humiliating shaming."
+ },
+ {
+  "n": 176,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Vainglory & Seeking Applause",
+  "kw": "boasting, vanity, kenodoxia, status-chasing",
+  "verses": "Prov 27:2; Matt 6:1–6; Jn 5:44; Gal 5:26; Phil 2:3",
+  "counsel": "Practice hidden service (Matt 6:3–4) to break addiction to human praise and digital visibility."
+ },
+ {
+  "n": 177,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Envy & Covetous Resentment",
+  "kw": "envy, phthonos, invidia, sad at another's good",
+  "verses": "Prov 14:30; Prov 27:4; 1 Cor 13:4; Gal 5:26; Jas 3:14–16",
+  "counsel": "Diagnose envy's core desire (feeling deprived); cultivate gratitude and deliberate prayer for the envied person's blessing."
+ },
+ {
+  "n": 178,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Schadenfreude",
+  "kw": "secret glee at another's fall, gloating",
+  "verses": "Job 31:29; Prov 17:5; Prov 24:17–18; Obad 12; 1 Cor 13:6",
+  "counsel": "Name gloating as malice wearing justice's mask; practice mourning the downfall even of rivals."
+ },
+ {
+  "n": 179,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Greed & Love of Money",
+  "kw": "avarice, philargyria, hoarding, stinginess",
+  "verses": "Ps 62:10; Eccl 5:10; Lk 12:15–21; 1 Tim 6:9–10; Heb 13:5",
+  "counsel": "Note 1 Tim 6:10 condemns love of money, not money itself; break greed's anxious future-fear through sacrificial giving."
+ },
+ {
+  "n": 180,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Covetousness & Materialism",
+  "kw": "consumerism, always wanting more, status goods",
+  "verses": "Exod 20:17; Matt 6:19–24; Lk 12:15; Col 3:5; 1 Jn 2:15–17",
+  "counsel": "Expose consumerism as functional idolatry (Col 3:5); cultivate contentment and corporate simplicity."
+ },
+ {
+  "n": 181,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Lust & Objectifying Fantasy",
+  "kw": "sexual fantasy, epithumia, porneia, wandering eyes",
+  "verses": "Job 31:1; Matt 5:27–28; Col 3:5; 1 Thess 4:3–5; 2 Tim 2:22",
+  "counsel": "Clarify noticing beauty ≠ lust; lust reduces an image-bearer into an object for selfish consumption."
+ },
+ {
+  "n": 182,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Pornography Compulsion",
+  "kw": "porn addiction, visual bondage, secrecy, shame cycle",
+  "verses": "Job 31:1; Ps 101:3; 1 Cor 6:18–20; 1 Cor 10:13; Rom 8:1; Prov 28:13",
+  "counsel": "Break secrecy in non-shaming accountability; address underlying heart triggers (loneliness, stress, pain) alongside filters."
+ },
+ {
+  "n": 183,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Solitary Impurity & Self-Soothing",
+  "kw": "solitary struggle, sexual guilt, secret habit",
+  "verses": "1 Cor 6:12, 18–20; Gal 5:16; Phil 4:8; 1 Thess 4:3–5; 1 Jn 1:9",
+  "counsel": "Speak honestly without shame-spiral terror; explore what loneliness, anxiety, or boredom the habit tries to medicate."
+ },
+ {
+  "n": 184,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Gluttony & Appetitive Excess",
+  "kw": "overeating, gastrimargia, food-driven comfort",
+  "verses": "Prov 23:1–3, 20–21; 1 Cor 6:12, 19–20; 1 Cor 10:31; Phil 3:19",
+  "counsel": "Distinguish sin-rooted overindulgence from clinical eating disorders; receive food gratefully without letting appetite rule."
+ },
+ {
+  "n": 185,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Physical Sloth & Laziness",
+  "kw": "sluggard, idleness, shirking duty, negligence",
+  "verses": "Prov 6:6–11; Prov 13:4; Prov 24:30–34; Col 3:23; 2 Thess 3:10",
+  "counsel": "Carefully distinguish culpable laziness from clinical depression, burnout, or chronic illness exhaustion."
+ },
+ {
+  "n": 186,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Procrastination & Avoidance",
+  "kw": "putting off duty, fear-driven delay, escapism",
+  "verses": "Prov 10:4–5; Prov 20:4; Eccl 11:4; Eph 5:15–16; Jas 4:17",
+  "counsel": "Unpack fear of failure or perfectionism behind delay; take one small faithful step rather than waiting for ideal energy."
+ },
+ {
+  "n": 187,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Alcoholism & Drunkenness",
+  "kw": "drinking abuse, alcoholic, chemical escape",
+  "verses": "Prov 20:1; Prov 23:29–35; Rom 13:13–14; 1 Cor 6:12; Eph 5:18",
+  "counsel": "Address heart-idolatry and medical withdrawal safety; integrate church recovery (Celebrate Recovery) with clinical care."
+ },
+ {
+  "n": 188,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Substance & Opioid Addiction",
+  "kw": "drug abuse, narcotics, vaping, chemical bondage",
+  "verses": "1 Cor 6:12, 19–20; Gal 5:1; 2 Pet 2:19; Jn 8:36; Matt 5:3–4",
+  "counsel": "Never reduce physical dependency to \"just pray harder\"; pair gospel deliverance with medical detox and trauma care."
+ },
+ {
+  "n": 189,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Gambling & Sports Betting",
+  "kw": "compulsive betting, quick wealth, risk addiction",
+  "verses": "Prov 13:11; Prov 28:20, 22; Eccl 5:10; 1 Tim 6:9–10; Heb 13:5",
+  "counsel": "Expose the twin lies of easy gain and dopamine escapism; establish strict financial transparency and debt counseling."
+ },
+ {
+  "n": 190,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Lying, Deception & Half-Truths",
+  "kw": "falsehood, white lies, perjury, self-deception",
+  "verses": "Exod 20:16; Prov 12:22; Eph 4:25; Col 3:9; Rev 21:8",
+  "counsel": "Expose fear of exposure driving deceit; build a gospel-safe environment where telling the truth is welcomed."
+ },
+ {
+  "n": 191,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Gossip & Talebearing",
+  "kw": "whispering, rumors, prayer-request gossip, backbiting",
+  "verses": "Prov 11:13; Prov 16:28; Prov 18:8; Prov 26:20; Eph 4:29",
+  "counsel": "Interrupt gossip kindly by asking, \"Have you spoken to them directly?\" Replace juicy rumors with intercession."
+ },
+ {
+  "n": 192,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Slander, Calumny & Detraction",
+  "kw": "character assassination, libel, exposing faults maliciously",
+  "verses": "Ps 15:3; Ps 101:5; Prov 10:18; Eph 4:31; Jas 3:5–10; 1 Pet 2:1",
+  "counsel": "Require active restitution/retraction for harmed reputations; tame the tongue by submitting the heart to Christ."
+ },
+ {
+  "n": 193,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Coarse Speech & Cynical Sarcasm",
+  "kw": "profanity, vulgarity, cutting humor, verbal venom",
+  "verses": "Ps 141:3; Prov 12:18; Matt 12:36; Eph 4:29; Eph 5:4; Jas 3:9–10",
+  "counsel": "Note how sarcasm often masks unacknowledged anger or hurt; train speech to give grace to hearers."
+ },
+ {
+  "n": 194,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Flattery & Manipulation",
+  "kw": "insincere praise, controlling charm, deceitful speech",
+  "verses": "Ps 12:2–3; Prov 26:28; Prov 29:5; Gal 1:10; 1 Thess 2:5",
+  "counsel": "Unmask flattery as self-serving control; cultivate candid, humble encouragement without hidden agendas."
+ },
+ {
+  "n": 195,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Theft, Fraud & Dishonest Gain",
+  "kw": "stealing, tax/test cheating, embezzlement, piracy",
+  "verses": "Exod 20:15; Lk 19:8–9; Eph 4:28; Tit 2:10; 1 Pet 4:15",
+  "counsel": "Follow Zacchaeus's pattern: genuine repentance pairs confession with concrete restitution and honest labor to share."
+ },
+ {
+  "n": 196,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Hypocrisy & False Piety",
+  "kw": "religious mask, posing, double life, hupokrites",
+  "verses": "Isa 29:13; Matt 6:1–18; Matt 23:25–28; Lk 12:1–2; 1 Pet 2:1",
+  "counsel": "Invite posers out of exhausting performance into Christ's honesty—grace frees us from pretending to be righteous."
+ },
+ {
+  "n": 197,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Worldliness & Cultural Conformity",
+  "kw": "loving the world, moral drift, compromise",
+  "verses": "Rom 12:2; 1 Cor 7:31; Jas 4:4; 1 Jn 2:15–17",
+  "counsel": "Define worldliness as heart-allegiance to rival loves, not avoiding ordinary cultural beauty or non-Christian neighbors."
+ },
+ {
+  "n": 198,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Idolatry of Good Things",
+  "kw": "counterfeit gods, functional idols, disordered love",
+  "verses": "Exod 20:3; Ezek 14:3; Matt 6:21; Col 3:5; 1 Jn 5:21",
+  "counsel": "Help people discern when good gifts (family, work, comfort, reputation) become tyrannical masters."
+ },
+ {
+  "n": 199,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Occult, Astrology & New Age Mixing",
+  "kw": "horoscopes, tarot, mediums, witchcraft, divination",
+  "verses": "Deut 18:10–12; Isa 8:19–20; Acts 19:18–20; Col 2:8–15",
+  "counsel": "Understand the longing for control or transcendence behind occult dabbling; proclaim Christ's supreme authority."
+ },
+ {
+  "n": 200,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Leading Others Into Sin (Scandal)",
+  "kw": "stumbling block, encouraging sin, bad influence",
+  "verses": "Matt 18:6–7; Rom 14:13; 1 Cor 8:9–13; 1 Cor 15:33",
+  "counsel": "Call believers to radical responsibility for weaker brothers and sisters, making amends where harm was caused."
+ },
+ {
+  "n": 201,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Relapse & Besetting Sin Cycles",
+  "kw": "falling again, Romans 7 battle, discouraged addict",
+  "verses": "Prov 24:16; Mic 7:8; Rom 7:15–25; Rom 8:1–2, 13; Heb 12:1–2",
+  "counsel": "Prevent shame-fueled binges after relapse: get back up immediately, examine triggers honestly, and rely on the Spirit."
+ },
+ {
+  "n": 202,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Codependency & People-Fixing",
+  "kw": "addiction to people, rescuing, messiah complex",
+  "verses": "Prov 29:25; Gal 1:10; Gal 6:2, 5; 1 Thess 2:4",
+  "counsel": "Help codependents release the illusion of controlling others' choices and entrust loved ones to God's sovereignty."
+ },
+ {
+  "n": 203,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Enabling Destructive Behavior",
+  "kw": "shielding from consequences, rescuing addicts",
+  "verses": "Prov 19:19; Prov 27:6; Gal 6:7–8; 2 Thess 3:10",
+  "counsel": "Clarify that allowing loving, natural consequences is true mercy, whereas covering up sin prolongs bondage."
+ },
+ {
+  "n": 204,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Partiality, Favoritism & Snobbery",
+  "kw": "classism, clique bias, judging by appearance",
+  "verses": "Lev 19:15; 1 Sam 16:7; Rom 12:16; Jas 2:1–9; Acts 10:34",
+  "counsel": "Confront congregational seating charts of prestige; actively honor those the world overlooks."
+ },
+ {
+  "n": 205,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Quarrelsomeness & Factionalism",
+  "kw": "argumentative, divisive, strife, stirring conflict",
+  "verses": "Prov 17:14; Prov 26:21; Rom 16:17; 2 Tim 2:23–25; Tit 3:9–10",
+  "counsel": "Redirect combative energy from winning arguments to pursuing unity and humble truth-speaking."
+ },
+ {
+  "n": 206,
+  "domain": 7,
+  "domain_name": "Capital Vices, Sins, Temptations and Addictions",
+  "name": "Unconfessed Secret Sin",
+  "kw": "hiding, silent guilt, festering bones, secrecy",
+  "verses": "Num 32:23; Ps 32:3–5; Prov 28:13; Lk 8:17; 1 Jn 1:7–9",
+  "counsel": "Replace terror of exposure with the promise of Ps 32: bringing sin into God's light ends the agony of hiding."
+ },
+ {
+  "n": 207,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Content & Vocational Singleness",
+  "kw": "celibacy, undivided devotion, gift of singleness",
+  "verses": "Isa 56:3–5; Matt 19:12; 1 Cor 7:7–8, 32–35",
+  "counsel": "Affirm singles as full, flourishing members of God's household—not waiting-room Christians."
+ },
+ {
+  "n": 208,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Unwanted Singleness & Longing",
+  "kw": "longing for spouse, delayed marriage, lonely single",
+  "verses": "Ps 27:14; Ps 37:4; Song 2:7; Isa 54:5; 1 Cor 7:7–9",
+  "counsel": "Validate the real grief of unfulfilled marital desire without claiming \"once you're content, God will send someone\"."
+ },
+ {
+  "n": 209,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Dating Anxiety & Discernment",
+  "kw": "relationship anxiety, courtship, choosing wisely",
+  "verses": "Prov 3:5–6; Prov 18:22; Song 8:4; 1 Cor 7:39; 2 Cor 6:14",
+  "counsel": "Discourage rushing into relationships to cure loneliness; prioritize godly character and community counsel."
+ },
+ {
+  "n": 210,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Unreciprocated Romantic Interest",
+  "kw": "unrequited crush, romantic rejection, longing",
+  "verses": "Ps 34:18; Ps 73:25–26; Prov 4:23; Song 2:7",
+  "counsel": "Honor honest disappointment kindly without encouraging obsessive pursuit or questioning personal worth."
+ },
+ {
+  "n": 211,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Premarital Purity & Boundaries",
+  "kw": "guarding purity, relational boundaries, abstinence",
+  "verses": "1 Cor 6:18–20; 1 Thess 4:3–8; 2 Tim 2:22; Heb 13:4",
+  "counsel": "Frame boundaries around honoring one another's image-bearing dignity and covenant love, not fear."
+ },
+ {
+  "n": 212,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Purity Culture Shame",
+  "kw": "\"damaged goods\" lie, legalistic shame, past mistakes",
+  "verses": "Ps 103:12; Isa 61:3, 10; 1 Cor 6:11; 2 Cor 5:17; Heb 13:4",
+  "counsel": "Repudiate degrading shame metaphors; Christ cleanses sin completely and affirms the goodness of covenant marriage."
+ },
+ {
+  "n": 213,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Cohabitation Conviction",
+  "kw": "living together before marriage, turning to honor",
+  "verses": "Jn 4:16–29; 1 Cor 6:18–20; Eph 5:3; Heb 13:4",
+  "counsel": "Walk gently and practically with newly convicted couples toward separation or honorable marriage without shaming."
+ },
+ {
+  "n": 214,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "\"Missionary Dating\" / Unequal Yoke",
+  "kw": "dating an unbeliever, divided spiritual core",
+  "verses": "Amos 3:3; 1 Cor 7:39; 2 Cor 6:14–16",
+  "counsel": "Explain 2 Cor 6:14 pastorally: shared ultimate allegiance protects future marital unity and spiritual flourishing."
+ },
+ {
+  "n": 215,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Engagement & Premarital Prep",
+  "kw": "betrothed, wedding prep, covenant foundation",
+  "verses": "Gen 2:24; Prov 24:3–4; Eccl 4:9–12; Eph 5:21–33",
+  "counsel": "Invest in thorough premarital counseling addressing conflict, finances, family-of-origin wounds, and expectations."
+ },
+ {
+  "n": 216,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Marital Unity & Covenant Joy",
+  "kw": "one flesh, lifelong covenant, mutual cherishing",
+  "verses": "Gen 2:24; Eccl 9:9; Mk 10:6–9; Eph 5:21–33; 1 Pet 3:7",
+  "counsel": "Emphasize mutual self-giving love and servant leadership rather than cultural scorekeeping."
+ },
+ {
+  "n": 217,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Healthy Marital Intimacy",
+  "kw": "marital delight, eros, undefiled marriage bed",
+  "verses": "Prov 5:18–19; Song 4:16–5:1; 1 Cor 7:3–5; Heb 13:4",
+  "counsel": "Celebrate consensual marital affection as God's good gift for mutual care, free of prudish shame or selfish demand."
+ },
+ {
+  "n": 218,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Intimacy Mismatch / Distance",
+  "kw": "mismatched desire, intimacy drought, physical disconnect",
+  "verses": "Song 5:2–8; 1 Cor 7:3–5; Eph 4:26; Phil 2:3–4; 1 Pet 3:7",
+  "counsel": "Explore relational conflict, exhaustion, trauma, and medical factors patiently—never weaponize 1 Cor 7:4 as entitlement."
+ },
+ {
+  "n": 219,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Emotional Disconnection / Loveless",
+  "kw": "drifting apart, roommates, cold marriage",
+  "verses": "Song 2:15; Mal 2:14–15; 1 Cor 13:4–7; Col 3:12–14",
+  "counsel": "Address small unaddressed \"foxes\" (Song 2:15) and chronic harshness through couples counseling before resentment hardens."
+ },
+ {
+  "n": 220,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Chronic Marital Conflict",
+  "kw": "fighting, communication failure, defensiveness",
+  "verses": "Prov 15:1; Prov 18:13; Eph 4:26–32; Jas 1:19; 1 Pet 4:8",
+  "counsel": "Coach slow listening, non-contemptuous honesty, and swift confession rather than keeping score."
+ },
+ {
+  "n": 221,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Emotional Affairs & Boundary Drift",
+  "kw": "inappropriate intimacy, secretive texting, heart drift",
+  "verses": "Prov 4:23; Prov 5:15–20; Matt 5:28; Heb 13:4",
+  "counsel": "Name emotional betrayal honestly; cut off secretive contact immediately and rebuild marital transparency."
+ },
+ {
+  "n": 222,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Infidelity Betrayal Trauma",
+  "kw": "cheated on, affair discovery, shattered safety",
+  "verses": "Ps 34:18; Ps 55:12–14; Mal 2:14–16; Matt 19:9; Isa 41:10",
+  "counsel": "Treat betrayal as genuine trauma; never pressure immediate reconciliation or blame the betrayed spouse."
+ },
+ {
+  "n": 223,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Repentance & Rebuilding After Affair",
+  "kw": "restoring broken vows, Hosea mercy, slow trust",
+  "verses": "Ps 51:1–17; Hos 2:14–20; Matt 18:21–35; Eph 4:32; 2 Cor 7:10",
+  "counsel": "Demand full truth, empathy, and long-term accountability from the offender; distinguish forgiveness from rebuilt trust."
+ },
+ {
+  "n": 224,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Domestic Violence & Coercive Control",
+  "kw": "spousal abuse, battering, intimidation, terror",
+  "verses": "Ps 9:9; Ps 10:17–18; Ps 11:5; Mal 2:16; Rom 13:3–4",
+  "counsel": "Prioritize physical safety and civil reporting immediately; never do joint couples counseling while abuse continues."
+ },
+ {
+  "n": 225,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Verbal, Emotional & Spiritual Abuse",
+  "kw": "weaponized Scripture, gaslighting, degrading words",
+  "verses": "Prov 12:18; Ps 5:9; Matt 23:4–15; Eph 5:25–29; Col 3:19",
+  "counsel": "Name covert verbal/spiritual oppression clearly; rebuild the victim's true picture of Christ's cherishing Word."
+ },
+ {
+  "n": 226,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Marital Coercion & Entitlement",
+  "kw": "non-consensual pressure, entitled demands, boundary violation",
+  "verses": "1 Cor 7:3–5 (proper); Col 3:5; 1 Thess 4:3–5; 1 Pet 3:7",
+  "counsel": "Condemn coercive entitlement unequivocally; 1 Cor 7:3–5 commands mutual self-giving care, never forced compliance."
+ },
+ {
+  "n": 227,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Married to an Unbeliever",
+  "kw": "spiritually single, unequal faith at home",
+  "verses": "1 Cor 7:12–16; 1 Pet 3:1–2; Phil 4:6–7; Ps 27:14",
+  "counsel": "Encourage peaceful, gentle witness without nagging; release the believer from playing savior (1 Cor 7:16)."
+ },
+ {
+  "n": 228,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Married to an Addict",
+  "kw": "alcoholic/drug/porn-addicted spouse, chaos",
+  "verses": "Ps 46:1; Prov 22:3; Gal 6:2, 5; 1 Cor 7:15; Matt 18:15–17",
+  "counsel": "Support firm safety and financial boundaries; reject enabling while connecting both spouses to specialized recovery."
+ },
+ {
+  "n": 229,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Discerning Separation & Divorce",
+  "kw": "biblical grounds, abandonment, safety separation",
+  "verses": "Matt 19:8–9; 1 Cor 7:10–15; Mal 2:16; Ps 9:9; Jas 1:5",
+  "counsel": "Recognize denominational differences on remarriage while affirming protective separation/divorce as tragic mercy amid chronic abuse, adultery, or abandonment."
+ },
+ {
+  "n": 230,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Healing After Unwanted Divorce",
+  "kw": "divorced stigma, grief, starting over, shame",
+  "verses": "Ps 34:18; Ps 147:3; Isa 43:18–19; Isa 54:4–6; Rom 8:1",
+  "counsel": "Dismantle church stigma; walk alongside divorcees through prolonged grief and identity reconstruction in Christ."
+ },
+ {
+  "n": 231,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Remarriage & Covenant Wisdom",
+  "kw": "second marriage, blended trust, cautious hope",
+  "verses": "Ruth 4:13–15; 1 Cor 7:15, 39; Rom 8:1; Phil 3:13–14",
+  "counsel": "Honor one's ecclesial tradition thoughtfully while ensuring deep grief work, repentance/forgiveness, and wise premarital preparation."
+ },
+ {
+  "n": 232,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Same-Sex Attraction (Seeking Christ)",
+  "kw": "SSA, celibate gay Christian, spiritual friendship",
+  "verses": "Gen 1:27; Isa 56:3–5; Matt 19:12; 1 Cor 6:9–11; 2 Cor 12:9",
+  "counsel": "Within historic Christian care, distinguish involuntary attraction from chosen conduct; offer rich church family belonging and love without contempt."
+ },
+ {
+  "n": 233,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Gender Dysphoria & Body Distress",
+  "kw": "embodied struggle, identity pain, dysphoria",
+  "verses": "Gen 1:27; Ps 139:13–16; Isa 42:3; Jn 1:14; Rom 8:23",
+  "counsel": "Listen with deep compassion and clinical humility, holding both incarnational bodily dignity and Christ's tenderness."
+ },
+ {
+  "n": 234,
+  "domain": 8,
+  "domain_name": "Singleness, Dating, Sexuality, Marriage and Divorce",
+  "name": "Co-Parenting & Honoring Ex-Spouses",
+  "kw": "post-divorce parenting, custody tension, kids' peace",
+  "verses": "Prov 15:1; Rom 12:18; Eph 4:29–32; Phil 2:3–4",
+  "counsel": "Shield children from adult bitterness; maintain respectful, clear boundaries for the children's emotional safety."
+ },
+ {
+  "n": 235,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Infertility & Longing to Conceive",
+  "kw": "barrenness, empty arms, fertility grief, Hannah",
+  "verses": "1 Sam 1:5–20; Ps 34:18; Ps 62:8; Isa 54:1; Rom 12:12",
+  "counsel": "Let grief stand unrebuked like Hannah's; never misuse OT national fertility promises (Exod 23:26; Deut 7:14) as personal guarantees."
+ },
+ {
+  "n": 236,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Miscarriage, Stillbirth & Infant Loss",
+  "kw": "pregnancy loss, empty womb, lost baby, tears in bottle",
+  "verses": "2 Sam 12:23; Ps 34:18; Ps 56:8; Ps 139:13–16; Lam 3:22–33",
+  "counsel": "Acknowledge the baby as known and loved by God; avoid clichés (\"you can try again\"); offer meals and lament psalms."
+ },
+ {
+  "n": 237,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Unplanned Pregnancy & Fear",
+  "kw": "crisis pregnancy, fear of judgment, overwhelmed",
+  "verses": "Gen 16:7–13; Ps 139:13–16; Isa 41:10; Jn 8:10–11; Rom 8:1",
+  "counsel": "Respond with immediate practical love, financial/housing help, and zero public shaming—modeling a sanctuary of life."
+ },
+ {
+  "n": 238,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Post-Abortion Grief & Healing",
+  "kw": "abortion guilt, secret shame, Project Rachel healing",
+  "verses": "Ps 34:18; Ps 103:12; Isa 1:18; Rom 8:1, 38–39; 1 Jn 1:9",
+  "counsel": "Provide confidential, deeply compassionate grace; proclaim Christ's blood cleanses completely without minimizing grief."
+ },
+ {
+  "n": 239,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Pregnancy, Childbirth & New Parents",
+  "kw": "sleepless newborn stage, transition overwhelm",
+  "verses": "Ps 127:3; Isa 40:11; Isa 40:29; Jn 16:21; Eccl 4:9–10",
+  "counsel": "Surround new parents with meals, childcare, and prayer; normalize exhaustion and watch closely for postpartum depression."
+ },
+ {
+  "n": 240,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Adoption & Foster Care Struggles",
+  "kw": "attachment trauma, grief of origins, waiting",
+  "verses": "Ps 68:5–6; Rom 8:15–17; Gal 4:4–7; Eph 1:5; Jas 1:27",
+  "counsel": "Celebrate adoption's gospel beauty while acknowledging real loss and trauma needs through specialized family support."
+ },
+ {
+  "n": 241,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Single Motherhood Strain",
+  "kw": "solo mom, financial/emotional load, Hagar, El Roi",
+  "verses": "Gen 16:7–13; Gen 21:17–19; Ps 68:5; Isa 54:4–5; Jas 1:27",
+  "counsel": "Offer concrete church backing (babysitting, car repairs, inclusion)—not just platitudes about God being a husband."
+ },
+ {
+  "n": 242,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Single Fatherhood Strain",
+  "kw": "solo dad, lonely parenting, carrying double load",
+  "verses": "Ps 103:13; Prov 3:5–6; Isa 40:29–31; Gal 6:2; Phil 4:19",
+  "counsel": "Invite single fathers warmly into family community and mentorship rather than assuming men need no practical help."
+ },
+ {
+  "n": 243,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Blended Family Friction",
+  "kw": "step-parenting, loyalty conflicts, two households",
+  "verses": "Prov 24:3–4; Eccl 4:9–12; Rom 12:18; Col 3:12–14",
+  "counsel": "Validate the slow grief and complex loyalties of blended homes; expect gradual trust-building over years, not instant harmony."
+ },
+ {
+  "n": 244,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Parenting Exhaustion & Guilt",
+  "kw": "mom guilt, dad guilt, failing expectations, fatigue",
+  "verses": "Ps 103:13–14; Isa 40:11; Matt 11:28–30; 2 Cor 12:9; Tit 2:3–5",
+  "counsel": "Free parents from perfectionist \"performative parenting\"; point to grace and Titus 2 mentoring."
+ },
+ {
+  "n": 245,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Loving Discipline Without Exasperating",
+  "kw": "firm boundaries, patience, correcting without anger",
+  "verses": "Prov 19:18; Eph 6:4; Col 3:21; Heb 12:7–11; Jas 1:19–20",
+  "counsel": "Distinguish calm, restorative correction from angry shaming or harshness that provokes children to discouragement."
+ },
+ {
+  "n": 246,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Sibling Rivalry & Household Conflict",
+  "kw": "kids constantly fighting, jealousy, peacemaking",
+  "verses": "Gen 45:24; Ps 133:1; Prov 15:1; Eph 4:31–32; Jas 4:1–2",
+  "counsel": "Coach parents to address heart desires beneath sibling fights (Jas 4:1) and practice reconciliation at the dinner table."
+ },
+ {
+  "n": 247,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Parenting Through Puberty & Purity",
+  "kw": "teen growth talks, changing bodies, awkwardness",
+  "verses": "Gen 1:27, 31; Deut 6:6–7; Ps 139:14; 1 Thess 4:3–5",
+  "counsel": "Foster open, shame-free conversations early so kids learn healthy embodied dignity from parents, not screens."
+ },
+ {
+  "n": 248,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Parenting a Child with Special Needs",
+  "kw": "disability parenting, chronic exhaustion, isolation",
+  "verses": "Exod 4:11; Ps 139:13–16; Jn 9:1–3; 1 Cor 12:22; Gal 6:2",
+  "counsel": "Provide respite care and accessible church inclusion; reject any hint that disability reflects parental sin."
+ },
+ {
+  "n": 249,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Parenting a Prodigal Child",
+  "kw": "wayward teen/adult child, aching parental heart",
+  "verses": "Lk 15:11–32; Ps 62:8; Isa 49:25; Rom 8:26; 1 Cor 13:7",
+  "counsel": "Dismantle Proverbs 22:6 guilt: even God had wayward children; sustain watchful, prayerful love with firm boundaries."
+ },
+ {
+  "n": 250,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Parenting an LGBTQ+ Child",
+  "kw": "coming out crisis, grief, truth and love tension",
+  "verses": "Prov 15:1; Jn 1:14; Rom 2:4; 1 Cor 13:4–7; Jas 1:19",
+  "counsel": "Never banish or verbally abuse a child; stay lovingly present, listen deeply, and hold Christlike grace and conviction together."
+ },
+ {
+  "n": 251,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Teen Peer Pressure & Integrity",
+  "kw": "fitting in, party scene, mockery for faith, cheating",
+  "verses": "Dan 1:8; Prov 13:20; Jn 15:5; Rom 12:2; 1 Tim 4:12",
+  "counsel": "Anchor teens in real relationship with Jesus and authentic small-group friends rather than mere rule-keeping willpower."
+ },
+ {
+  "n": 252,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "College Transition & Secular Doubt",
+  "kw": "campus skepticism, faith rattling, career uncertainty",
+  "verses": "Ps 27:14; Prov 3:5–6; Acts 17:22–31; Col 2:6–8; 1 Pet 3:15",
+  "counsel": "Encourage students to explore both sides of tough intellectual challenges within mature campus fellowship."
+ },
+ {
+  "n": 253,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Adult Children of Dysfunction",
+  "kw": "walking on eggshells, childhood trauma, lost innocence",
+  "verses": "Ps 27:10; Ps 147:3; Isa 61:1–3; Rom 8:15; 2 Cor 5:17",
+  "counsel": "Name childhood survival habits (repressing emotion, guessing expectations, hyper-responsibility) gently in recovery/therapy."
+ },
+ {
+  "n": 254,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Honoring Abusive / Toxic Parents",
+  "kw": "5th Commandment, abusive father/mother, boundaries",
+  "verses": "Exod 20:12; Prov 22:3; Eph 6:1–4; Rom 12:17–19; Ezek 18:20",
+  "counsel": "Teach Hebrew kabed (\"weight\") ≠ blind obedience, silence, or unlimited access; refusing revenge and breaking sin is honor."
+ },
+ {
+  "n": 255,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Meddling In-Laws & Family Boundaries",
+  "kw": "leave and cleave, controlling relatives, holiday tension",
+  "verses": "Gen 2:24; Prov 25:17; Matt 19:5; Eph 4:15; Rom 12:18",
+  "counsel": "Help couples unite warmly on \"leave and cleave\" boundaries while showing courteous respect to extended family."
+ },
+ {
+  "n": 256,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Breaking Generational Sin Cycles",
+  "kw": "inherited dysfunction, stopping family trauma",
+  "verses": "Exod 34:6–7; Ezek 18:14–20; 2 Cor 5:17; Gal 3:13; Eph 4:22–24",
+  "counsel": "Reassure believers they are not cursed to repeat parental wounds; Christ empowers new patterns for the next generation."
+ },
+ {
+  "n": 257,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Empty Nest Transition",
+  "kw": "kids leaving home, quiet house, shifting identity",
+  "verses": "Eccl 3:1; Ps 71:17–18; Isa 43:19; Phil 3:13–14; Tit 2:3–5",
+  "counsel": "Validate grief over a closing chapter while inviting parents into fresh spousal intimacy and mentoring roles."
+ },
+ {
+  "n": 258,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Sandwich Generation Caregiving",
+  "kw": "caring for kids and aging parents simultaneously",
+  "verses": "Exod 18:17–18; Isa 40:29–31; Matt 11:28–30; Gal 6:2; 1 Tim 5:4",
+  "counsel": "Normalize guilt, frustration, and anticipatory grief; share roles transparently with siblings and church helpers."
+ },
+ {
+  "n": 259,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Aging & Loss of Independence",
+  "kw": "senior years, frail body, gray hair, feeling useless",
+  "verses": "Job 12:12; Ps 71:9, 18; Ps 92:14; Prov 16:31; Isa 46:4; 2 Cor 4:16",
+  "counsel": "Reject productivity-based worth; affirm seniors as vital sages, intercessors, and witnesses in the body of Christ."
+ },
+ {
+  "n": 260,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Widowhood & Life Alone",
+  "kw": "loss of spouse, silent house, financial vulnerability",
+  "verses": "Ruth 1:16–18; Ps 68:5; Ps 146:9; 1 Tim 5:3–16; Jas 1:27",
+  "counsel": "Commit to long-term church presence long after funeral meals end—companionship, practical help, and ongoing remembrance."
+ },
+ {
+  "n": 261,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Grandparenting & Legacy",
+  "kw": "generational blessing, passing faith to grandchildren",
+  "verses": "Deut 4:9; Ps 78:4–7; Ps 145:4; Prov 17:6; 2 Tim 1:5",
+  "counsel": "Equip grandparents to pray, bless, and tell stories of God's faithfulness while respecting their adult children's parenting role."
+ },
+ {
+  "n": 262,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Family Estrangement",
+  "kw": "cut-off relatives, unresolved rift, holiday ache",
+  "verses": "Gen 50:15–21; Ps 34:18; Rom 12:18; Lk 15:20; 2 Cor 5:18",
+  "counsel": "Grieve estranged bonds honestly; pursue wise peacemaking where safe while releasing outcomes you cannot control."
+ },
+ {
+  "n": 263,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Inheritance & Estate Conflict",
+  "kw": "sibling fights over wills, money greed after death",
+  "verses": "Prov 15:27; Prov 17:1; Lk 12:13–15; 1 Cor 6:7; 1 Tim 6:6–10",
+  "counsel": "Urge transparent estate planning before crisis and warn gently against letting money destroy sibling love."
+ },
+ {
+  "n": 264,
+  "domain": 9,
+  "domain_name": "Family, Parenting, Youth, Aging and Generational Dynamics",
+  "name": "Placing a Parent in Nursing Care",
+  "kw": "assisted living guilt, memory care decision, shame",
+  "verses": "Exod 20:12; Prov 15:22; Eccl 4:9–10; 1 Tim 5:4, 8; Rom 8:1",
+  "counsel": "Relieve false guilt: arranging safe professional care when home care is unsustainable is a faithful way to honor parents."
+ },
+ {
+  "n": 265,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Acute Medical Crisis & Surgery",
+  "kw": "cancer, heart attack, stroke, pre-surgery terror",
+  "verses": "Ps 41:3; Ps 46:1–3; Isa 41:10; Isa 43:2; Jas 5:14–15",
+  "counsel": "Pray boldly for healing and skilled physicians without guaranteeing cure; offer calm bedside presence and meals."
+ },
+ {
+  "n": 266,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Chronic Illness & Unrelenting Pain",
+  "kw": "fibromyalgia, autoimmune, thorn in flesh, fatigue",
+  "verses": "Ps 119:50; Lam 3:31–33; 2 Cor 4:16–18; 2 Cor 12:7–10",
+  "counsel": "Refuse \"quick-fix\" advice; grieve the lost healthy life together and affirm God permits what He hates to form Christlikeness."
+ },
+ {
+  "n": 267,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Invisible Illness & Disbelief",
+  "kw": "hidden disability, chronic fatigue, misunderstood pain",
+  "verses": "Ps 31:9; Ps 38:9; Ps 56:8; Ps 139:1–4; Heb 4:15",
+  "counsel": "Believe the sufferer's report; validate the exhaustion of proving illness to skeptical peers or congregations."
+ },
+ {
+  "n": 268,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Physical & Intellectual Disability",
+  "kw": "wheelchair, blindness, imago Dei, Mephibosheth",
+  "verses": "Gen 1:27; Lev 19:14; 2 Sam 9:3–13; Jn 9:1–3; Lk 14:12–14; 1 Cor 12:22",
+  "counsel": "Replace patronizing pity with full mutual belonging and leadership; honor weak members as indispensable to the church."
+ },
+ {
+  "n": 269,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Clinical Depression (MDD)",
+  "kw": "major depression, dikaon, dark fog, biological gloom",
+  "verses": "1 Kgs 19:4–8; Ps 34:18; Ps 42:11; Ps 88:1–18; Rom 8:26, 38–39",
+  "counsel": "Reject \"memorize five joy verses\" clichés; pair short comforting psalms with medical evaluation, therapy, and rest."
+ },
+ {
+  "n": 270,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Postpartum Depression & Psychosis",
+  "kw": "PPD, baby blues, intrusive mom guilt, hormonal crash",
+  "verses": "Ps 13:1–6; Ps 34:18; Isa 40:11, 29; Eccl 4:9–10; Heb 4:15",
+  "counsel": "Remove mother-shame immediately; normalize medical treatment/therapy and treat postpartum psychosis as a medical emergency."
+ },
+ {
+  "n": 271,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Generalized Anxiety & Panic",
+  "kw": "GAD, panic attacks, racing heart, somatic alarm",
+  "verses": "Ps 46:1; Ps 94:19; Isa 41:10; Phil 4:5–7; 1 Pet 5:7",
+  "counsel": "Address both nervous-system physiology and soul-trust; never imply panic attacks are willful disobedience."
+ },
+ {
+  "n": 272,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Bipolar Disorder & Mood Cycling",
+  "kw": "mania, depressive crash, medication compliance",
+  "verses": "Ps 103:13–14; Ps 139:14; Prov 11:14; 2 Cor 4:7; Rom 8:38–39",
+  "counsel": "Strongly support psychiatric care and consistent medication as wise stewardship; involve trusted accountability during shifts."
+ },
+ {
+  "n": 273,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Psychosis & Schizophrenia",
+  "kw": "hallucinations, fixed delusions, accusing voices",
+  "verses": "Ps 23:4; Ps 34:18; Ps 121:7–8; Jn 10:27–28; Rom 8:1",
+  "counsel": "Never blame psychosis exclusively on demons or urge stopping antipsychotics; befriend holistically alongside psychiatric care."
+ },
+ {
+  "n": 274,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "PTSD, Flashbacks & Hypervigilance",
+  "kw": "trauma loops, nightmares, startle reflex, bodily terror",
+  "verses": "Ps 4:8; Ps 6:2–6; Ps 34:18; Ps 55:4–5; Phil 4:6–8",
+  "counsel": "Recognize PTSD affects body and nervous system; combine trauma-informed therapy (e.g., EMDR/CBT) with gentle lament."
+ },
+ {
+  "n": 275,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Complex PTSD & Childhood Trauma",
+  "kw": "C-PTSD, relational exile, developmental wounds",
+  "verses": "Ps 27:10; Ps 56:8; Ps 147:3; Isa 61:1–3; Jn 14:18",
+  "counsel": "Respect slow pacing and agency; help survivors move out of spiritual exile by embodying consistent, non-coercive safety."
+ },
+ {
+  "n": 276,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Childhood Abuse Survivors",
+  "kw": "early abuse trauma, stolen innocence, deep shame, secrecy",
+  "verses": "Ps 10:14, 17–18; Ps 34:18; Isa 53:3–5; Matt 18:6; Lk 4:18",
+  "counsel": "Believe survivors, report any ongoing minor danger immediately, and affirm the sin belongs entirely to the perpetrator."
+ },
+ {
+  "n": 277,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Violent Assault Recovery",
+  "kw": "Tamar's grief, violation, body shame, rage",
+  "verses": "2 Sam 13:1–20; Deut 22:25–27; Ps 9:9; Ps 34:18; Isa 61:1–3",
+  "counsel": "Cite Deut 22:26's clear exoneration of the victim; never rush forgiveness or imply the survivor bears defilement."
+ },
+ {
+  "n": 278,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Self-Harm (Cutting)",
+  "kw": "releasing pain, secret scars, guilt-shame relief",
+  "verses": "Ps 34:18; Ps 56:8; Ps 139:13–16; Isa 53:5; 1 Cor 6:19–20",
+  "counsel": "Apply Ed Welch's \"normal in the abnormal\": address the hidden guilt, shame, and pain beneath cutting alongside clinical care."
+ },
+ {
+  "n": 279,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Suicidal Ideation Crisis",
+  "kw": "wanting to die, unbearable despair, hopelessness",
+  "verses": "1 Kgs 19:4–8; Job 3:1–11; Ps 34:17–20; Ps 139:13–16; 1 Cor 3:16–17; Rom 8:38–39",
+  "counsel": "Ask directly about safety/plans, stay present, call crisis hotlines/ER immediately; reassure God cares without shaming."
+ },
+ {
+  "n": 280,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Bereavement After Suicide",
+  "kw": "suicide loss, tormenting eternity fear, survivor guilt",
+  "verses": "Ps 34:18; Ps 103:13–14; Rom 8:31–39; 1 Jn 3:20; Rev 21:4",
+  "counsel": "Address the \"unforgivable sin\" fear gently across traditions (Rom 8:38–39; CCC 2283): salvation rests on Christ's mercy, not the manner of death."
+ },
+ {
+  "n": 281,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Eating Disorders (Anorexia/Bulimia/BED)",
+  "kw": "starving, purging, bingeing, food control war",
+  "verses": "Ps 55:22; Ps 139:14; Ps 147:3; Matt 22:39; 1 Cor 6:19–20; Phil 4:7",
+  "counsel": "Require specialized medical/ED therapy; exempt from fasting; address underlying control, trauma, and \"not enough\" lies."
+ },
+ {
+  "n": 282,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Body Image Distortion & Shame",
+  "kw": "hating one's body, cultural beauty ideals, dysmorphia",
+  "verses": "Gen 1:27, 31; 1 Sam 16:7; Ps 139:14; Prov 31:30; 1 Pet 3:3–4",
+  "counsel": "Counter media perfectionism by grounding beauty in embodied imago Dei and Christ's incarnational affirmation of flesh."
+ },
+ {
+  "n": 283,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Neurodivergence (ADHD & Autism)",
+  "kw": "sensory overload, executive strain, masking, belonging",
+  "verses": "Gen 1:27; Ps 139:13–16; Jn 9:2–3; 1 Cor 12:14–22; Rom 15:7",
+  "counsel": "Adapt worship and discipleship thoughtfully (sensory room, clear communication); stop treating neurological wiring as sin."
+ },
+ {
+  "n": 284,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Dementia & Alzheimer's Care",
+  "kw": "memory loss, \"long goodbye,\" cognitive decline",
+  "verses": "Ps 71:9, 18; Ps 139:1–18; Isa 46:4; Rom 8:38–39; 2 Cor 4:16",
+  "counsel": "Anchor the patient's worth in being known by God (Gal 4:9) even when memory fades; organize structured church respite for families."
+ },
+ {
+  "n": 285,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Caregiver Burnout & Compassion Fatigue",
+  "kw": "emotional depletion, helper cynicism, secondary stress",
+  "verses": "Exod 18:17–18; Ps 139:23–24; Mk 6:31; 2 Cor 5:14; Gal 6:2",
+  "counsel": "Affirm creaturely limits—only God is limitless; release the \"fixer\" burden and schedule consistent physical respite."
+ },
+ {
+  "n": 286,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Moral Injury (Veterans & Responders)",
+  "kw": "betrayed conscience, combat guilt, spiritual crisis",
+  "verses": "1 Chr 28:3; Ps 6:1–7; Ps 32:1–5; Ps 51:1–17; Ps 55:12–14; Ps 56:8",
+  "counsel": "Separate fear-based PTSD from conscience-violating moral injury; use chaplaincy lament, examination, ritual, and grace."
+ },
+ {
+  "n": 287,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Survivor Guilt After Tragedy",
+  "kw": "\"why did I live?\", accident/war survival anguish",
+  "verses": "Job 1:20–21; Ps 31:15; Ps 34:18; Rom 8:1, 28–29; Phil 1:21–24",
+  "counsel": "Validate grief over those lost without moralizing survival; gently channel remaining days into gratitude and service."
+ },
+ {
+  "n": 288,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Vicarious / Secondary Trauma",
+  "kw": "absorbing others' horror, social worker/pastor fatigue",
+  "verses": "Ps 62:5–8; Matt 11:28–30; Mk 6:31; Acts 20:28; Gal 6:2",
+  "counsel": "Require peer supervision, Sabbath rhythms, and personal counseling for helpers exposed daily to trauma stories."
+ },
+ {
+  "n": 289,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Victims of Violent Crime",
+  "kw": "assault, robbery, shattered safety, anger/terror",
+  "verses": "Ps 9:9; Ps 10:14–18; Ps 34:18; Ps 56:3–8; Rom 12:19; Rom 13:3–4",
+  "counsel": "Support full legal justice and victim advocacy alongside trauma counseling; never rush forgiveness before safety."
+ },
+ {
+  "n": 290,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Substance Withdrawal & Recovery",
+  "kw": "detox agony, cravings, rebuilding sober brain",
+  "verses": "1 Cor 6:19–20; 1 Cor 10:13; 2 Cor 5:17; Matt 5:3–6; Gal 6:2",
+  "counsel": "Prioritize medically supervised withdrawal for life-threatening substances; surround recovery with daily sober fellowship."
+ },
+ {
+  "n": 291,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Sleep Disorders & Chronic Fatigue",
+  "kw": "sleep apnea, exhaustion, brain fog, worn body",
+  "verses": "1 Kgs 19:5–7; Ps 4:8; Ps 127:2; Mk 4:38; Mk 6:31",
+  "counsel": "Treat medical sleep issues seriously before diagnosing spiritual apathy; honor sleep as humble trust in God's night watch."
+ },
+ {
+  "n": 292,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Bioethics of Fertility & IVF",
+  "kw": "embryo dignity, medical limits, discernment",
+  "verses": "Gen 1:27–28; Ps 20:7; Ps 139:13–16; Jer 1:5; 1 Cor 10:31",
+  "counsel": "Walk compassionately with infertile couples through ethical questions of embryo sanctity, adoption, and trust."
+ },
+ {
+  "n": 293,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Terminal Diagnosis & Hospice",
+  "kw": "dying well, palliative comfort, eternal home",
+  "verses": "Ps 23:1–6; Job 19:25–27; Jn 14:1–3; Phil 1:21–24; 2 Tim 4:6–8",
+  "counsel": "Center care on comfort, reconciliation, assurance of forgiveness, and unhurried bedside prayer."
+ },
+ {
+  "n": 294,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Resisting Euthanasia / Assisted Suicide",
+  "kw": "PAS pressure, feeling like a burden, sanctity of life",
+  "verses": "Gen 1:27; Exod 20:13; Deut 32:39; Ps 31:15; Ps 139:16; Rom 14:8",
+  "counsel": "Counter despair with thorough palliative pain control and sacrificial presence: true compassion relieves suffering rather than ending life."
+ },
+ {
+  "n": 295,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Withdrawing Extraordinary Support",
+  "kw": "ventilator decisions, letting natural death proceed",
+  "verses": "Eccl 3:1–2; Ps 31:15; Rom 14:8; 1 Cor 15:54–57",
+  "counsel": "Clarify the broad Christian bioethical distinction: declining disproportionate life-prolonging tech allows natural disease to progress without intending death."
+ },
+ {
+  "n": 296,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Palliative Pain Management",
+  "kw": "severe terminal pain, comfort care, peaceful transition",
+  "verses": "Ps 23:4; Prov 31:6; Matt 11:28; 2 Cor 1:3–4; Rev 21:4",
+  "counsel": "Reassure families that aggressive comfort-focused pain relief is merciful Christian care, distinct from intentional euthanasia."
+ },
+ {
+  "n": 297,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Organ Donation Ethics",
+  "kw": "generous solidarity, brain-death verification, gift",
+  "verses": "Jn 15:13; Matt 22:39; 1 Cor 15:35–44; 2 Cor 8:9",
+  "counsel": "Affirm ethical, uncoerced organ donation as an act of sacrificial neighbor-love that does not hinder bodily resurrection."
+ },
+ {
+  "n": 298,
+  "domain": 10,
+  "domain_name": "Physical and Mental Health, Disability, Trauma, Bioethics and End-of-Life",
+  "name": "Active Dying (Final Hours)",
+  "kw": "crossing Jordan, bedside prayers, last breath",
+  "verses": "Ps 23:4; Ps 31:5; Lk 23:43, 46; Rom 8:38–39; 1 Cor 15:55–57",
+  "counsel": "Read familiar psalms slowly, affirm Christ's finished victory, and permit loved ones to release the dying into God's hands."
+ },
+ {
+  "n": 299,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Discerning Calling & Vocation",
+  "kw": "career choice, purpose, avodah, gifting",
+  "verses": "Gen 1:28; Gen 2:15; Rom 12:1–8; Eph 2:10; Col 3:23",
+  "counsel": "Dismantle the sacred-secular divide: vocation is God's assignment to serve neighbors through your gifts and real opportunities."
+ },
+ {
+  "n": 300,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Dignity in Ordinary / Menial Labor",
+  "kw": "unseen work, caregiving, blue-collar, \"masks of God\"",
+  "verses": "Exod 31:3; Prov 14:23; Mk 6:3; 1 Cor 10:31; Col 3:23–24",
+  "counsel": "Affirm that Christ Himself worked as a carpenter; sweeping floors or parenting toddlers done unto Christ is high worship."
+ },
+ {
+  "n": 301,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Meaningless or Dead-End Work",
+  "kw": "occupational boredom, futility, thorns, chasing wind",
+  "verses": "Gen 3:17–19; Eccl 2:17–24; Eccl 3:22; 1 Cor 15:58",
+  "counsel": "Validate workplace thorns honestly; find meaning in loving coworkers and faithful craft while discerning whether to transition."
+ },
+ {
+  "n": 302,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Workaholism & Career Idolatry",
+  "kw": "overwork, identity in job title, neglecting family",
+  "verses": "Ps 127:1–2; Eccl 4:7–8; Matt 6:24; Mk 8:36; Lk 10:38–42",
+  "counsel": "Expose how identity-driven toil isolates us from loved ones; ground worth in Christ so resumes become expendable."
+ },
+ {
+  "n": 303,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Hustle Culture Burnout",
+  "kw": "chronic busyness, zero margin, grind exhaustion",
+  "verses": "Exod 20:8–11; Eccl 4:6; Matt 11:28–30; Mk 6:31",
+  "counsel": "Challenge cultural glorification of exhaustion; institute weekly Sabbath and realistic limits as acts of trust."
+ },
+ {
+  "n": 304,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Toxic Workplaces & Hostile Bosses",
+  "kw": "bullying manager, fear culture, gaslighting at work",
+  "verses": "Ps 37:1–7; Prov 22:24–25; 1 Cor 7:21; Eph 6:5–9; 1 Pet 2:18–20",
+  "counsel": "Clarify that leaving a toxic job is not a failure of faith (1 Cor 7:21); document harm, set dates, and seek counsel."
+ },
+ {
+  "n": 305,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Workplace Moments of Conscience",
+  "kw": "ethical compromise, pressured to lie, convictions",
+  "verses": "Dan 1:8; Dan 3:16–18; Acts 5:29; 1 Cor 10:31; Phil 2:5–8",
+  "counsel": "Walk believers through the Table of Conscience: keep biblical convictions whether staying to stand or resigning with humility."
+ },
+ {
+  "n": 306,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Whistleblowing & Truth-Telling",
+  "kw": "exposing fraud/harm, retaliation fear, courage",
+  "verses": "Lev 5:1; Prov 11:1; Prov 31:8–9; Eph 5:11; 1 Pet 3:14–17",
+  "counsel": "Count costs wisely with legal/pastoral counsel; stand with courageous truth-tellers when organizations punish honesty."
+ },
+ {
+  "n": 307,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Business Integrity & Honest Weights",
+  "kw": "fair pricing, keeping contracts, avoiding shortcuts",
+  "verses": "Lev 19:35–36; Prov 11:1; Prov 16:11; Prov 20:10; Lk 16:10",
+  "counsel": "Teach Prov 11:1's emotional weight: God delights in honest balances and abhors deceptive business practices."
+ },
+ {
+  "n": 308,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Ethical Leadership & Fair Wages",
+  "kw": "treating employees justly, resisting exploitation",
+  "verses": "Deut 24:14–15; Prov 22:16, 22–23; Eph 6:9; Col 4:1; Jas 5:4",
+  "counsel": "Remind Christian employers they answer to a heavenly Master; pay living wages promptly and reject predatory practices."
+ },
+ {
+  "n": 309,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Job Loss & Prolonged Unemployment",
+  "kw": "laid off, fired, rejected applications, shame",
+  "verses": "Matt 6:25–34; Phil 4:11–13, 19; Heb 13:5; 1 Pet 5:7",
+  "counsel": "Combat identity collapse and isolation; pair earnest prayer with church benevolence, networking, and practical encouragement."
+ },
+ {
+  "n": 310,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Career Failure & Demotion",
+  "kw": "failed venture, missed promotion, humiliation",
+  "verses": "Prov 24:16; Mic 7:8; Rom 8:28–29; 2 Cor 12:9; Phil 3:7–8",
+  "counsel": "Decouple personal value from career outcomes; mourn disappointment honestly while receiving God's stabilizing grace."
+ },
+ {
+  "n": 311,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Workplace Discrimination & Bias",
+  "kw": "unfair treatment, office politics, passed over",
+  "verses": "Gen 39:1–23; Ps 37:5–6; Rom 12:17–21; Col 3:23–24; 1 Pet 2:23",
+  "counsel": "Affirm legitimate legal/HR recourse while guarding the heart from vengeful bitterness; honor dignity under unfairness."
+ },
+ {
+  "n": 312,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Retirement & Role Transition",
+  "kw": "newly retired, lost structure, finding fresh purpose",
+  "verses": "Ps 71:18; Ps 92:12–15; Matt 6:25–34; Phil 4:12; Tit 2:2–8",
+  "counsel": "Frame retirement not as purposeless leisure (Lk 12:19), but as freedom for mentoring, generosity, and joyful service."
+ },
+ {
+  "n": 313,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Crushing Debt & Financial Bondage",
+  "kw": "credit card debt, student loans, shame, stress",
+  "verses": "Ps 37:21; Prov 15:22; Prov 22:7; Lk 14:28; Rom 13:8",
+  "counsel": "Clarify debt is not intrinsically sinful, yet becomes bondage; remove shame, seek wise financial counseling, and build a repayment plan."
+ },
+ {
+  "n": 314,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Bankruptcy & Financial Ruin",
+  "kw": "insolvency, foreclosure, business collapse, disgrace",
+  "verses": "Deut 15:1–2; Job 1:21; Ps 34:6; Matt 6:19–21; Heb 13:5",
+  "counsel": "Walk compassionately through legal restructuring with honesty toward creditors, rejecting the lie that ruin equals God's curse."
+ },
+ {
+  "n": 315,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Acute Poverty & Food Insecurity",
+  "kw": "empty pantry, unable to pay bills, systemic lack",
+  "verses": "Ps 10:14; Ps 34:6, 10; Prov 19:17; Matt 6:11; Jas 2:15–17; 1 Jn 3:17",
+  "counsel": "Never quote \"God will provide\" while refusing to open your pantry or church benevolence fund (Jas 2:15–16)."
+ },
+ {
+  "n": 316,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Homelessness & Extreme Vulnerability",
+  "kw": "unhoused, displaced, street danger, stigma",
+  "verses": "Deut 15:7–11; Isa 58:7; Matt 8:20; Matt 25:35–40; Lk 14:13",
+  "counsel": "Remember the Son of Man had nowhere to lay His head; mobilize housing advocacy, dignity-preserving shelter, and friendship."
+ },
+ {
+  "n": 317,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Medical Debt & Sudden Catastrophe",
+  "kw": "hospital bills, inflation crunch, uninsured crisis",
+  "verses": "Ps 46:1; Acts 2:44–45; Acts 4:32–35; 2 Cor 8:13–15; Gal 6:2",
+  "counsel": "Model Acts 4 communal burden-sharing: organize church relief and debt-forgiveness support alongside prayer."
+ },
+ {
+  "n": 318,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Marital Money Conflict",
+  "kw": "financial arguments, spender vs. saver, secrecy",
+  "verses": "Prov 15:22; Prov 21:20; Matt 6:21; Phil 4:6–7; Eph 4:26",
+  "counsel": "Uncover deeper heart fears (security, control, status) beneath budget fights; pray, forgive, and establish joint transparency."
+ },
+ {
+  "n": 319,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Temptation of Wealth & Affluence",
+  "kw": "sudden riches, pride of wealth, forgetting God",
+  "verses": "Deut 8:11–18; Ps 62:10; Prov 30:8–9; Lk 12:48; 1 Tim 6:17–19",
+  "counsel": "Challenge wealthy believers to avoid haughtiness, place hope in God rather than uncertain riches, and excel in generosity."
+ },
+ {
+  "n": 320,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Generosity Amid Tight Finances",
+  "kw": "struggling to tithe, widow's mite, fear of lack",
+  "verses": "Mk 12:41–44; Lk 21:1–4; 2 Cor 8:1–5, 12; 2 Cor 9:6–11",
+  "counsel": "Free poor believers from Malachi 3:10 guilt-tripping; honor joyful giving proportional to ability, plus non-monetary service."
+ },
+ {
+  "n": 321,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Entrepreneurship & Risk Anxiety",
+  "kw": "launching a business, payroll stress, uncertainty",
+  "verses": "Prov 16:3, 9; Prov 21:5; Eccl 11:1–6; Lk 14:28; Jas 4:13–15",
+  "counsel": "Pair diligent planning and wise advisors with open-handed trust (\"if the Lord wills\"), refusing anxiety-driven shortcuts."
+ },
+ {
+  "n": 322,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Academic Stress & Cheating Temptation",
+  "kw": "exam panic, grade obsession, plagiarism pressure",
+  "verses": "Prov 10:9; Prov 11:3; Col 3:23; Phil 4:6–7; Jas 1:5",
+  "counsel": "Separate worth from GPA; affirm honest second-place integrity above compromised first-place success."
+ },
+ {
+  "n": 323,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Financial Fraud & Restitution",
+  "kw": "embezzlement, theft repentance, repairing damage",
+  "verses": "Exod 22:1–4; Num 5:6–7; Lk 19:8–9; Eph 4:28; 1 Jn 1:9",
+  "counsel": "Require full disclosure, legal accountability where applicable, and concrete repayment plans as fruit of genuine repentance."
+ },
+ {
+  "n": 324,
+  "domain": 11,
+  "domain_name": "Work, Vocation, Ambition, Finances and Economic Hardship",
+  "name": "Saving Wisely vs. Hoarding",
+  "kw": "retirement planning, emergency funds, future trust",
+  "verses": "Prov 6:6–8; Prov 21:20; Matt 6:19–21; Lk 12:16–21; 1 Tim 5:8",
+  "counsel": "Affirm prudent saving as faithful stewardship while confronting anxious barn-building that crowds out generosity."
+ },
+ {
+  "n": 325,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Church Hurt & Interpersonal Wounds",
+  "kw": "wounded by Christians, betrayal in church, cynicism",
+  "verses": "Exod 3:7; Ps 55:12–14; Lam 3:22–23; Eph 4:31–32; 2 Cor 13:5",
+  "counsel": "Acknowledge the hurt truthfully without minimizing; distinguish ordinary relational friction from systemic spiritual abuse."
+ },
+ {
+  "n": 326,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Spiritual Abuse & Authoritarianism",
+  "kw": "weaponized authority, coercive pastor, Diotrephes",
+  "verses": "Ezek 34:1–16; Matt 20:25–28; Matt 23:1–15; 3 Jn 9–10; 1 Pet 5:2–3",
+  "counsel": "Name abuse of spiritual power clearly as sin against Christ; never force victims to submit to abusive leaders."
+ },
+ {
+  "n": 327,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Religious Trauma Syndrome (RTS)",
+  "kw": "high-control cult, indoctrination, PTSD from religion",
+  "verses": "Ps 34:18; Ps 147:3; Jn 8:32, 36; Gal 5:1; 2 Cor 3:17",
+  "counsel": "Recognize clinical RTS symptoms (nightmares, loss of self-trust, hypervigilance); validate autonomy and trauma therapy."
+ },
+ {
+  "n": 328,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Clergy Abuse & Cover-Up",
+  "kw": "predatory leader, institutional silence, justice",
+  "verses": "Matt 18:6; Lk 8:17; Eph 5:11; Rom 13:1–4; 1 Tim 5:19–20",
+  "counsel": "Report immediately to civil authorities; reject institutional reputation protection; walk patiently with survivors."
+ },
+ {
+  "n": 329,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Church Splits & Bitter Conflict",
+  "kw": "congregational fights, factions, taking sides",
+  "verses": "Ps 133:1; 1 Cor 1:10–13; 1 Cor 3:3–9; Eph 4:1–6; Jas 4:1–2",
+  "counsel": "Refuse gossip triangles; mediate humbly where possible, grieve real schisms honestly, and guard hearts against malice."
+ },
+ {
+  "n": 330,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Pastoral Burnout & Exhaustion",
+  "kw": "empty tank, ministry cynicism, 24/7 on-call strain",
+  "verses": "Exod 18:13–23; Num 11:11–15; 1 Kgs 19:4–8; Mk 6:31; Gal 6:2, 5",
+  "counsel": "Reframe rest and delegation as obedient stewardship rather than laziness; institute protected weekly days off and sabbaticals."
+ },
+ {
+  "n": 331,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "The Minister's Fainting Fits",
+  "kw": "post-victory crash, pastoral loneliness, physical frailty",
+  "verses": "1 Kgs 19:1–18; 2 Cor 1:3–4, 8–9; 2 Cor 4:7; 2 Cor 11:28",
+  "counsel": "Apply Spurgeon's realism: count soul-trouble no strange thing; do not trust dark frames; care for sedentary bodies."
+ },
+ {
+  "n": 332,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Bi-Vocational & Underpaid Strain",
+  "kw": "tentmaking stress, financial squeeze, stretched time",
+  "verses": "Acts 18:3; 1 Cor 9:7–14; 1 Thess 2:9; 1 Tim 5:17–18; Phil 4:19",
+  "counsel": "Advocate fair congregational stewardship alongside realistic role limits so bi-vocational leaders do not sacrifice families."
+ },
+ {
+  "n": 333,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Celebrity Pastor Culture & Narcissism",
+  "kw": "pastor worship, platform pride, unchecked power",
+  "verses": "1 Cor 3:5–7; 2 Cor 4:5–7; Phil 2:3–8; 1 Pet 5:2–4; 3 Jn 9",
+  "counsel": "Build plural, accountable eldership (1 Pet 5:1–4); measure health by unseen Christlikeness rather than crowd size."
+ },
+ {
+  "n": 334,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Moral Failure of a Spiritual Leader",
+  "kw": "scandal shock, disillusioned flock, shattered trust",
+  "verses": "1 Tim 3:1–7; 1 Tim 5:19–20; Gal 6:1; Ezek 34:11–16; Heb 13:8",
+  "counsel": "Anchor devastated members in the unfailing Chief Shepherd; practice truthful transparency, victim care, and clear disqualification standards."
+ },
+ {
+  "n": 335,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Church Discipline & Restoration",
+  "kw": "loving accountability, unrepentant sin, welcoming back",
+  "verses": "Matt 18:15–17; 1 Cor 5:1–13; 2 Cor 2:6–8; Gal 6:1–2",
+  "counsel": "Execute discipline only with weeping humility aimed at restoration (2 Cor 2:7), never against abuse victims seeking safety."
+ },
+ {
+  "n": 336,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Pastor's Kids (PKs) Fishbowl Pressure",
+  "kw": "higher standard, borrowed faith, no room for questions",
+  "verses": "Ps 139:1–16; Matt 11:28–30; Eph 6:4; Gal 5:1; 1 Jn 3:1",
+  "counsel": "Protect PKs' normalcy, privacy, and freedom to ask honest doubts; congregations must stop policing ministers' children."
+ },
+ {
+  "n": 337,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Missionary Kids (MKs) Rootlessness",
+  "kw": "third-culture grief, frequent moves, ministry-first ache",
+  "verses": "Ps 84:3; Ps 90:1; Deut 6:6–7; 1 Tim 3:4–5; Heb 11:13–16",
+  "counsel": "Put family routine and belonging ahead of ministry appearances; grieve goodbyes honestly and protect kids from adult horrors."
+ },
+ {
+  "n": 338,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Missions Culture Shock & Re-Entry",
+  "kw": "cross-cultural fatigue, reverse culture shock, exile",
+  "verses": "Ps 121:1–8; Jer 29:4–7; Acts 14:26–28; 2 Cor 1:8–9; 1 Cor 9:19–23",
+  "counsel": "Provide dedicated debriefing, rest, and trauma-aware member care rather than expecting instant fundraising tours on furlough."
+ },
+ {
+  "n": 339,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Missionary Team Conflict",
+  "kw": "field attrition, personality clash, Barnabas & Paul",
+  "verses": "Acts 15:36–41; Phil 4:2–3; Eph 4:1–3; Col 3:12–14",
+  "counsel": "Address team friction early with outside mediation; note Paul and Barnabas parted respectfully while staying faithful to mission."
+ },
+ {
+  "n": 340,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Volunteer Fatigue & Unappreciated Service",
+  "kw": "serving burnout, resentment, Martha syndrome",
+  "verses": "Lk 10:38–42; 1 Cor 15:58; Gal 6:9; Heb 6:10; 1 Pet 4:11",
+  "counsel": "Rotate duties, say thank you tangibly, and give volunteers full permission to rest without guilt-tripping."
+ },
+ {
+  "n": 341,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Feeling Like an Outsider at Church",
+  "kw": "cliques, lonely in a crowded pew, invisible visitor",
+  "verses": "Ps 68:6; Rom 15:7; 1 Cor 12:12–27; Heb 10:24–25; Jas 2:1–4",
+  "counsel": "Train congregations to look beyond existing friend groups and invite newcomers into real midweek meals."
+ },
+ {
+  "n": 342,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Discerning Leaving an Unhealthy Church",
+  "kw": "toxic congregation, grieving departure, staying with Jesus",
+  "verses": "Acts 15:39; Rom 12:18; 2 Tim 3:5; Ezek 34:10–12; Jas 1:5",
+  "counsel": "Affirm that sometimes leaving an unsafe church is necessary to stay healthy with Jesus; avoid bitter gossip on the way out."
+ },
+ {
+  "n": 343,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Re-Entering Church After Wounds",
+  "kw": "timid return, hypervigilance in pews, slow trust",
+  "verses": "Ps 23:2–3; Isa 42:3; Ezek 34:14–16; Heb 10:24–25",
+  "counsel": "Move at the survivor's pace without pressuring immediate volunteering or membership vows; let safe shepherds rebuild trust."
+ },
+ {
+  "n": 344,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Denominational & Non-Essential Fights",
+  "kw": "cessationist/continuationist, disputable matters",
+  "verses": "Rom 14:1–19; 1 Cor 13:1–7; Eph 4:1–6; 2 Tim 2:14, 23–25",
+  "counsel": "Distinguish core gospel essentials from secondary opinions; treat sincere fellow believers with charity rather than heresy labels."
+ },
+ {
+  "n": 345,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Ecumenical Unity Without Compromise",
+  "kw": "interdenominational fellowship, shared mission",
+  "verses": "Jn 17:20–23; Eph 4:3–6; Phil 1:15–18; Jude 3",
+  "counsel": "Cooperate gladly in mercy, prayer, and gospel witness while holding faithful biblical boundaries with humility."
+ },
+ {
+  "n": 346,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Intergenerational Worship Tension",
+  "kw": "traditional vs. modern, youth vs. seniors, preferences",
+  "verses": "Ps 145:4; Rom 15:1–6; Phil 2:3–4; Tit 2:1–8; 1 Pet 5:5",
+  "counsel": "Invite each generation to yield stylistic preferences out of love so the whole family worships together."
+ },
+ {
+  "n": 347,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Unjust Criticism & Leadership Slander",
+  "kw": "attacked unfairly, pastoral hurt, false rumors",
+  "verses": "Num 12:1–15; Ps 37:5–6; 1 Cor 4:3–5; 1 Pet 2:23; 2 Tim 2:24–25",
+  "counsel": "Sift criticism humbly with trusted outsiders for any grain of truth, then release malicious slander to God's vindication."
+ },
+ {
+  "n": 348,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Stepping Down & Leadership Succession",
+  "kw": "finishing well, passing the baton, Elijah to Elisha",
+  "verses": "Deut 31:7–8; 1 Kgs 19:16; 2 Tim 2:2; 2 Tim 4:6–8; Acts 20:28–32",
+  "counsel": "Plan healthy handoffs early without clinging to control; celebrate the next generation's gifts generously."
+ },
+ {
+  "n": 349,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Guarding Mentorship from Control",
+  "kw": "spiritual fatherhood vs. manipulation, blind obedience",
+  "verses": "2 Cor 1:24; 2 Cor 4:5; 1 Thess 2:7–8; 1 Pet 5:2–3",
+  "counsel": "Remember Paul's model: spiritual guides are \"helpers of your joy\" fostering mature freedom in Christ, never childish dependency."
+ },
+ {
+  "n": 350,
+  "domain": 12,
+  "domain_name": "Church Community, Leadership, Missions and Spiritual Trauma",
+  "name": "Building a Goodness Culture (Tov)",
+  "kw": "healthy church culture, empathy, truth, accountability",
+  "verses": "Mic 6:8; Rom 12:9–21; Eph 4:15–16; Col 3:12–14; 1 Pet 5:1–5",
+  "counsel": "Cultivate transparency, listening, victim advocacy, and Christlike servant power across church policies and everyday life."
+ },
+ {
+  "n": 351,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Smartphone Addiction (Ringxiety)",
+  "kw": "phone compulsion, phantom buzz, distracted habit",
+  "verses": "1 Cor 6:12; 1 Cor 10:23; Eph 5:15–16; Matt 6:21; Gal 5:23",
+  "counsel": "Audit screen time honestly; reclaim \"first attention\" in the morning for God and institute phone-free meals and bedrooms."
+ },
+ {
+  "n": 352,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Doomscrolling & Outrage Addiction",
+  "kw": "endless bad news, blue-light anxiety, algo rage",
+  "verses": "Ps 112:7; Prov 4:23; Phil 4:8; Jas 1:19–20; 1 Thess 4:11",
+  "counsel": "Recognize algorithms profit from anger and dread; fast from news feeds and redirect concern into local prayer and service."
+ },
+ {
+  "n": 353,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Social Media Envy & Comparison",
+  "kw": "highlight reel, curated illusion, feeling less than",
+  "verses": "Exod 20:17; Ps 139:14; 2 Cor 10:12; Gal 6:4; Phil 4:11–12",
+  "counsel": "Expose feeds as engineered \"envy machines\"; measure faithfulness before God alone and celebrate friends offline."
+ },
+ {
+  "n": 354,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Performative Online Faith",
+  "kw": "spiritual branding, chasing likes, curated piety",
+  "verses": "Matt 6:1–6; Jn 5:44; Gal 1:10; Col 3:17, 23; 1 Thess 2:4",
+  "counsel": "Ask before posting: \"Am I serving Christ or performing for approval?\" Cultivate secret prayer nobody sees."
+ },
+ {
+  "n": 355,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Online Christian Tribalism",
+  "kw": "YouTube heresy-hunting, arguing non-essentials",
+  "verses": "Rom 14:1–13; 2 Tim 2:14, 23–25; Tit 3:9; Eph 4:29; Col 4:6",
+  "counsel": "Refuse clicks driven by outrage against fellow believers; apply the face-to-face test before commenting."
+ },
+ {
+  "n": 356,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Cyberbullying & Cancel Culture Shame",
+  "kw": "online pile-on, public shaming, trolling cruelty",
+  "verses": "Ps 31:20; Ps 56:1–4; Prov 18:21; Matt 5:11–12; 1 Pet 2:23",
+  "counsel": "Stand beside targets of digital mobs with real-world presence; unplug from comment sections and anchor identity in Christ."
+ },
+ {
+  "n": 357,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Digital Echo Chambers",
+  "kw": "partisan silos, blocking disagreement, tribal fear",
+  "verses": "Prov 18:13, 17; Jas 1:19; Rom 12:18; 1 Pet 3:15",
+  "counsel": "Model charitable disagreement: \"I disagree with you, yet I honor your God-given humanity\"; keep diverse offline friendships."
+ },
+ {
+  "n": 358,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Disinformation & Conspiracy Theories",
+  "kw": "fake news, viral hoaxes, fearful gullibility",
+  "verses": "Prov 14:15; Prov 18:13; Matt 24:4; Eph 4:25; 1 Thess 5:21",
+  "counsel": "Treat verifying sources before sharing as truthful witness; expose fear-based scapegoating."
+ },
+ {
+  "n": 359,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Digital Boredom (\"Brain Rot\")",
+  "kw": "dopamine fatigue, short attention span, flat world",
+  "verses": "Ps 16:11; Eccl 1:8; Eccl 3:11; Heb 11:3; Acts 17:27",
+  "counsel": "Read digital boredom as a soul hunger pang for sacred mystery, slow books, liturgy, silence, and wonder."
+ },
+ {
+  "n": 360,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Disembodied Faith & Online-Only Church",
+  "kw": "Gnostic screen drift, substituting streams for body",
+  "verses": "Jn 1:14; Acts 2:42–47; 1 Cor 12:27; Heb 10:25; 2 Jn 12",
+  "counsel": "Honor streams for homebound/sick saints while calling healthy believers back to embodied tables, sacraments, and touch."
+ },
+ {
+  "n": 361,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Video Game Addiction & Escapism",
+  "kw": "gaming compulsion, virtual mastery, neglecting life",
+  "verses": "Prov 25:28; 1 Cor 6:12; Eph 5:15–16; Col 3:23; Gal 5:23",
+  "counsel": "Probe unmet needs behind gaming (belonging, competence, stress escape); rebuild real-world friendships and clear time limits."
+ },
+ {
+  "n": 362,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Parasocial Loneliness",
+  "kw": "influencer attachment, hyperconnected yet unknown",
+  "verses": "Gen 2:18; Eccl 4:9–10; Acts 2:46; Rom 12:10; 2 Jn 12",
+  "counsel": "Name the loneliness of having hundreds to follow yet nobody to call; invest in two or three messy, reciprocal offline friendships."
+ },
+ {
+  "n": 363,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "AI Companionship & Chatbot Intimacy",
+  "kw": "AI friend/partner, simulated empathy, asymmetric bond",
+  "verses": "Gen 1:27; Gen 2:18; Ps 115:4–8; Jn 15:12–15; 1 Jn 4:7–12",
+  "counsel": "Clarify AI simulates warmth without soul, sacrificial agape, or mutual vulnerability; gently bridge lonely users into real community."
+ },
+ {
+  "n": 364,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "AI as Replacement Spiritual Authority",
+  "kw": "treating chatbots as pastor/oracle, unverified advice",
+  "verses": "Ps 115:8; Prov 2:6; Prov 11:14; Eph 4:11–14; 1 Thess 5:21; 1 Jn 4:1",
+  "counsel": "Use AI carefully as a study tool at most—never as confessor, spiritual director, or final authority; test every output against Scripture and church."
+ },
+ {
+  "n": 365,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "AI Job Anxiety & Worthlessness",
+  "kw": "automation dread, \"machines outproduce me\"",
+  "verses": "Gen 1:26–27; Ps 8:4–6; Matt 6:26; Matt 10:29–31; Eph 2:10",
+  "counsel": "Anchor human dignity in being God's living image-bearer—never in economic output a model can replicate."
+ },
+ {
+  "n": 366,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Ethical AI Stewardship & Creation",
+  "kw": "building tech faithfully, Bezalel vs. Babel",
+  "verses": "Gen 11:4; Exod 31:3–5; Prov 11:1; 1 Cor 10:31; Jas 1:17",
+  "counsel": "Avoid both technophobia and idolatry; develop and use AI as common-grace tools ordered to human dignity and neighbor love."
+ },
+ {
+  "n": 367,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Outsourcing the Soul / AI Plagiarism",
+  "kw": "AI-written sermons/essays, shortcutting formation",
+  "verses": "Prov 12:22; 2 Tim 2:15; Col 3:23; Matt 5:37",
+  "counsel": "Remind students and pastors that wrestling with a text forms the soul; integrity rejects passing off machine work as personal labor."
+ },
+ {
+  "n": 368,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Deepfakes & Erosion of Shared Reality",
+  "kw": "synthetic lies, distrusting eyes, manufactured scandal",
+  "verses": "Exod 20:16; Prov 18:13; Jn 8:32; Phil 4:8; 1 Thess 5:21",
+  "counsel": "Cultivate slow skepticism of sensational clips, grounded commitment to empirical truth, and embodied eyewitness community."
+ },
+ {
+  "n": 369,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Digital Compartmentalization",
+  "kw": "fragmented windows, split online/offline self",
+  "verses": "Ps 86:11; Matt 6:22; Eph 4:24–25; Jas 1:8; 1 Pet 1:15",
+  "counsel": "Pray David's \"unite my heart\" (Ps 86:11); align hidden browser histories, public feeds, and in-person conduct under Christ's lordship."
+ },
+ {
+  "n": 370,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Cyberchondria (Health-Search Panic)",
+  "kw": "symptom googling spirals, catastrophic illness dread",
+  "verses": "Ps 56:3; Prov 3:5–6; Matt 6:27; Phil 4:6–7; 1 Pet 5:7",
+  "counsel": "Stop late-night symptom searches; consult an actual physician once, then practice trusting God's care over anxious checking."
+ },
+ {
+  "n": 371,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Technostress & Always-On Fatigue",
+  "kw": "constant notifications, Slack/email boundary loss",
+  "verses": "Ps 46:10; Ps 127:2; Mk 6:31; Matt 11:28–30; Eccl 3:1",
+  "counsel": "Silence non-essential notifications, honor off-hours boundaries, and protect embodied leisure as Christian sanity."
+ },
+ {
+  "n": 372,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Parenting Screens & Early Smartphones",
+  "kw": "regret giving phone too early, youth digital safety",
+  "verses": "Deut 6:6–7; Prov 4:23; Prov 22:3; Eph 6:4; Col 3:21",
+  "counsel": "Reassure parents it is never too late to reset screen boundaries lovingly; explain why and model phone-free presence yourself."
+ },
+ {
+  "n": 373,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Media Desensitization & Guarding Eyes",
+  "kw": "numb to violence/immodesty, coarse entertainment",
+  "verses": "Ps 101:3; Prov 4:23; Matt 6:22–23; Phil 4:8; Rom 12:2",
+  "counsel": "Evaluate media by its formative fruit—does it stir holiness and compassion, or dull conscience and normalize sin?."
+ },
+ {
+  "n": 374,
+  "domain": 13,
+  "domain_name": "Digital Age, AI, Media and Modern Cultural Pressures",
+  "name": "Eco-Anxiety & Climate Grief",
+  "kw": "ecological dread, creation groaning, fatalism",
+  "verses": "Gen 2:15; Ps 24:1; Matt 10:29; Rom 8:19–23; Col 1:19–20; Rev 21:5",
+  "counsel": "Validate real ecological grief through lament liturgy without falling into despair; pair faithful creation care with resurrection hope."
+ },
+ {
+  "n": 375,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Violent Persecution & Martyrdom",
+  "kw": "killed for Christ, extremist raids, faithful unto death",
+  "verses": "Matt 5:10–12; Jn 15:18–20; Rom 8:35–39; 2 Cor 4:8–9; 2 Tim 3:12; Rev 2:10",
+  "counsel": "Never romanticize violence from afar; stand in concrete prayer, trauma care, emergency relief, and advocacy alongside persecuted saints."
+ },
+ {
+  "n": 376,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Imprisonment & Interrogation",
+  "kw": "jailed for faith, torture, detention, Acts 16",
+  "verses": "Ps 91:1–4; Matt 10:19–20; Acts 16:25–26; Phil 1:12–14; Heb 13:3",
+  "counsel": "Remember prisoners as though bound with them (Heb 13:3); support detainees' families materially and pray by name."
+ },
+ {
+  "n": 377,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Underground Church & Surveillance",
+  "kw": "secret worship, restricted nations, smuggling Bibles",
+  "verses": "Deut 11:18–21; Acts 5:41–42; Acts 14:22; Col 3:16; Heb 10:24–25",
+  "counsel": "Honor wise operational security without shaming discreet worship as cowardice; commit Scripture deeply to heart and family."
+ },
+ {
+  "n": 378,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Family Ostracism of New Converts",
+  "kw": "disowned for Christ, kicked out of home/village",
+  "verses": "Ps 27:10; Matt 10:34–39; Mk 10:29–30; Lk 14:26; 1 Pet 4:14",
+  "counsel": "Fulfill Jesus's Mark 10:29–30 promise tangibly: become real mothers, brothers, and safe shelter for disowned converts."
+ },
+ {
+  "n": 379,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Blasphemy Laws & False Charges",
+  "kw": "fabricated arrest, anti-conversion raids, mob attack",
+  "verses": "Ps 35:11–18; Matt 5:11; Acts 6:11–15; 1 Pet 2:19–23; 1 Pet 3:14–17",
+  "counsel": "Mobilize legal aid and human-rights advocacy (Acts 22:25) while sustaining non-retaliatory gospel witness."
+ },
+ {
+  "n": 380,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Burial Bans & Social \"Otherisation\"",
+  "kw": "denied burial ground, economic boycott, stripped dignity",
+  "verses": "Ps 116:15; Matt 5:10–12; 1 Cor 15:42–44; Heb 13:12–14; 1 Pet 2:9–10",
+  "counsel": "Affirm resurrection honor over bodily dishonor; unite with Christ \"outside the gate\" bearing reproach while pursuing legal redress."
+ },
+ {
+  "n": 381,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Abduction & Forced Conversion",
+  "kw": "kidnapped women/girls, coerced marriage, captivity",
+  "verses": "Ps 10:17–18; Ps 34:17–18; Ps 91:4; Isa 61:1; Heb 13:3",
+  "counsel": "Pray fervently for rescue, fund legal/refuge ministries, and provide long-term trauma restoration with zero victim shame."
+ },
+ {
+  "n": 382,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "\"Polite Persecution\" & Mockery",
+  "kw": "cultural marginalization, workplace sneers, vandalism",
+  "verses": "Matt 5:11–12; Jn 15:18–20; 1 Pet 3:14–16; 1 Pet 4:12–16",
+  "counsel": "Maintain sober perspective—not every disagreement is persecution; answer mockery with gentleness, integrity, and joy."
+ },
+ {
+  "n": 383,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Praying Imprecatory Psalms Safely",
+  "kw": "crying for justice amid atrocity, Ps 79, martyrs' cry",
+  "verses": "Ps 79:5–13; Ps 83:16; Rom 12:19; Lk 23:34; Rev 6:9–11",
+  "counsel": "Follow Psalm 79's guardrails: pray imprecations only for horrific injustice (never petty grudges), seeking God's glory and enemies' repentance first."
+ },
+ {
+  "n": 384,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Caste Discrimination & Dalit Dignity",
+  "kw": "untouchability, separate pews/cemeteries, Dalit Christ",
+  "verses": "Gen 1:27; Acts 10:34–35; Gal 3:28; Eph 2:13–16; Jas 2:1–13; Phlm 16",
+  "counsel": "Confront casteism inside churches directly as incompatible with the cross (Gal 3:28; Jas 2:1–9); practice integrated tables, marriage freedom, and shared leadership."
+ },
+ {
+  "n": 385,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Racism & Multi-Ethnic Reconciliation",
+  "kw": "ethnic prejudice, racial trauma, imago Dei, unity",
+  "verses": "Gen 1:27; Acts 17:26; Eph 2:11–22; Gal 2:11–14; Rev 7:9",
+  "counsel": "Move past colorblind bypassing: lament historical/present injustice, confront partiality directly, and build shared multi-ethnic life."
+ },
+ {
+  "n": 386,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Fear of Witchcraft & Ancestral Curses",
+  "kw": "evil eye, curses, witch accusations, spirit dread",
+  "verses": "Ps 3:5–6; Ps 23:4; Prov 26:2; Gal 3:13; Col 2:15; 1 Jn 4:4, 18",
+  "counsel": "Proclaim Christ's decisive triumph over all powers without falling into fear-based \"curse-hunting\" or mobbing accused neighbors."
+ },
+ {
+  "n": 387,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Syncretism & Ancestor Veneration",
+  "kw": "mixing traditional rituals, consulting dead, loyalty",
+  "verses": "Exod 20:3; Deut 18:10–12; Josh 24:15; Col 1:15–20; Heb 1:1–4",
+  "counsel": "Distinguish healthy cultural honor and Ubuntu community from religious veneration that rivals Christ's sole mediatorship."
+ },
+ {
+  "n": 388,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Cultural Festivals & Idol Food (Prasad)",
+  "kw": "Diwali/festival meals, meat offered to idols, conscience",
+  "verses": "Acts 15:29; Rom 14:1–23; 1 Cor 8:1–13; 1 Cor 10:14–33",
+  "counsel": "Note scholarly debate on eidolothuta while holding Paul's clear core: refuse active idol worship (1 Cor 10:14–21), honor neighbors graciously, and protect weaker consciences."
+ },
+ {
+  "n": 389,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Arranged Marriage & Dowry Pressures",
+  "kw": "dowry coercion, caste endogamy, family honor clash",
+  "verses": "Gen 2:24; Prov 18:22; 1 Cor 7:39; Eph 5:25–33; 1 Tim 6:10",
+  "counsel": "Condemn exploitative dowry greed as covetousness; honor wise parental counsel while protecting each person's free, Christ-centered consent."
+ },
+ {
+  "n": 390,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Diaspora Generational Conflict",
+  "kw": "immigrant parents vs. second-gen kids, enclave church",
+  "verses": "Jer 29:4–7; Acts 6:1–7; Eph 2:19; Eph 6:1–4; Phil 2:3–4",
+  "counsel": "Bridge cultural gaps by honoring immigrant sacrifice while letting the next generation express authentic faith in their lived language."
+ },
+ {
+  "n": 391,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Refugees & Forced Displacement Trauma",
+  "kw": "war refugees, IDPs, statelessness, fleeing terror",
+  "verses": "Exod 22:21; Lev 19:33–34; Deut 10:18–19; Matt 2:13–15; Matt 25:35",
+  "counsel": "Remember Jesus Himself fled as a refugee to Egypt; combine trauma-informed narrative/group care with tangible resettlement hospitality."
+ },
+ {
+  "n": 392,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Immigration, Borders & Hospitality",
+  "kw": "asylum seekers, rule of law vs. compassion, strangers",
+  "verses": "Lev 19:33–34; Deut 10:18–19; Rom 13:1–7; Heb 13:2; Gal 5:14",
+  "counsel": "Resist fear-driven dehumanization; hold together biblical love for the vulnerable sojourner and lawful civic order with grace."
+ },
+ {
+  "n": 393,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Incarceration & Prison Ministry",
+  "kw": "inmates, re-entry stigma, behind bars, redemption",
+  "verses": "Ps 69:33; Isa 61:1; Matt 25:36; Jn 8:36; Phlm 10–16; Heb 13:3",
+  "counsel": "Bring Bible-based trauma healing behind bars and champion dignity, employment, and church welcome upon re-entry."
+ },
+ {
+  "n": 394,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "False Accusation & Wrongful Imprisonment",
+  "kw": "Joseph's prison, framed, legal injustice, vindication",
+  "verses": "Gen 39:20–40:23; Ps 7:1–10; Ps 37:5–6; Matt 5:11; 1 Pet 2:23",
+  "counsel": "Pursue vigorous legal defense and exoneration alongside honest lament, trusting the Judge of all the earth."
+ },
+ {
+  "n": 395,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "War, Military Service & Pacifism",
+  "kw": "just war vs. nonviolence, conscientious objection",
+  "verses": "Isa 2:4; Matt 5:38–44; Lk 3:14; Jn 18:36; Rom 13:1–4",
+  "counsel": "Respect sincere Christian conscience across historic pacifist and just-war traditions; grieve all bloodshed and care for veterans' souls."
+ },
+ {
+  "n": 396,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Natural Disasters & Theodicy",
+  "kw": "earthquakes, floods, hurricanes, \"is this judgment?\"",
+  "verses": "Ps 46:1–3; Lk 13:1–5; Matt 24:6–8; Rom 8:18–23; 2 Cor 1:8–10",
+  "counsel": "Follow Jesus in Luke 13:1–5—refuse blaming victims' specific sins for disasters; bring immediate relief, lament, and steady presence."
+ },
+ {
+  "n": 397,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Political Polarization & Partisan Contempt",
+  "kw": "toxic politics, church division over voting, outrage",
+  "verses": "Isa 1:18; Matt 7:12; Jn 17:21; Phil 3:20; Jas 1:19; Col 1:22",
+  "counsel": "Place Christian adoption above party tribalism; practice Braver-Faith listening and refuse to equate disagreement with hatred."
+ },
+ {
+  "n": 398,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Christian Nationalism & Civic Idolatry",
+  "kw": "conflating nation with kingdom, triumphalist power",
+  "verses": "Ps 20:7; Dan 4:34–35; Jn 18:36; Phil 3:20; 1 Pet 2:11; Rev 7:9",
+  "counsel": "Distinguish humble, grateful patriotism (seeking the city's welfare) from idolatrous nationalism demanding dominance or exclusion."
+ },
+ {
+  "n": 399,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Civil Disobedience & Conscience",
+  "kw": "unjust laws, refusing state idolatry, counting cost",
+  "verses": "Exod 1:15–21; Dan 3:16–18; Dan 6:10; Acts 4:19–20; Acts 5:29; Rom 13:1–7",
+  "counsel": "Apply classic Acts 5:29 criteria: disobey only when civil decrees directly forbid obeying God, non-violently, accepting legal cost."
+ },
+ {
+  "n": 400,
+  "domain": 14,
+  "domain_name": "Global Persecution, Cross-Cultural Dilemmas, Justice and Public Square",
+  "name": "Systemic Corruption & Seeking Shalom",
+  "kw": "bribery, civic justice, welfare of the city, advocacy",
+  "verses": "Prov 14:34; Jer 29:7; Amos 5:14–15, 24; Mic 6:8; Matt 5:13–16",
+  "counsel": "Refuse bribes and cynicism; work patiently for transparent laws, care for the poor, and the holistic shalom of neighbors until Christ returns."
+ }
+]

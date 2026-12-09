@@ -1,0 +1,82 @@
+[
+ {
+  "term": "Simchah / Chara / Agalliasis (Hebrew / Greek)",
+  "meaning": "Festive gladness (simchah), Spirit-rooted joy (chara), and leaping, exultant joy (agalliasis)",
+  "mapped": "#1 Joy, #2 Exultation"
+ },
+ {
+  "term": "Shalom (Hebrew)",
+  "meaning": "Complete wholeness, harmony, and flourishing across physical, relational, and spiritual life",
+  "mapped": "#4 Peace"
+ },
+ {
+  "term": "Hesed / Agape / Philia / Storge / Eros (Hebrew / Greek)",
+  "meaning": "Covenant loyal-love (hesed), self-giving love (agape), friendship affection (philia), family bond (storge), romantic passion (eros)",
+  "mapped": "#33–#37 Love Spectrum"
+ },
+ {
+  "term": "Splagchnizomai / Rachamim (Greek / Hebrew)",
+  "meaning": "Visceral, gut-wrenched compassion (\"inward parts\" churned) that compels immediate merciful action",
+  "mapped": "#39 Compassion"
+ },
+ {
+  "term": "Qavah / Tikvah (Hebrew)",
+  "meaning": "Waiting with taut, rope-stretched expectation (qavah) and anchored hope (tikvah)",
+  "mapped": "#8 Hope, #153 Waiting on God"
+ },
+ {
+  "term": "Yirah / Pachad / Charadah / Eimah (Hebrew)",
+  "meaning": "Reverent awe (yirah), ordinary fear (pachad), anxious trembling (charadah), and mortal terror (eimah)",
+  "mapped": "#18 Awe, #85 Fear, #86 Terror, #89 Anxiety"
+ },
+ {
+  "term": "Makrothumia vs. Hupomone (Greek)",
+  "meaning": "Long-tempered forbearance toward provoking people (makrothumia) vs. steadfast endurance under trials (hupomone)",
+  "mapped": "#46 Patience with People, #47 Endurance"
+ },
+ {
+  "term": "Merimna / Carefulness (Greek / KJV)",
+  "meaning": "A divided, distracted mind pulled in opposite directions by worldly anxiety (1 Peter 5:7)",
+  "mapped": "#89 Anxiety & Worry"
+ },
+ {
+  "term": "Deilia (Greek)",
+  "meaning": "Craven cowardice or shrinking timidity, explicitly contrasted with power, love, and self-control (2 Tim 1:7)",
+  "mapped": "#93 Timidity & Cowardice"
+ },
+ {
+  "term": "Orge / Thumos / Parorgismos / Aganaktesis / Pikria (Greek)",
+  "meaning": "Settled anger (orge), explosive rage (thumos), festering provocation (parorgismos), moral indignation (aganaktesis), and toxic bitterness (pikria)",
+  "mapped": "#103–#105 Anger, #109 Bitterness"
+ },
+ {
+  "term": "Yagon / Lupe / Odune (Hebrew / Greek)",
+  "meaning": "Vitality-draining inward grief (yagon), sorrow/godly sorrow (lupe), and sustained piercing anguish (odune)",
+  "mapped": "#57 Sadness, #58 Grief, #59 Anguish"
+ },
+ {
+  "term": "Katanyxis / Penthos / Contrite (Greek / KJV)",
+  "meaning": "Being \"pricked to the heart\" (katanyxis) and joyful, grace-filled mourning over sin (penthos)",
+  "mapped": "#132 Compunction"
+ },
+ {
+  "term": "Hesychia / Nepsis / Diakrisis / Apatheia (Greek / Orthodox)",
+  "meaning": "Inner stillness (hesychia), watchful sobriety (nepsis), spiritual discernment (diakrisis), and reintegrated freedom from disordered passions (apatheia)",
+  "mapped": "#130 Stillness, #131 Discernment, #135 Detachment"
+ },
+ {
+  "term": "Acedia / Prelest (Plani) (Greek / Monastic)",
+  "meaning": "The \"noonday devil\" of spiritual listlessness and apathy (acedia) and self-deceptive spiritual delusion (prelest)",
+  "mapped": "#157 Acedia, #170 Spiritual Delusion"
+ },
+ {
+  "term": "Slough of Despond / Doubting Castle / Vanity Fair (Puritan / Bunyan)",
+  "meaning": "Allegorical landscapes for initial guilt-swamp despair, imprisoned assurance doubts, and worldly consumer temptation",
+  "mapped": "#63 Despondency, #164 Doubting Salvation, #310 Materialism"
+ },
+ {
+  "term": "Vexation / Choler / Concupiscence / Astonied / Doleful (KJV Archaic)",
+  "meaning": "Afflicting inner distress (vexation), hot anger (choler), forbidden craving (concupiscence), stunned shock (astonied), and mournful wailing (doleful)",
+  "mapped": "#61 Weeping, #92 Disquiet, #101 Shock, #103 Anger, #185 Lust"
+ }
+]
