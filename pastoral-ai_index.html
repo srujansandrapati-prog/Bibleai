@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scripture Companion AI (EN + తెలుగు)</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --navy: #1e3a8a;
+      --royal: #2563eb;
+      --royal-soft: #eff6ff;
+      --border: #dbe4f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --crisis-bg: #fef2f2;
+      --crisis-border: #dc2626;
+      --crisis-text: #991b1b;
+      --warn-bg: #fffbeb;
+      --warn-border: #d97706;
+      --warn-text: #92400e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Telugu', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      height: 100dvh;
+      display: flex;
+      overflow: hidden;
+    }
+
+    /* Collapsible Left Drawer */
+    .drawer-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.35);
+      z-index: 40;
+    }
+    .drawer-backdrop.open { display: block; }
+    aside {
+      width: 295px;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      z-index: 50;
+      transition: transform 0.25s ease;
+    }
+    .aside-header {
+      padding: 18px 16px;
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .aside-header h1 { font-size: 1rem; font-weight: 700; }
+    .aside-header small { display: block; font-size: 0.72rem; opacity: 0.85; margin-top: 2px; }
+    .close-drawer {
+      display: none;
+      background: rgba(255,255,255,0.16);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+    .aside-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .panel-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .panel-box h3 {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    label.field {
+      display: block;
+      font-size: 0.79rem;
+      color: var(--muted);
+      margin: 6px 0 4px;
+    }
+    select, .search-input {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      font-size: 0.84rem;
+      color: var(--text);
+    }
+    .btn {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--royal);
+      background: var(--royal);
+      color: #fff;
+      font-size: 0.81rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+    .btn.secondary {
+      background: #fff;
+      color: var(--navy);
+      border-color: var(--border);
+    }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .small-info {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 6px;
+      line-height: 1.45;
+    }
+    .topic-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      max-height: 220px;
+      overflow-y: auto;
+      margin-top: 6px;
+    }
+    .topic-btn {
+      text-align: left;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 9px;
+      font-size: 0.78rem;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .topic-btn:hover { background: var(--royal-soft); border-color: var(--royal); }
+
+    /* Main Chat Area */
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      height: 100%;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .menu-btn {
+      background: var(--royal-soft);
+      color: var(--navy);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 7px 11px;
+      font-weight: 600;
+      cursor: pointer;
+      display: none;
+    }
+    .header-left { display: flex; align-items: center; gap: 10px; }
+    .header-title { font-weight: 700; color: var(--navy); font-size: 0.98rem; }
+    .header-sub { font-size: 0.74rem; color: var(--muted); }
+    .status-pill {
+      font-size: 0.74rem;
+      background: var(--royal-soft);
+      color: var(--navy);
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      white-space: nowrap;
+    }
+
+    #chat {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 16px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 780px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .row { display: flex; flex-direction: column; gap: 6px; animation: fadeIn 0.2s ease; }
+    .row.user { align-items: flex-end; margin-top: 6px; }
+    .row.ai { align-items: flex-start; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .bubble-user {
+      background: var(--navy);
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 18px 18px 4px 18px;
+      max-width: 82%;
+      font-size: 0.94rem;
+      line-height: 1.45;
+    }
+
+    .bubble-ai {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 10px 15px;
+      border-radius: 18px 18px 18px 4px;
+      max-width: 86%;
+      font-size: 0.94rem;
+      line-height: 1.5;
+      box-shadow: 0 1px 4px rgba(30, 58, 138, 0.04);
+    }
+
+    .bubble-prayer {
+      background: #f8fbff;
+      border: 1px dashed #93c5fd;
+      color: #1e3a8a;
+      font-style: italic;
+    }
+
+    .verse-card {
+      background: var(--royal-soft);
+      border: 1px solid #bfdbfe;
+      border-left: 4px solid var(--royal);
+      border-radius: 14px;
+      padding: 13px 15px;
+      max-width: 90%;
+      width: 100%;
+    }
+    .verse-ref {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .verse-en {
+      font-size: 0.94rem;
+      line-height: 1.58;
+      color: var(--text);
+    }
+    .verse-te {
+      font-size: 0.96rem;
+      line-height: 1.68;
+      color: #1e293b;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #bfdbfe;
+    }
+    .verse-meta {
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 6px;
+    }
+
+    .crisis-card {
+      background: var(--crisis-bg);
+      border: 1.5px solid var(--crisis-border);
+      border-radius: 14px;
+      padding: 13px 15px;
+      max-width: 90%;
+      width: 100%;
+      color: var(--crisis-text);
+    }
+    .crisis-card h4 { font-size: 0.9rem; margin-bottom: 6px; }
+    .crisis-card p { font-size: 0.87rem; line-height: 1.5; margin-bottom: 6px; }
+    .helpline {
+      background: #fff;
+      border: 1px solid #fecaca;
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 0.82rem;
+      color: var(--text);
+      margin-top: 5px;
+    }
+
+    .guardrail-bubble {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      border-radius: 12px;
+      padding: 10px 13px;
+      font-size: 0.84rem;
+      line-height: 1.48;
+      max-width: 88%;
+    }
+
+    .typing {
+      color: var(--muted);
+      font-size: 0.84rem;
+      padding: 6px 12px;
+      background: var(--surface-soft);
+      border-radius: 14px;
+      display: inline-block;
+    }
+
+    /* Quick-Reply Bar */
+    #quickBar {
+      max-width: 780px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 6px 16px 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .chip {
+      background: #fff;
+      border: 1px solid var(--border);
+      color: var(--navy);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .chip:hover { background: var(--royal-soft); border-color: var(--royal); }
+
+    /* Input Bar */
+    .composer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px 14px;
+    }
+    .composer-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+    }
+    #userInput {
+      flex: 1;
+      padding: 11px 15px;
+      border: 1.5px solid var(--border);
+      border-radius: 22px;
+      font-size: 0.95rem;
+      outline: none;
+      background: var(--bg);
+    }
+    #userInput:focus { border-color: var(--royal); background: #fff; }
+    #sendBtn {
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      border-radius: 22px;
+      padding: 0 20px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (max-width: 840px) {
+      aside {
+        position: fixed;
+        top: 0; left: 0; bottom: 0;
+        transform: translateX(-100%);
+      }
+      aside.open { transform: translateX(0); }
+      .menu-btn, .close-drawer { display: inline-block; }
+    }
+  </style>
+</head>
+<body>
+  <div class="drawer-backdrop" id="backdrop"></div>
+
+  <aside id="sidebar">
+    <div class="aside-header">
+      <div>
+        <h1>Scripture Companion</h1>
+        <small>Conversational AI • EN + తెలుగు</small>
+      </div>
+      <button class="close-drawer" id="closeDrawer">✕</button>
+    </div>
+
+    <div class="aside-body">
+      <div class="panel-box">
+        <h3>Bible Language</h3>
+        <label class="field" for="langMode">Verse Display</label>
+        <select id="langMode">
+          <option value="bilingual" selected>Bilingual (English + తెలుగు)</option>
+          <option value="en">English Only</option>
+          <option value="te">తెలుగు మాత్రమే (Telugu Only)</option>
+        </select>
+
+        <label class="field" for="enVersion">Free English Bible</label>
+        <select id="enVersion">
+          <option value="BSB" selected>BSB (Modern Public Domain)</option>
+          <option value="WEB">WEB (World English Bible)</option>
+          <option value="KJV">KJV (King James Version)</option>
+        </select>
+      </div>
+
+      <div class="panel-box">
+        <h3>Offline Bible Cache</h3>
+        <button class="btn" id="dlTelugu">Download Full Telugu Bible</button>
+        <button class="btn secondary" id="dlEnglish">Download Full English (BSB)</button>
+        <div class="small-info" id="cacheStatus">Checking local cache...</div>
+      </div>
+
+      <div class="panel-box">
+        <h3>Database Audit</h3>
+        <button class="btn secondary" id="runAuditBtn">Test All 400 Entries</button>
+        <div class="small-info" id="auditStatus">Checks 400 topics, 31 crisis flags, 14 verse warnings &amp; 3,094 refs.</div>
+      </div>
+
+      <div class="panel-box">
+        <h3>Browse 400 Situations</h3>
+        <input class="search-input" id="topicFilter" placeholder="Search topics..." />
+        <div class="topic-list" id="topicList"></div>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <div class="header-left">
+        <button class="menu-btn" id="openDrawer">☰</button>
+        <div>
+          <div class="header-title">Scripture Companion AI</div>
+          <div class="header-sub">Talk naturally in English or తెలుగు</div>
+        </div>
+      </div>
+      <div class="status-pill" id="engineStatus">Loading...</div>
+    </header>
+
+    <section id="chat"></section>
+    <div id="quickBar"></div>
+
+    <footer class="composer">
+      <form class="composer-inner" id="chatForm">
+        <input id="userInput" type="text" autocomplete="off"
+               placeholder="Say hi, share how you feel, or ask for a verse..." />
+        <button id="sendBtn" type="submit">Send</button>
+      </form>
+    </footer>
+  </main>
+
+  <script type="module">
+    import { BibleProvider } from './js/bible-provider.js';
+    import { PastoralAIEngine } from './js/pastoral-ai-engine.js';
+
+    const chatEl = document.getElementById('chat');
+    const quickBar = document.getElementById('quickBar');
+    const formEl = document.getElementById('chatForm');
+    const inputEl = document.getElementById('userInput');
+    const langModeEl = document.getElementById('langMode');
+    const enVersionEl = document.getElementById('enVersion');
+    const statusEl = document.getElementById('engineStatus');
+    const cacheStatusEl = document.getElementById('cacheStatus');
+    const auditStatusEl = document.getElementById('auditStatus');
+    const topicListEl = document.getElementById('topicList');
+    const topicFilterEl = document.getElementById('topicFilter');
+
+    const sidebar = document.getElementById('sidebar');
+    const backdrop = document.getElementById('backdrop');
+    const toggleDrawer = (open) => {
+      sidebar.classList.toggle('open', open);
+      backdrop.classList.toggle('open', open);
+    };
+    document.getElementById('openDrawer').onclick = () => toggleDrawer(true);
+    document.getElementById('closeDrawer').onclick = () => toggleDrawer(false);
+    backdrop.onclick = () => toggleDrawer(false);
+
+    const bible = new BibleProvider();
+    let ai = null;
+    let kbEntries = [];
+
+    const wait = (ms) => new Promise(r => setTimeout(r, ms));
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({
+      '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+    }[c]));
+
+    function scrollBottom() {
+      chatEl.scrollTop = chatEl.scrollHeight;
+    }
+
+    function addUserBubble(text) {
+      const row = document.createElement('div');
+      row.className = 'row user';
+      row.innerHTML = `<div class="bubble-user">${esc(text)}</div>`;
+      chatEl.appendChild(row);
+      scrollBottom();
+    }
+
+    function addAIBubble(text, extraClass = '') {
+      if (!text) return;
+      const row = document.createElement('div');
+      row.className = 'row ai';
+      row.innerHTML = `<div class="bubble-ai ${extraClass}">${esc(text)}</div>`;
+      chatEl.appendChild(row);
+      scrollBottom();
+    }
+
+    function addVerseBubble(p, entryName = '') {
+      if (!p) return;
+      const row = document.createElement('div');
+      row.className = 'row ai';
+      let body = '';
+      if (p.en) {
+        body += `<div class="verse-en">“${esc(p.en.text)}” <small style="color:#475569;">(${esc(p.en.translation)})</small></div>`;
+      }
+      if (p.te) {
+        body += `<div class="verse-te">“${esc(p.te.text)}” <small style="color:#475569;">(తెలుగు)</small></div>`;
+      }
+      if (!p.en && !p.te) {
+        body = `<div class="verse-meta">Offline: verse text not cached yet. Connect once or download the offline Bible pack in Menu.</div>`;
+      }
+      row.innerHTML = `
+        <div class="verse-card">
+          <div class="verse-ref">
+            <span>${esc(p.ref.enLabel)}</span>
+            <span>${esc(p.ref.teLabel)}</span>
+          </div>
+          ${body}
+          ${entryName ? `<div class="verse-meta">Matched: ${esc(entryName)}</div>` : ''}
+        </div>
+      `;
+      chatEl.appendChild(row);
+      scrollBottom();
+    }
+
+    function addCrisisCard(crisis) {
+      const row = document.createElement('div');
+      row.className = 'row ai';
+      row.innerHTML = `
+        <div class="crisis-card">
+          <h4>${esc(crisis.title)}</h4>
+          ${crisis.shortLines.map(l => `<p>${esc(l)}</p>`).join('')}
+          ${crisis.helplines.map(h => `
+            <div class="helpline"><strong>${esc(h.region)} — ${esc(h.label)}:</strong> ${esc(h.contact)}</div>
+          `).join('')}
+        </div>
+      `;
+      chatEl.appendChild(row);
+      scrollBottom();
+    }
+
+    function addGuardrailBubble(g) {
+      const row = document.createElement('div');
+      row.className = 'row ai';
+      row.innerHTML = `
+        <div class="guardrail-bubble">
+          <strong>Quick context note on ${esc(g.passage)}:</strong> ${esc(g.corrective)}
+        </div>
+      `;
+      chatEl.appendChild(row);
+      scrollBottom();
+    }
+
+    function addDisambiguation(pair) {
+      const row = document.createElement('div');
+      row.className = 'row ai';
+      const box = document.createElement('div');
+      box.className = 'bubble-ai';
+      box.innerHTML = `
+        <div style="font-size:0.84rem;color:var(--muted);margin-bottom:6px;">Or did you mean one of these?</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          ${pair.map(p => `<button class="chip" data-id="${p.id}">${esc(p.name)}</button>`).join('')}
+        </div>
+      `;
+      box.querySelectorAll('.chip').forEach(btn => {
+        btn.onclick = () => sendMessage(btn.textContent.trim(), Number(btn.dataset.id));
+      });
+      row.appendChild(box);
+      chatEl.appendChild(row);
+      scrollBottom();
+    }
+
+    function renderQuickReplies(replies = [], entryChips = []) {
+      quickBar.innerHTML = '';
+      for (const item of entryChips) {
+        const b = document.createElement('button');
+        b.className = 'chip';
+        b.textContent = item.name;
+        b.onclick = () => sendMessage(item.name, item.id);
+        quickBar.appendChild(b);
+      }
+      for (const txt of replies) {
+        const b = document.createElement('button');
+        b.className = 'chip';
+        b.textContent = txt;
+        b.onclick = () => sendMessage(txt);
+        quickBar.appendChild(b);
+      }
+    }
+
+    async function deliverConversationalReply(res) {
+      // 1) Crisis care ALWAYS comes first
+      if (res.crisis) {
+        addCrisisCard(res.crisis);
+        await wait(240);
+      }
+
+      if (res.type === 'verse_reply') {
+        addAIBubble(res.opener);
+        await wait(220);
+        addAIBubble(res.verseIntro);
+        await wait(160);
+        addVerseBubble(res.passage, res.entry?.name);
+        if (res.guardrail) {
+          await wait(160);
+          addGuardrailBubble(res.guardrail);
+        }
+        if (res.reflection) {
+          await wait(220);
+          addAIBubble(res.reflection);
+        }
+        if (res.disambiguationPair) {
+          await wait(160);
+          addDisambiguation(res.disambiguationPair);
+        }
+        await wait(200);
+        addAIBubble(res.closing);
+        renderQuickReplies(res.quickReplies || []);
+        return;
+      }
+
+      if (res.type === 'verse_followup') {
+        for (const m of (res.messages || [])) {
+          addAIBubble(m);
+          await wait(180);
+        }
+        if (res.passage) addVerseBubble(res.passage, res.entry?.name);
+        renderQuickReplies(res.quickReplies || []);
+        return;
+      }
+
+      if (res.type === 'prayer') {
+        addAIBubble(res.messages[0]);
+        await wait(200);
+        addAIBubble(res.messages[1], 'bubble-prayer');
+        renderQuickReplies(res.quickReplies || []);
+        return;
+      }
+
+      if (res.type === 'misused_audit') {
+        addAIBubble(res.messages[0]);
+        await wait(200);
+        if (res.passage) addVerseBubble(res.passage);
+        await wait(200);
+        addAIBubble(res.messages[1]);
+        await wait(200);
+        addAIBubble(res.messages[2]);
+        renderQuickReplies(res.quickReplies || []);
+        return;
+      }
+
+      // Standard short chat / lexicon / explain / out_of_scope
+      for (const m of (res.messages || [])) {
+        addAIBubble(m);
+        await wait(200);
+      }
+      renderQuickReplies(res.quickReplies || [], res.linkedEntries || res.suggestions || []);
+    }
+
+    async function sendMessage(text, forceEntryId = null) {
+      if (!ai || (!text && !forceEntryId)) return;
+      addUserBubble(text);
+      quickBar.innerHTML = '';
+
+      const typingRow = document.createElement('div');
+      typingRow.className = 'row ai';
+      typingRow.innerHTML = `<div class="typing">Thinking...</div>`;
+      chatEl.appendChild(typingRow);
+      scrollBottom();
+
+      try {
+        const res = await ai.respond(text, {
+          langMode: langModeEl.value,
+          enTranslation: enVersionEl.value,
+          forceEntryId
+        });
+        typingRow.remove();
+        await deliverConversationalReply(res);
+        refreshCacheStats();
+      } catch (err) {
+        typingRow.remove();
+        addAIBubble(`Something went wrong: ${err.message}`);
+      }
+    }
+
+    formEl.onsubmit = (e) => {
+      e.preventDefault();
+      const val = inputEl.value.trim();
+      if (!val) return;
+      inputEl.value = '';
+      sendMessage(val);
+    };
+
+    async function refreshCacheStats() {
+      const st = await bible.cache.stats();
+      const parts = Object.entries(st.byTranslation).map(([k, v]) => `${k}: ${v} ch`).join(' • ');
+      cacheStatusEl.textContent = st.totalChapters
+        ? `Cached offline: ${st.totalChapters} chapters (${parts})`
+        : 'Verses cache automatically as you read, or download a full pack above.';
+    }
+
+    function renderTopicList(filter = '') {
+      const q = filter.trim().toLowerCase();
+      const list = q
+        ? kbEntries.filter(e =>
+            e.name.toLowerCase().includes(q) ||
+            (e.search_keywords || '').toLowerCase().includes(q)
+          ).slice(0, 40)
+        : kbEntries.slice(0, 40);
+
+      topicListEl.innerHTML = list.map(e => `
+        <button class="topic-btn" data-id="${e.id}">
+          <strong>#${e.id}</strong> ${esc(e.name)}
+        </button>
+      `).join('');
+
+      topicListEl.querySelectorAll('.topic-btn').forEach(btn => {
+        btn.onclick = () => {
+          toggleDrawer(false);
+          sendMessage(btn.textContent.trim(), Number(btn.dataset.id));
+        };
+      });
+    }
+
+    topicFilterEl.oninput = () => renderTopicList(topicFilterEl.value);
+
+    document.getElementById('dlTelugu').onclick = async (e) => {
+      const btn = e.target;
+      btn.disabled = true;
+      try {
+        await bible.downloadOfflinePack('TEL', ({ done, total, label }) => {
+          cacheStatusEl.textContent = `[${done}/${total}] ${label}`;
+        });
+      } catch (err) {
+        cacheStatusEl.textContent = `Telugu download failed: ${err.message}`;
+      }
+      btn.disabled = false;
+      refreshCacheStats();
+    };
+
+    document.getElementById('dlEnglish').onclick = async (e) => {
+      const btn = e.target;
+      btn.disabled = true;
+      try {
+        await bible.downloadOfflinePack('BSB', ({ done, label }) => {
+          cacheStatusEl.textContent = `[${done}%] ${label}`;
+        });
+      } catch (err) {
+        cacheStatusEl.textContent = `English download failed: ${err.message}`;
+      }
+      btn.disabled = false;
+      refreshCacheStats();
+    };
+
+    document.getElementById('runAuditBtn').onclick = async () => {
+      if (!ai) return;
+      auditStatusEl.textContent = 'Testing all 400 entries...';
+      const r = await ai.runSelfAudit();
+      auditStatusEl.innerHTML = `
+        <strong>${r.passed ? 'ALL CHECKS PASSED' : 'ISSUES FOUND'}</strong><br/>
+        • Reachable: ${r.reachabilityTop3}/${r.totalEntries} (Top-1: ${r.reachabilityTop1})<br/>
+        • Crisis flags: ${r.crisisMapped}/${r.crisisTotal}<br/>
+        • Misused verses: ${r.misusedOk}/${r.misusedTotal}<br/>
+        • Lexicon terms: ${r.lexiconOk}/${r.lexiconTotal}<br/>
+        • Verse refs parsed: ${r.totalRefs - r.failedRefCount}/${r.totalRefs}
+      `;
+    };
+
+    async function init() {
+      try {
+        const [emotionsKb, misusedAudit, lexiconBridge, crosswalk] = await Promise.all([
+          fetch('./data/emotions_kb.json').then(r => r.json()),
+          fetch('./data/misused_verses_audit.json').then(r => r.json()),
+          fetch('./data/lexicon_bridge.json').then(r => r.json()),
+          fetch('./data/crosswalk.json').then(r => r.json())
+        ]);
+        kbEntries = emotionsKb;
+        ai = new PastoralAIEngine({ emotionsKb, misusedAudit, lexiconBridge, crosswalk, bibleProvider: bible });
+        statusEl.textContent = 'Ready • 400 Topics';
+        renderTopicList();
+        refreshCacheStats();
+
+        addAIBubble('Hey! I’m glad you’re here.');
+        await wait(240);
+        addAIBubble('Tell me how you’re feeling today — in English or తెలుగు — and I’ll share the best Bible verse for right where you are.');
+        renderQuickReplies([
+          'Hi!',
+          'I’m so stressed about my exam tomorrow',
+          'నాకు చాలా భయంగా ఉంది',
+          'My prayers feel empty lately',
+          'Does Phil 4:13 mean I can win at everything?'
+        ]);
+      } catch (err) {
+        statusEl.textContent = 'Load Error';
+        addAIBubble(`Could not load ./data/ JSON files. Serve this folder via GitHub Pages or a local server (not raw file://). Error: ${err.message}`);
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
