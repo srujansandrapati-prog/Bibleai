@@ -3,815 +3,705 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Scripture Companion AI (EN + తెలుగు)</title>
+  <title>Everyday & Deep Faith Companion AI</title>
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f4f7fb;
       --surface: #ffffff;
-      --surface-soft: #f1f5f9;
-      --navy: #1e3a8a;
-      --royal: #2563eb;
-      --royal-soft: #eff6ff;
-      --border: #dbe4f0;
-      --text: #0f172a;
-      --muted: #475569;
-      --crisis-bg: #fef2f2;
-      --crisis-border: #dc2626;
-      --crisis-text: #991b1b;
-      --warn-bg: #fffbeb;
-      --warn-border: #d97706;
-      --warn-text: #92400e;
+      --navy: #142850;
+      --royal: #1e4db7;
+      --royal-soft: #e8effc;
+      --text: #1c2536;
+      --muted: #5a6782;
+      --border: #dce4f2;
+      --crisis-bg: #fff1f2;
+      --crisis-border: #e11d48;
+      --crisis-text: #881337;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Telugu', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      height: 100dvh;
-      display: flex;
-      overflow: hidden;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); display: flex; flex-direction: column; height: 100vh; }
 
-    /* Collapsible Left Drawer */
-    .drawer-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.35);
-      z-index: 40;
-    }
-    .drawer-backdrop.open { display: block; }
-    aside {
-      width: 295px;
-      background: var(--surface);
-      border-right: 1px solid var(--border);
-      display: flex;
-      flex-direction: column;
-      z-index: 50;
-      transition: transform 0.25s ease;
-    }
-    .aside-header {
-      padding: 18px 16px;
+    header {
       background: var(--navy);
       color: #fff;
+      padding: 14px 18px;
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .aside-header h1 { font-size: 1rem; font-weight: 700; }
-    .aside-header small { display: block; font-size: 0.72rem; opacity: 0.85; margin-top: 2px; }
-    .close-drawer {
-      display: none;
-      background: rgba(255,255,255,0.16);
-      color: #fff;
-      border: none;
-      border-radius: 8px;
-      padding: 6px 10px;
-      cursor: pointer;
-    }
-    .aside-body {
-      flex: 1;
-      overflow-y: auto;
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-    .panel-box {
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px;
-    }
-    .panel-box h3 {
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      color: var(--navy);
-      margin-bottom: 8px;
-    }
-    label.field {
-      display: block;
-      font-size: 0.79rem;
-      color: var(--muted);
-      margin: 6px 0 4px;
-    }
-    select, .search-input {
-      width: 100%;
-      padding: 8px 10px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: #fff;
-      font-size: 0.84rem;
-      color: var(--text);
-    }
-    .btn {
-      width: 100%;
-      padding: 9px 11px;
-      border-radius: 9px;
-      border: 1px solid var(--royal);
-      background: var(--royal);
-      color: #fff;
-      font-size: 0.81rem;
-      font-weight: 600;
-      cursor: pointer;
-      margin-top: 8px;
-    }
-    .btn.secondary {
-      background: #fff;
-      color: var(--navy);
-      border-color: var(--border);
-    }
-    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
-    .small-info {
-      font-size: 0.75rem;
-      color: var(--muted);
-      margin-top: 6px;
-      line-height: 1.45;
-    }
-    .topic-list {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      max-height: 220px;
-      overflow-y: auto;
-      margin-top: 6px;
-    }
-    .topic-btn {
-      text-align: left;
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 7px 9px;
-      font-size: 0.78rem;
-      color: var(--text);
-      cursor: pointer;
-    }
-    .topic-btn:hover { background: var(--royal-soft); border-color: var(--royal); }
-
-    /* Main Chat Area */
-    main {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      min-width: 0;
-      height: 100%;
-    }
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 12px 16px;
-      display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
+      box-shadow: 0 2px 8px rgba(20, 40, 80, 0.15);
     }
-    .menu-btn {
-      background: var(--royal-soft);
-      color: var(--navy);
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 7px 11px;
-      font-weight: 600;
-      cursor: pointer;
-      display: none;
-    }
-    .header-left { display: flex; align-items: center; gap: 10px; }
-    .header-title { font-weight: 700; color: var(--navy); font-size: 0.98rem; }
-    .header-sub { font-size: 0.74rem; color: var(--muted); }
-    .status-pill {
-      font-size: 0.74rem;
-      background: var(--royal-soft);
-      color: var(--navy);
-      padding: 5px 10px;
+    header h1 { font-size: 1.05rem; font-weight: 700; letter-spacing: 0.2px; }
+    header .sub { font-size: 0.75rem; color: #c7d6f5; }
+
+    .controls { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .pill-toggle {
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.25);
       border-radius: 999px;
-      border: 1px solid var(--border);
-      white-space: nowrap;
+      padding: 5px 11px;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .pill-toggle.active { background: #ffffff; color: var(--navy); font-weight: 600; }
+
+    .status-bar {
+      background: var(--royal-soft);
+      color: var(--navy);
+      font-size: 0.76rem;
+      padding: 6px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
     }
 
     #chat {
       flex: 1;
       overflow-y: auto;
-      padding: 18px 16px 10px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      max-width: 780px;
+      gap: 12px;
+      max-width: 860px;
       width: 100%;
       margin: 0 auto;
     }
 
-    .row { display: flex; flex-direction: column; gap: 6px; animation: fadeIn 0.2s ease; }
-    .row.user { align-items: flex-end; margin-top: 6px; }
-    .row.ai { align-items: flex-start; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
-
-    .bubble-user {
-      background: var(--navy);
-      color: #fff;
-      padding: 10px 15px;
-      border-radius: 18px 18px 4px 18px;
-      max-width: 82%;
+    .msg {
+      max-width: 86%;
+      padding: 12px 15px;
+      border-radius: 14px;
+      line-height: 1.5;
       font-size: 0.94rem;
-      line-height: 1.45;
+      box-shadow: 0 1px 3px rgba(20,40,80,0.06);
     }
-
-    .bubble-ai {
+    .msg.user {
+      align-self: flex-end;
+      background: var(--royal);
+      color: #fff;
+      border-bottom-right-radius: 4px;
+    }
+    .msg.ai {
+      align-self: flex-start;
       background: var(--surface);
       border: 1px solid var(--border);
-      color: var(--text);
-      padding: 10px 15px;
-      border-radius: 18px 18px 18px 4px;
-      max-width: 86%;
-      font-size: 0.94rem;
-      line-height: 1.5;
-      box-shadow: 0 1px 4px rgba(30, 58, 138, 0.04);
+      border-bottom-left-radius: 4px;
+    }
+    .msg.crisis {
+      background: var(--crisis-bg);
+      border: 1.5px solid var(--crisis-border);
+      color: var(--crisis-text);
     }
 
-    .bubble-prayer {
-      background: #f8fbff;
-      border: 1px dashed #93c5fd;
-      color: #1e3a8a;
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+      background: var(--royal-soft);
+      color: var(--royal);
+    }
+    .badge.deep { background: #ede9fe; color: #5b21b6; }
+    .badge.crisis { background: var(--crisis-border); color: #fff; }
+    .badge.audit { background: #fef3c7; color: #92400e; }
+
+    .verse-box {
+      margin-top: 8px;
+      padding: 8px 11px;
+      background: #f8fafd;
+      border-left: 3px solid var(--royal);
+      border-radius: 6px;
+      font-size: 0.86rem;
+    }
+    .telugu-box {
+      margin-top: 6px;
+      padding: 8px 11px;
+      background: #f0f5ff;
+      border-left: 3px solid var(--navy);
+      border-radius: 6px;
+      font-size: 0.85rem;
+    }
+    .guardrail {
+      margin-top: 7px;
+      font-size: 0.8rem;
+      color: var(--muted);
       font-style: italic;
     }
 
-    .verse-card {
-      background: var(--royal-soft);
-      border: 1px solid #bfdbfe;
-      border-left: 4px solid var(--royal);
-      border-radius: 14px;
-      padding: 13px 15px;
-      max-width: 90%;
-      width: 100%;
-    }
-    .verse-ref {
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--navy);
+    .quick-chips {
       display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 6px;
-    }
-    .verse-en {
-      font-size: 0.94rem;
-      line-height: 1.58;
-      color: var(--text);
-    }
-    .verse-te {
-      font-size: 0.96rem;
-      line-height: 1.68;
-      color: #1e293b;
-      margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px dashed #bfdbfe;
-    }
-    .verse-meta {
-      font-size: 0.74rem;
-      color: var(--muted);
-      margin-top: 6px;
-    }
-
-    .crisis-card {
-      background: var(--crisis-bg);
-      border: 1.5px solid var(--crisis-border);
-      border-radius: 14px;
-      padding: 13px 15px;
-      max-width: 90%;
-      width: 100%;
-      color: var(--crisis-text);
-    }
-    .crisis-card h4 { font-size: 0.9rem; margin-bottom: 6px; }
-    .crisis-card p { font-size: 0.87rem; line-height: 1.5; margin-bottom: 6px; }
-    .helpline {
-      background: #fff;
-      border: 1px solid #fecaca;
-      border-radius: 8px;
-      padding: 7px 10px;
-      font-size: 0.82rem;
-      color: var(--text);
-      margin-top: 5px;
-    }
-
-    .guardrail-bubble {
-      background: var(--warn-bg);
-      border: 1px solid var(--warn-border);
-      color: var(--warn-text);
-      border-radius: 12px;
-      padding: 10px 13px;
-      font-size: 0.84rem;
-      line-height: 1.48;
-      max-width: 88%;
-    }
-
-    .typing {
-      color: var(--muted);
-      font-size: 0.84rem;
-      padding: 6px 12px;
-      background: var(--surface-soft);
-      border-radius: 14px;
-      display: inline-block;
-    }
-
-    /* Quick-Reply Bar */
-    #quickBar {
-      max-width: 780px;
+      flex-wrap: wrap;
+      padding: 8px 16px 4px;
+      max-width: 860px;
       width: 100%;
       margin: 0 auto;
-      padding: 6px 16px 8px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
     }
     .chip {
-      background: #fff;
+      background: var(--surface);
       border: 1px solid var(--border);
       color: var(--navy);
-      padding: 6px 12px;
       border-radius: 999px;
-      font-size: 0.8rem;
+      padding: 5px 11px;
+      font-size: 0.78rem;
       cursor: pointer;
-      transition: background 0.15s;
     }
     .chip:hover { background: var(--royal-soft); border-color: var(--royal); }
 
-    /* Input Bar */
-    .composer {
+    footer {
       background: var(--surface);
       border-top: 1px solid var(--border);
-      padding: 10px 16px 14px;
+      padding: 10px 16px;
     }
-    .composer-inner {
-      max-width: 780px;
+    .input-wrap {
+      max-width: 860px;
       margin: 0 auto;
       display: flex;
-      gap: 10px;
+      gap: 8px;
     }
-    #userInput {
+    input[type="text"] {
       flex: 1;
-      padding: 11px 15px;
+      padding: 11px 14px;
       border: 1.5px solid var(--border);
-      border-radius: 22px;
+      border-radius: 10px;
       font-size: 0.95rem;
       outline: none;
-      background: var(--bg);
     }
-    #userInput:focus { border-color: var(--royal); background: #fff; }
-    #sendBtn {
-      background: var(--navy);
+    input[type="text"]:focus { border-color: var(--royal); }
+    button.send {
+      background: var(--royal);
       color: #fff;
       border: none;
-      border-radius: 22px;
-      padding: 0 20px;
-      font-weight: 700;
+      border-radius: 10px;
+      padding: 0 18px;
+      font-weight: 600;
       cursor: pointer;
     }
-
-    @media (max-width: 840px) {
-      aside {
-        position: fixed;
-        top: 0; left: 0; bottom: 0;
-        transform: translateX(-100%);
-      }
-      aside.open { transform: translateX(0); }
-      .menu-btn, .close-drawer { display: inline-block; }
-    }
+    button.send:hover { background: var(--navy); }
   </style>
 </head>
 <body>
-  <div class="drawer-backdrop" id="backdrop"></div>
 
-  <aside id="sidebar">
-    <div class="aside-header">
-      <div>
-        <h1>Scripture Companion</h1>
-        <small>Conversational AI • EN + తెలుగు</small>
-      </div>
-      <button class="close-drawer" id="closeDrawer">✕</button>
-    </div>
+<header>
+  <div>
+    <h1>Christian Companion AI</h1>
+    <div class="sub">Everyday Lay-Christian Life + Deep 400-Situation Spiritual Knowledge Base</div>
+  </div>
+  <div class="controls">
+    <button id="btnShort" class="pill-toggle active" title="Short, simple 2-3 sentence replies">Short Mode: ON</button>
+    <button id="btnTelugu" class="pill-toggle active" title="Show Telugu BSI O.V. / IRV references">Telugu: ON</button>
+  </div>
+</header>
 
-    <div class="aside-body">
-      <div class="panel-box">
-        <h3>Bible Language</h3>
-        <label class="field" for="langMode">Verse Display</label>
-        <select id="langMode">
-          <option value="bilingual" selected>Bilingual (English + తెలుగు)</option>
-          <option value="en">English Only</option>
-          <option value="te">తెలుగు మాత్రమే (Telugu Only)</option>
-        </select>
+<div class="status-bar">
+  <span id="dbStatus">Loading databases...</span>
+  <span>Guardrails: No Prosperity Gospel • No Anxiety Shaming • Abuse Safety First</span>
+</div>
 
-        <label class="field" for="enVersion">Free English Bible</label>
-        <select id="enVersion">
-          <option value="BSB" selected>BSB (Modern Public Domain)</option>
-          <option value="WEB">WEB (World English Bible)</option>
-          <option value="KJV">KJV (King James Version)</option>
-        </select>
-      </div>
+<div id="chat"></div>
 
-      <div class="panel-box">
-        <h3>Offline Bible Cache</h3>
-        <button class="btn" id="dlTelugu">Download Full Telugu Bible</button>
-        <button class="btn secondary" id="dlEnglish">Download Full English (BSB)</button>
-        <div class="small-info" id="cacheStatus">Checking local cache...</div>
-      </div>
+<div class="quick-chips">
+  <button class="chip" onclick="sendQuick('Stuck in traffic and angry')">Stuck in traffic</button>
+  <button class="chip" onclick="sendQuick('Bored doing dishes')">Bored doing chores</button>
+  <button class="chip" onclick="sendQuick('Driving test tomorrow, nervous')">Driving test nerves</button>
+  <button class="chip" onclick="sendQuick('Rent stress and car broke down')">Rent & car breakdown</button>
+  <button class="chip" onclick="sendQuick('Can\'t stop doomscrolling at 2am')">2 AM doomscrolling</button>
+  <button class="chip" onclick="sendQuick('Dark night of the soul and dryness')">Spiritual dryness</button>
+</div>
 
-      <div class="panel-box">
-        <h3>Database Audit</h3>
-        <button class="btn secondary" id="runAuditBtn">Test All 400 Entries</button>
-        <div class="small-info" id="auditStatus">Checks 400 topics, 31 crisis flags, 14 verse warnings &amp; 3,094 refs.</div>
-      </div>
+<footer>
+  <div class="input-wrap">
+    <input id="userInput" type="text" placeholder="Type anything... even a short phrase like 'tired', 'exam fear', or 'fought with wife'" />
+    <button class="send" onclick="handleSend()">Send</button>
+  </div>
+</footer>
 
-      <div class="panel-box">
-        <h3>Browse 400 Situations</h3>
-        <input class="search-input" id="topicFilter" placeholder="Search topics..." />
-        <div class="topic-list" id="topicList"></div>
-      </div>
-    </div>
-  </aside>
+<script>
+/* ============================================================================
+   1. STATE & TOGGLES
+   ============================================================================ */
+let shortMode = true;
+let showTelugu = true;
+let DEEP_KB = [];       // Loaded from emotions_kb.json (400 situations)
+let AUDIT_KB = [];      // Loaded from misused_verses_audit.json + new PDF audit
+let LEXICON_KB = [];    // Loaded from lexicon_bridge.json
 
-  <main>
-    <header>
-      <div class="header-left">
-        <button class="menu-btn" id="openDrawer">☰</button>
-        <div>
-          <div class="header-title">Scripture Companion AI</div>
-          <div class="header-sub">Talk naturally in English or తెలుగు</div>
-        </div>
-      </div>
-      <div class="status-pill" id="engineStatus">Loading...</div>
-    </header>
+const btnShort = document.getElementById("btnShort");
+const btnTelugu = document.getElementById("btnTelugu");
+btnShort.onclick = () => {
+  shortMode = !shortMode;
+  btnShort.classList.toggle("active", shortMode);
+  btnShort.textContent = shortMode ? "Short Mode: ON" : "Short Mode: OFF (Deep)";
+};
+btnTelugu.onclick = () => {
+  showTelugu = !showTelugu;
+  btnTelugu.classList.toggle("active", showTelugu);
+  btnTelugu.textContent = showTelugu ? "Telugu: ON" : "Telugu: OFF";
+};
 
-    <section id="chat"></section>
-    <div id="quickBar"></div>
+/* ============================================================================
+   2. NEW EVERYDAY LAY-CHRISTIAN DATABASE (From Everyday Christian Scripture Mapping.pdf)
+   ============================================================================ */
+const TELUGU_ANCHORS = {
+  "Isaiah 41:10": {
+    ref: "యెషయా 41:10",
+    bsi: "నీకు తోడైయున్నాను భయపడకుము నేను నీ దేవుడనై యున్నాను దిగులుపడకుము నేను నిన్ను బలపరతును.",
+    irv: "నీకు తోడుగా ఉన్నాను, భయపడవద్దు. నేను నీ దేవుణ్ణి. దిగులు పడవద్దు. నేను నిన్ను బలపరుస్తాను."
+  },
+  "Psalm 34:18": {
+    ref: "కీర్తనలు 34:18",
+    bsi: "విరిగిన హృదయముగలవారికి యెహోవా ఆసన్నుడు నలిగిన మనస్సుగలవారిని ఆయన రక్షించును.",
+    irv: "విరిగిన హృదయం గల వాళ్లకు యెహోవా సమీపంగా ఉన్నాడు. నలిగిపోయిన మనస్సు గల వాళ్లను ఆయన రక్షిస్తాడు."
+  },
+  "Psalm 11:5": {
+    ref: "కీర్తనలు 11:5",
+    bsi: "దుష్టులును బలాత్కారాసక్తులును ఆయనకు అసహ్యులు.",
+    irv: "హింసించడం పనిగా పెట్టుకున్న వాళ్ళను ఆయన ద్వేషిస్తాడు."
+  },
+  "Proverbs 22:3": {
+    ref: "సామెతలు 22:3",
+    bsi: "బుద్ధిమంతుడు అపాయము వచ్చుట చూచి దాగును.",
+    irv: "బుద్ధిమంతుడు అపాయం రావడం చూసి దాక్కుంటాడు."
+  },
+  "Matthew 11:28": {
+    ref: "మత్తయి 11:28",
+    bsi: "ప్రయాసపడి భారము మోసికొనుచున్న సమస్త జనులారా, నా యొద్దకు రండి; నేను మీకు విశ్రాంతి కలుగజేతును.",
+    irv: "మోయలేని బరువు మోస్తూ అలిసిపోయిన మీరంతా నా దగ్గరికి రండి. నేను మీకు విశ్రాంతినిస్తాను."
+  },
+  "1 Corinthians 6:12": {
+    ref: "1 కొరింథీయులకు 6:12",
+    bsi: "అన్నిటియందు నాకు స్వాతంత్ర్యము కలదుగాని నేను దేనిచేతను లోపరచుకొనబడనొల్లను.",
+    irv: "అన్ని విషయాల్లో స్వేచ్ఛ ఉంది గాని దేనినీ నన్ను లోపరచుకోనివ్వను."
+  },
+  "Philippians 4:6-7": {
+    ref: "ఫిలిప్పీయులకు 4:6-7",
+    bsi: "దేనినిగూర్చియు చింతపడకుడి గాని ప్రతి విషయములోను ప్రార్థన విజ్ఞాపనములచేత... దేవునికి తెలియజేయుడి.",
+    irv: "దేన్ని గూర్చీ చింతపడవద్దు. ప్రతి విషయంలోను ప్రార్థన విజ్ఞాపనలతో... మీ విన్నపాలు దేవునికి తెలియజేయండి."
+  },
+  "2 Timothy 1:7": {
+    ref: "2 తిమోతికి 1:7",
+    bsi: "దేవుడు మనకు శక్తియు ప్రేమయు, ఇంద్రియ నిగ్రహమునుగల ఆత్మనే యిచ్చెను గాని పిరికితనముగల ఆత్మ నియ్యలేదు.",
+    irv: "దేవుడు మనకు శక్తీ, ప్రేమా, నిగ్రహం కలిగించే ఆత్మనే ఇచ్చాడు గాని పిరికితనం కలిగించే ఆత్మను ఇవ్వలేదు."
+  },
+  "1 Peter 5:7": {
+    ref: "1 పేతురు 5:7",
+    bsi: "ఆయన మిమ్మునుగూర్చి చింతించుచున్నాడు గనుక మీ చింత యావత్తు ఆయనమీద వేయుడి.",
+    irv: "ఆయన మీ గురించి శ్రద్ధ వహిస్తున్నాడు. కాబట్టి మీ ఆందోళన అంతా ఆయన మీద వేయండి."
+  },
+  "Galatians 3:28": {
+    ref: "గలతీయులకు 3:28",
+    bsi: "యేసుక్రీస్తునందు మీరందరును ఏకముగా ఉన్నారు.",
+    irv: "యేసు క్రీస్తులో మీరంతా ఒక్కటిగా ఉన్నారు."
+  },
+  "Proverbs 13:11": {
+    ref: "సామెతలు 13:11",
+    bsi: "మోసముచేత సంపాదించిన ధనము క్షీణించిపోవును కష్టము చేసి కూర్చుకొనువాడు తన ఆస్తిని వృద్ధిచేసికొనును.",
+    irv: "మోసం చేసి సంపాదించిన సొత్తు తరిగి పోతుంది. కష్టపడి ధనం సంపాదించిన వాడు దాన్ని వృద్ధి పరుచుకుంటాడు."
+  }
+};
 
-    <footer class="composer">
-      <form class="composer-inner" id="chatForm">
-        <input id="userInput" type="text" autocomplete="off"
-               placeholder="Say hi, share how you feel, or ask for a verse..." />
-        <button id="sendBtn" type="submit">Send</button>
-      </form>
-    </footer>
-  </main>
+const EVERYDAY_KB = [
+  // Domain 1: Daily Rhythms, Boredom, Chores, Commute
+  {
+    id: "E1.1", domain: "Daily Rhythms & Chores", function: "Strength & Comfort",
+    keywords: ["bored", "bore", "bore kodutundi", "dishes", "laundry", "chores", "housework", "cleaning", "routine", "monotonous", "groundhog"],
+    verses: "Colossians 3:23-24; 1 Corinthians 10:31; Luke 16:10",
+    teluguRef: "కొలొస్సయులకు 3:23-24",
+    shortReply: "Even washing dishes or folding laundry counts as real service to Jesus. You don't have to feel excited for small, faithful work to matter to God.",
+    deepReply: "Every unnoticed chore done with care is service offered directly to Jesus, not wasted survival. Faithfulness in small tasks builds durable character. (Guardrail: Chores do not belong exclusively to one gender—households should share care fairly.)"
+  },
+  {
+    id: "E1.3", domain: "Commute & Breakdowns", function: "Comfort & Wisdom",
+    keywords: ["car broke", "bike broke", "puncture", "breakdown", "stranded", "repair", "mechanic", "auto", "bus missed", "two-wheeler"],
+    verses: "Psalm 121:7-8; Philippians 4:6-7; Proverbs 19:21",
+    teluguAnchor: "Philippians 4:6-7",
+    shortReply: "Take a slow breath—God is still with you even on the side of the road. Pray for calm, call for practical help, and just handle the very next step.",
+    deepReply: "God watches over your going out and coming in even when plans collapse roadside. Pray for calm, accept practical help from neighbors or mechanics, and take today's next step without panic. (Guardrail: Psalm 121 promises God's keeping of your life, not mechanical immunity.)"
+  },
+  {
+    id: "E1.4", domain: "Traffic & Irritability", function: "Gentle Conviction & Wisdom",
+    keywords: ["traffic", "jam", "commute", "road rage", "honking", "rain delay", "monsoon", "late", "stuck"],
+    verses: "James 1:19-20; Proverbs 15:1; 1 Thessalonians 5:17",
+    teluguRef: "యాకోబు 1:19-20",
+    shortReply: "Traffic tests everyone's patience, and anger won't clear the road. Try a one-line breath prayer at the red light: 'Lord, slow my heart down.'",
+    deepReply: "Human anger never produces God's righteousness. Turn red lights and traffic crawls into short 'arrow prayers' asking God for steadiness and grace toward other commuters."
+  },
+  {
+    id: "E1.5", domain: "Power Cuts & Hostel/PG Stress", function: "Strength & Lament",
+    keywords: ["power cut", "current", "heatwave", "water shortage", "pg", "hostel", "summer", "no electricity"],
+    verses: "Philippians 4:11-13; Psalm 46:1-2; 1 Thessalonians 5:18",
+    teluguRef: "ఫిలిప్పీయులకు 4:11-13",
+    shortReply: "It is completely okay to feel drained by power cuts and heat. God is your steady refuge right there in the room, even when basic utilities fail.",
+    deepReply: "Honest discomfort is valid, yet constant grumbling drains roommates and families. God remains a present refuge when basic infrastructure fails."
+  },
+  // Domain 2: Everyday Devotional & Digital Distraction
+  {
+    id: "E2.1", domain: "Digital Distraction", function: "Gentle Conviction & Wisdom",
+    keywords: ["doomscrolling", "scrolling", "reels", "shorts", "instagram", "youtube", "phone", "2am", "late night", "procrastinating"],
+    verses: "1 Corinthians 6:12; 1 Corinthians 9:25-27; Proverbs 25:28",
+    teluguAnchor: "1 Corinthians 6:12",
+    shortReply: "You were made for freedom, not to be bossed around by an algorithm at 2 a.m. Put the phone across the room tonight—small practical boundaries honor God.",
+    deepReply: "Not everything permissible is beneficial; refusing to be mastered by an algorithm restores freedom and guards your mind like city walls. App blockers or charging your phone outside the bedroom are wise self-control."
+  },
+  {
+    id: "E2.2", domain: "Everyday Devotions", function: "Comfort & Wisdom",
+    keywords: ["bible boring", "sleepy", "fell asleep praying", "zoning out", "can't focus", "busy to pray", "quiet time", "devotional"],
+    verses: "Psalm 103:13-14; Matthew 11:28-30; 1 Peter 2:2",
+    teluguAnchor: "Matthew 11:28",
+    shortReply: "Falling asleep while praying or finding old language dry doesn't make you a fake Christian. God knows you're tired—five honest minutes or a few verses in simple language is enough today.",
+    deepReply: "God is a compassionate Father who remembers we are dust. Switch to a clear translation (like IRV Telugu alongside BSI O.V.), read small passages thoughtfully, and release streak-perfection guilt."
+  },
+  // Domain 3: Health & Medical Anxiety
+  {
+    id: "E3.1", domain: "Medical Anxiety", function: "Comfort & Strength",
+    keywords: ["needle", "injection", "blood draw", "dentist", "root canal", "surgery", "anesthesia", "biopsy", "scan", "lab report", "hospital", "doctor"],
+    verses: "Isaiah 41:10; Psalm 56:3; Hebrews 4:15-16",
+    teluguAnchor: "Isaiah 41:10",
+    shortReply: "Feeling your heart race at a clinic or before a needle is human biology, not weak faith. Jesus sympathizes with our weakness—breathe slowly, tell the nurse, and let God hold your hand right there.",
+    deepReply: "Involuntary nervous-system fear is not a sin. Pair honest prayer ('When I am afraid, I put my trust in you') with practical care and skilled physicians—medicine is one of God's ordinary means of mercy."
+  },
+  // Domain 4: Exams & Driving Tests
+  {
+    id: "E4.1", domain: "Tests & Exams", function: "Comfort, Strength & Wisdom",
+    keywords: ["driving test", "license", "exam", "board exam", "eamcet", "neet", "jee", "gate", "failed exam", "marks", "results", "blank", "study"],
+    verses: "2 Timothy 1:7; Philippians 4:6-7; Proverbs 3:5-6; Psalm 139:14",
+    teluguAnchor: "2 Timothy 1:7",
+    shortReply: "No exam sheet or driving test can measure your worth before God. Do your honest best, pray for a steady mind, and remember even a setback or retest is not the end of your story.",
+    deepReply: "God gives power, love, and a sound mind—not cowardice. Separate your identity from test scores. (Guardrail: Prayer is never a shortcut to skip studying or a vending-machine guarantee of miracle ranks.)"
+  },
+  // Domain 5: Work & Career
+  {
+    id: "E5.1", domain: "Work & Career", function: "Strength & Wisdom",
+    keywords: ["monday", "sunday night", "boss", "manager", "office", "job", "salary", "lpa", "layoff", "unemployed", "sunday shift", "tgpsc", "appsc", "work"],
+    verses: "Colossians 3:23-24; Joshua 1:9; Mark 2:27-28; Psalm 27:14",
+    teluguRef: "కొలొస్సయులకు 3:23-24",
+    shortReply: "God walks with you into Monday morning. You ultimately serve Christ—not a boss's mood or a salary package—and working a necessary Sunday shift is not a sin.",
+    deepReply: "Work with integrity unto Christ while keeping healthy boundaries. Leaving a toxic job or taking a different day for Sabbath rest is biblical wisdom, not a lack of faith."
+  },
+  // Domain 6: Money, Rent & Debt
+  {
+    id: "E6.1", domain: "Money & Rent Stress", function: "Comfort & Practical Wisdom",
+    keywords: ["rent", "bills", "money", "broke", "salary", "emi", "debt", "chit fund", "betting", "gambling", "tithe", "tithing", "loan"],
+    verses: "Matthew 6:11; Philippians 4:19; Proverbs 13:11; 2 Corinthians 9:7",
+    teluguAnchor: "Proverbs 13:11",
+    shortReply: "Never feel ashamed to ask God for rent or groceries—Jesus taught us to pray for daily bread. Pair honest prayer with a realistic budget, and stay far away from quick-money betting apps.",
+    deepReply: "God cares about daily bread and welcomes honest financial prayer. Guard against get-rich-quick gambling (Prov 13:11) and coercive tithing guilt—New Covenant giving is always cheerful and uncoerced (2 Cor 9:7)."
+  },
+  // Domain 7: Everyday Home & Marriage Friction
+  {
+    id: "E7.1", domain: "Home & Marriage Friction", function: "Gentle Conviction & Healing",
+    keywords: ["fight with wife", "fight with husband", "spouse", "argued", "yelled at kids", "temper", "snapped", "way to church", "apology", "sorry", "sulking"],
+    verses: "Ephesians 4:26-27, 32; James 1:19-20; Proverbs 15:1; Matthew 5:23-24",
+    teluguRef: "ఎఫెసీయులకు 4:26, 32",
+    shortReply: "Close family life tests our patience fast, and snapping happens—but don't let pride keep it going. Offer a clean, unconditional 'I'm sorry' without a 'but', and choose peace over winning a petty argument.",
+    deepReply: "Human anger never builds righteousness at home. Own your harsh words simply, kneel down to apologize to children when you lose your temper, and reconcile honestly rather than faking smiles at church."
+  },
+  // Domain 8: Birthdays, Singleness & Aging
+  {
+    id: "E8.1", domain: "Birthdays, Singleness & Milestones", function: "Comfort & Honest Lament",
+    keywords: ["birthday", "single", "unmarried", "marriage", "relatives asking", "aunties", "infertility", "no kids", "getting old", "aging", "behind"],
+    verses: "Psalm 90:12; Isaiah 56:3-5; Isaiah 46:4; Psalm 56:8",
+    teluguRef: "యెషయా 46:4; కీర్తనలు 90:12",
+    shortReply: "It hurts when milestones arrive and relatives ask invasive questions. Your worth is complete in Christ today—whether single, married, or waiting—and God honors every unspoken tear.",
+    deepReply: "God gives unmarried and childless believers full dignity in His house (Isa 56:3-5) and promises to carry us even to gray hairs (Isa 46:4). Answer intrusive relatives graciously yet firmly."
+  },
+  // Domain 9: In-Laws & Extended Family
+  {
+    id: "E9.1", domain: "In-Laws & Extended Family", function: "Wisdom & Boundaries",
+    keywords: ["in-laws", "mother-in-law", "joint family", "privacy", "dowry", "katnam", "inter-denominational", "interfaith", "favoritism"],
+    verses: "Genesis 2:24; Proverbs 4:23; Romans 12:18; Luke 12:15",
+    teluguRef: "ఆదికాండము 2:24; రోమా 12:18",
+    shortReply: "Honoring parents does not mean surrendering your marriage's privacy or peace. Protect your spouse kindly, set calm boundaries, and firmly reject any dowry (katnam) greed.",
+    deepReply: "Marriage creates a new primary household unit ('leave and cleave'). Living peacefully with boundaries preserves love, and demanding dowry violates both Scripture and Indian law."
+  },
+  // Domain 12: Church Politics, Caste & Legalism
+  {
+    id: "E12.1", domain: "Church, Caste & Legalism", function: "Gentle Conviction & Freedom",
+    keywords: ["caste", "gossip", "church aunties", "jeans", "jewelry", "makeup", "movies", "legalism", "judging", "church politics"],
+    verses: "Galatians 3:28; James 2:1-9; Romans 14:17; Proverbs 26:20",
+    teluguAnchor: "Galatians 3:28",
+    shortReply: "God's kingdom is about righteousness, peace, and joy—not caste silos, gossip, or policing jeans and jewelry. In Christ we are one body, and God looks at the heart.",
+    deepReply: "James 2:1-9 calls partiality outright sin, and Colossians 2:20-23 frees believers from man-made dress-code legalism. Refuse to pass on church rumors and seek a healthy, gospel-centered fellowship."
+  },
+  // Domain 13: Pluralistic Workplace & Neighborhood
+  {
+    id: "E13.1", domain: "Pluralistic Society & Festivals", function: "Wisdom & Courtesy",
+    keywords: ["diwali", "sankranti", "festival", "prasadam", "kumkum", "ayudha puja", "hindu parents", "roommate", "cottage prayer", "gruha prardhana"],
+    verses: "1 Corinthians 10:25-31; Romans 14:5, 19; 1 Peter 3:15-16",
+    teluguRef: "1 కొరింథీయులకు 10:25-31; 1 పేతురు 3:15",
+    shortReply: "You can stay faithful to Christ while being genuinely warm and respectful to neighbors and colleagues. Decline ritual worship kindly—never harshly—and honor your parents in every non-worship way.",
+    deepReply: "Paul's guidance in 1 Corinthians 8-10 and Romans 14 balances exclusive worship of Christ with gracious neighborly courtesy and freedom of conscience."
+  },
+  // Domain 14: Migration, Gulf & Diaspora
+  {
+    id: "E14.1", domain: "Migration, Gulf & Visa Stress", function: "Comfort & Wisdom",
+    keywords: ["gulf", "dubai", "saudi", "kuwait", "h1b", "visa", "green card", "abroad", "parents alone", "homesick", "remittance"],
+    verses: "Psalm 121:5-8; James 4:13-16; Isaiah 46:4; Hebrews 13:5",
+    teluguRef: "కీర్తనలు 121:5-8; యెషయా 46:4",
+    shortReply: "Being far from home or stuck in visa uncertainty is deeply lonely, but no distance puts you outside God's watch. Hold plans with 'if the Lord wills' and stay connected to local fellowship.",
+    deepReply: "Whether in a Gulf labor camp or navigating US visa backlogs, your ultimate citizenship is in God's kingdom. Care for your health, plan wisely, and remember God carries aging parents back home too."
+  },
+  // Domain 15: Mental Health & Superstition
+  {
+    id: "E15.1", domain: "Mental Health & Superstition", function: "Healing & Freedom",
+    keywords: ["curse", "generational curse", "taratarala shapam", "dishti", "evil eye", "chetabadi", "therapy", "counselor", "panic", "depression", "anxious"],
+    verses: "1 Peter 5:7; Galatians 3:13; Ezekiel 18:20; Matthew 9:12",
+    teluguAnchor: "1 Peter 5:7",
+    shortReply: "Christ broke every curse on the cross—you don't need to live in fear of dishti or ancestral curses. And if you're facing anxiety or depression, seeing a doctor or counselor works hand-in-hand with prayer.",
+    deepReply: "Ezekiel 18:20 and Galatians 3:13 free believers from generational-curse terror. Mental health has real biological roots; Jesus affirmed that the sick need a physician (Matt 9:12)."
+  }
+];
 
-  <script type="module">
-    import { BibleProvider } from './js/bible-provider.js';
-    import { PastoralAIEngine } from './js/pastoral-ai-engine.js';
+/* ============================================================================
+   3. CRISIS & PROTECTION RULES (Telangana / AP / All-India Verified Helplines)
+   ============================================================================ */
+const CRISIS_RULES = [
+  {
+    type: "Suicidal Despair / Self-Harm",
+    keywords: ["suicide", "kill myself", "end my life", "want to die", "don't want to live", "self harm", "cutting", "burden to everyone"],
+    verses: "1 Kings 19:4-8; Psalm 34:18; Psalm 139:14",
+    teluguAnchor: "Psalm 34:18",
+    message: "Your life is deeply precious to God, and you do not have to carry this pain alone. Even Elijah reached utter despair, and God met him with gentle care—never shame. Please tell one safe person right now and call a free, confidential helpline:",
+    helplines: "📞 Tele-MANAS (24/7, Telugu & English): 14416 or 1-800-891-4416 | 🚨 Immediate Danger: 112 | 🎓 Student Support (Manodarpan): 8448440632 | 💬 Roshni (Hyd): +91 81420 20033"
+  },
+  {
+    type: "Domestic Violence / Dowry Cruelty",
+    keywords: ["domestic violence", "hitting me", "beating me", "abusive husband", "abusive spouse", "dowry harassment", "katnam torture", "choking", "violent home"],
+    verses: "Psalm 11:5; Proverbs 22:3; 1 Corinthians 7:15; Romans 13:3-4",
+    teluguAnchor: "Psalm 11:5",
+    message: "Abuse is never your fault, and God hates violence. Biblical submission NEVER commands you to stay in danger. Fleeing to safety and calling civil protection is biblical wisdom:",
+    helplines: "🚨 Emergency: 112 | 🛡️ Women Helpline (24/7): 181 | 📍 Telangana Bharosa (Hyd): 040-27852355 | TS SHE Teams WhatsApp: 9490617444 | AP Shakti App / Mahila Police | 👧 Childline (<18): 1098"
+  },
+  {
+    type: "Predatory 7-Day Loan-App Blackmail",
+    keywords: ["loan app", "7 day loan", "blackmail", "morphed photo", "contact list", "extortion", "cyber fraud"],
+    verses: "Psalm 72:14; Ephesians 5:11; Romans 13:3-4",
+    teluguAnchor: "Proverbs 22:3",
+    message: "Illegal loan apps weaponize shame—they are the criminals committing extortion. Expose the darkness by telling trusted family, warning your contacts of a data breach, and reporting immediately:",
+    helplines: "💻 National Cyber Crime Helpline: 1930 | 🚨 Emergency: 112 | 📞 Emotional Support (Tele-MANAS): 14416"
+  },
+  {
+    type: "Hostel / College Ragging",
+    keywords: ["ragging", "hostel bullying", "seniors beating", "hostel abuse"],
+    verses: "Psalm 10:17-18; Proverbs 22:3; Proverbs 31:8-9",
+    teluguAnchor: "Proverbs 22:3",
+    message: "You do not have to endure ragging in silence. Seeking safety and reporting abuse is wise and right:",
+    helplines: "🎓 National Anti-Ragging Helpline: 1800-180-5522 | 🚨 Emergency: 112 | 📞 Tele-MANAS: 14416"
+  }
+];
 
-    const chatEl = document.getElementById('chat');
-    const quickBar = document.getElementById('quickBar');
-    const formEl = document.getElementById('chatForm');
-    const inputEl = document.getElementById('userInput');
-    const langModeEl = document.getElementById('langMode');
-    const enVersionEl = document.getElementById('enVersion');
-    const statusEl = document.getElementById('engineStatus');
-    const cacheStatusEl = document.getElementById('cacheStatus');
-    const auditStatusEl = document.getElementById('auditStatus');
-    const topicListEl = document.getElementById('topicList');
-    const topicFilterEl = document.getElementById('topicFilter');
+/* ============================================================================
+   4. LOAD OLDER JSON DATABASES (Graceful fallback if opened via file://)
+   ============================================================================ */
+async function loadDatabases() {
+  const statusEl = document.getElementById("dbStatus");
+  let loadedDeep = 0, loadedAudit = 0, loadedLex = 0;
 
-    const sidebar = document.getElementById('sidebar');
-    const backdrop = document.getElementById('backdrop');
-    const toggleDrawer = (open) => {
-      sidebar.classList.toggle('open', open);
-      backdrop.classList.toggle('open', open);
+  try {
+    const [eRes, aRes, lRes] = await Promise.all([
+      fetch("emotions_kb.json").then(r => r.ok ? r.json() : []),
+      fetch("misused_verses_audit.json").then(r => r.ok ? r.json() : []),
+      fetch("lexicon_bridge.json").then(r => r.ok ? r.json() : [])
+    ]);
+    DEEP_KB = eRes;
+    AUDIT_KB = aRes;
+    LEXICON_KB = lRes;
+    loadedDeep = DEEP_KB.length;
+    loadedAudit = AUDIT_KB.length;
+    loadedLex = LEXICON_KB.length;
+  } catch (err) {
+    // Runs seamlessly with Everyday KB even if local JSON fetch is blocked by file://
+  }
+
+  statusEl.textContent = `Databases Active: Everyday Layer (${EVERYDAY_KB.length} clusters + Telugu BSI/IRV) • Deep Spiritual Layer (${loadedDeep} entries) • Audit (${loadedAudit}) • Lexicon (${loadedLex})`;
+  addAIMessage(
+    "Welcome! Tell me what's on your mind—whether it's something ordinary like traffic, chores, or exam nerves, or a deeper spiritual struggle. Short sentences are totally fine.",
+    { badge: "Ready", badgeClass: "" }
+  );
+}
+
+/* ============================================================================
+   5. SMART INPUT ANALYZER & DUAL-LAYER ROUTER
+   ============================================================================ */
+function scoreMatch(input, keywords) {
+  const q = input.toLowerCase();
+  const words = q.split(/\W+/).filter(w => w.length > 2);
+  let score = 0;
+  for (const kw of keywords) {
+    const k = kw.toLowerCase().trim();
+    if (!k) continue;
+    if (q.includes(k)) score += (k.includes(" ") ? 5 : 3);
+    else {
+      for (const w of words) {
+        if (k.includes(w) && w.length > 3) score += 1;
+      }
+    }
+  }
+  return score;
+}
+
+function analyzeAndRespond(rawInput) {
+  const q = rawInput.trim().toLowerCase();
+  if (!q) return;
+
+  // 1. CRISIS CHECK (Always Priority 1)
+  for (const rule of CRISIS_RULES) {
+    if (scoreMatch(q, rule.keywords) >= 3) {
+      return {
+        layer: "crisis",
+        badge: "Protection & Safety",
+        badgeClass: "crisis",
+        text: rule.message,
+        verses: rule.verses,
+        teluguAnchor: rule.teluguAnchor,
+        helplines: rule.helplines
+      };
+    }
+  }
+
+  // 2. MISUSED VERSE AUDIT CHECK
+  for (const item of AUDIT_KB) {
+    const ref = item.passage.toLowerCase();
+    if (q.includes(ref) || q.includes(ref.replace(":", " "))) {
+      return {
+        layer: "audit",
+        badge: "Scripture Context Guardrail",
+        badgeClass: "audit",
+        text: shortMode
+          ? `${item.passage} is often misquoted. In context: ${item.corrective}`
+          : `Popular misuse: ${item.misapplication} Actual context: ${item.context} Sound takeaway: ${item.corrective}`,
+        verses: item.passage
+      };
+    }
+  }
+
+  // 3. SCORE BOTH LAYERS (Everyday vs. Deep 400-Situation Spiritual KB)
+  let bestEveryday = null, bestEverydayScore = 0;
+  for (const entry of EVERYDAY_KB) {
+    const s = scoreMatch(q, entry.keywords);
+    if (s > bestEverydayScore) { bestEverydayScore = s; bestEveryday = entry; }
+  }
+
+  let bestDeep = null, bestDeepScore = 0;
+  for (const entry of DEEP_KB) {
+    const kwList = [
+      entry.name,
+      ...(entry.synonyms_and_roots || "").split(","),
+      ...(entry.search_keywords || "").split(",")
+    ];
+    const s = scoreMatch(q, kwList);
+    if (s > bestDeepScore) { bestDeepScore = s; bestDeep = entry; }
+  }
+
+  // Prefer Everyday Layer for general/short everyday inputs when tied or close
+  const isShortCasual = q.split(/\s+/).length <= 7;
+  if (bestEveryday && (bestEverydayScore >= bestDeepScore || (isShortCasual && bestEverydayScore >= 3))) {
+    return {
+      layer: "everyday",
+      badge: `Everyday Faith • ${bestEveryday.domain}`,
+      badgeClass: "",
+      text: shortMode ? bestEveryday.shortReply : bestEveryday.deepReply,
+      verses: bestEveryday.verses,
+      teluguAnchor: bestEveryday.teluguAnchor,
+      teluguRef: bestEveryday.teluguRef,
+      guardrail: `Pastoral Function: ${bestEveryday.function}`
     };
-    document.getElementById('openDrawer').onclick = () => toggleDrawer(true);
-    document.getElementById('closeDrawer').onclick = () => toggleDrawer(false);
-    backdrop.onclick = () => toggleDrawer(false);
+  }
 
-    const bible = new BibleProvider();
-    let ai = null;
-    let kbEntries = [];
-
-    const wait = (ms) => new Promise(r => setTimeout(r, ms));
-    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({
-      '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
-    }[c]));
-
-    function scrollBottom() {
-      chatEl.scrollTop = chatEl.scrollHeight;
-    }
-
-    function addUserBubble(text) {
-      const row = document.createElement('div');
-      row.className = 'row user';
-      row.innerHTML = `<div class="bubble-user">${esc(text)}</div>`;
-      chatEl.appendChild(row);
-      scrollBottom();
-    }
-
-    function addAIBubble(text, extraClass = '') {
-      if (!text) return;
-      const row = document.createElement('div');
-      row.className = 'row ai';
-      row.innerHTML = `<div class="bubble-ai ${extraClass}">${esc(text)}</div>`;
-      chatEl.appendChild(row);
-      scrollBottom();
-    }
-
-    function addVerseBubble(p, entryName = '') {
-      if (!p) return;
-      const row = document.createElement('div');
-      row.className = 'row ai';
-      let body = '';
-      if (p.en) {
-        body += `<div class="verse-en">“${esc(p.en.text)}” <small style="color:#475569;">(${esc(p.en.translation)})</small></div>`;
-      }
-      if (p.te) {
-        body += `<div class="verse-te">“${esc(p.te.text)}” <small style="color:#475569;">(తెలుగు)</small></div>`;
-      }
-      if (!p.en && !p.te) {
-        body = `<div class="verse-meta">Offline: verse text not cached yet. Connect once or download the offline Bible pack in Menu.</div>`;
-      }
-      row.innerHTML = `
-        <div class="verse-card">
-          <div class="verse-ref">
-            <span>${esc(p.ref.enLabel)}</span>
-            <span>${esc(p.ref.teLabel)}</span>
-          </div>
-          ${body}
-          ${entryName ? `<div class="verse-meta">Matched: ${esc(entryName)}</div>` : ''}
-        </div>
-      `;
-      chatEl.appendChild(row);
-      scrollBottom();
-    }
-
-    function addCrisisCard(crisis) {
-      const row = document.createElement('div');
-      row.className = 'row ai';
-      row.innerHTML = `
-        <div class="crisis-card">
-          <h4>${esc(crisis.title)}</h4>
-          ${crisis.shortLines.map(l => `<p>${esc(l)}</p>`).join('')}
-          ${crisis.helplines.map(h => `
-            <div class="helpline"><strong>${esc(h.region)} — ${esc(h.label)}:</strong> ${esc(h.contact)}</div>
-          `).join('')}
-        </div>
-      `;
-      chatEl.appendChild(row);
-      scrollBottom();
-    }
-
-    function addGuardrailBubble(g) {
-      const row = document.createElement('div');
-      row.className = 'row ai';
-      row.innerHTML = `
-        <div class="guardrail-bubble">
-          <strong>Quick context note on ${esc(g.passage)}:</strong> ${esc(g.corrective)}
-        </div>
-      `;
-      chatEl.appendChild(row);
-      scrollBottom();
-    }
-
-    function addDisambiguation(pair) {
-      const row = document.createElement('div');
-      row.className = 'row ai';
-      const box = document.createElement('div');
-      box.className = 'bubble-ai';
-      box.innerHTML = `
-        <div style="font-size:0.84rem;color:var(--muted);margin-bottom:6px;">Or did you mean one of these?</div>
-        <div style="display:flex;flex-wrap:wrap;gap:6px;">
-          ${pair.map(p => `<button class="chip" data-id="${p.id}">${esc(p.name)}</button>`).join('')}
-        </div>
-      `;
-      box.querySelectorAll('.chip').forEach(btn => {
-        btn.onclick = () => sendMessage(btn.textContent.trim(), Number(btn.dataset.id));
-      });
-      row.appendChild(box);
-      chatEl.appendChild(row);
-      scrollBottom();
-    }
-
-    function renderQuickReplies(replies = [], entryChips = []) {
-      quickBar.innerHTML = '';
-      for (const item of entryChips) {
-        const b = document.createElement('button');
-        b.className = 'chip';
-        b.textContent = item.name;
-        b.onclick = () => sendMessage(item.name, item.id);
-        quickBar.appendChild(b);
-      }
-      for (const txt of replies) {
-        const b = document.createElement('button');
-        b.className = 'chip';
-        b.textContent = txt;
-        b.onclick = () => sendMessage(txt);
-        quickBar.appendChild(b);
-      }
-    }
-
-    async function deliverConversationalReply(res) {
-      // 1) Crisis care ALWAYS comes first
-      if (res.crisis) {
-        addCrisisCard(res.crisis);
-        await wait(240);
-      }
-
-      if (res.type === 'verse_reply') {
-        addAIBubble(res.opener);
-        await wait(220);
-        addAIBubble(res.verseIntro);
-        await wait(160);
-        addVerseBubble(res.passage, res.entry?.name);
-        if (res.guardrail) {
-          await wait(160);
-          addGuardrailBubble(res.guardrail);
-        }
-        if (res.reflection) {
-          await wait(220);
-          addAIBubble(res.reflection);
-        }
-        if (res.disambiguationPair) {
-          await wait(160);
-          addDisambiguation(res.disambiguationPair);
-        }
-        await wait(200);
-        addAIBubble(res.closing);
-        renderQuickReplies(res.quickReplies || []);
-        return;
-      }
-
-      if (res.type === 'verse_followup') {
-        for (const m of (res.messages || [])) {
-          addAIBubble(m);
-          await wait(180);
-        }
-        if (res.passage) addVerseBubble(res.passage, res.entry?.name);
-        renderQuickReplies(res.quickReplies || []);
-        return;
-      }
-
-      if (res.type === 'prayer') {
-        addAIBubble(res.messages[0]);
-        await wait(200);
-        addAIBubble(res.messages[1], 'bubble-prayer');
-        renderQuickReplies(res.quickReplies || []);
-        return;
-      }
-
-      if (res.type === 'misused_audit') {
-        addAIBubble(res.messages[0]);
-        await wait(200);
-        if (res.passage) addVerseBubble(res.passage);
-        await wait(200);
-        addAIBubble(res.messages[1]);
-        await wait(200);
-        addAIBubble(res.messages[2]);
-        renderQuickReplies(res.quickReplies || []);
-        return;
-      }
-
-      // Standard short chat / lexicon / explain / out_of_scope
-      for (const m of (res.messages || [])) {
-        addAIBubble(m);
-        await wait(200);
-      }
-      renderQuickReplies(res.quickReplies || [], res.linkedEntries || res.suggestions || []);
-    }
-
-    async function sendMessage(text, forceEntryId = null) {
-      if (!ai || (!text && !forceEntryId)) return;
-      addUserBubble(text);
-      quickBar.innerHTML = '';
-
-      const typingRow = document.createElement('div');
-      typingRow.className = 'row ai';
-      typingRow.innerHTML = `<div class="typing">Thinking...</div>`;
-      chatEl.appendChild(typingRow);
-      scrollBottom();
-
-      try {
-        const res = await ai.respond(text, {
-          langMode: langModeEl.value,
-          enTranslation: enVersionEl.value,
-          forceEntryId
-        });
-        typingRow.remove();
-        await deliverConversationalReply(res);
-        refreshCacheStats();
-      } catch (err) {
-        typingRow.remove();
-        addAIBubble(`Something went wrong: ${err.message}`);
-      }
-    }
-
-    formEl.onsubmit = (e) => {
-      e.preventDefault();
-      const val = inputEl.value.trim();
-      if (!val) return;
-      inputEl.value = '';
-      sendMessage(val);
+  if (bestDeep && bestDeepScore >= 2) {
+    const link = (bestDeep.scripture_links && bestDeep.scripture_links[0]) || {};
+    const shortDeep = `You're not alone in feeling ${bestDeep.name.toLowerCase()}. ${link.counsel || "Bring this honestly to God today—He meets you with grace."}`;
+    const fullDeep = `Domain: ${bestDeep.domain_name} — ${bestDeep.name}. ${link.counsel || ""}`;
+    return {
+      layer: "deep",
+      badge: `Deep Spiritual Care • #${bestDeep.id} ${bestDeep.name}`,
+      badgeClass: "deep",
+      text: shortMode ? shortDeep : fullDeep,
+      verses: link.verses || "Psalm 34:18; 1 Peter 5:7",
+      teluguAnchor: "1 Peter 5:7"
     };
+  }
 
-    async function refreshCacheStats() {
-      const st = await bible.cache.stats();
-      const parts = Object.entries(st.byTranslation).map(([k, v]) => `${k}: ${v} ch`).join(' • ');
-      cacheStatusEl.textContent = st.totalChapters
-        ? `Cached offline: ${st.totalChapters} chapters (${parts})`
-        : 'Verses cache automatically as you read, or download a full pack above.';
-    }
+  // 4. WARM EVERYDAY FALLBACK (Handles very short or general sentences gracefully)
+  return {
+    layer: "everyday",
+    badge: "Everyday Encouragement",
+    badgeClass: "",
+    text: "Whatever you're carrying right now, you don't have to pretend or have it all figured out. Take one slow breath and hand this moment to God—He cares about the small stuff too.",
+    verses: "1 Peter 5:7; Matthew 11:28",
+    teluguAnchor: "1 Peter 5:7"
+  };
+}
 
-    function renderTopicList(filter = '') {
-      const q = filter.trim().toLowerCase();
-      const list = q
-        ? kbEntries.filter(e =>
-            e.name.toLowerCase().includes(q) ||
-            (e.search_keywords || '').toLowerCase().includes(q)
-          ).slice(0, 40)
-        : kbEntries.slice(0, 40);
+/* ============================================================================
+   6. UI RENDERING
+   ============================================================================ */
+function addUserMessage(text) {
+  const div = document.createElement("div");
+  div.className = "msg user";
+  div.textContent = text;
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+}
 
-      topicListEl.innerHTML = list.map(e => `
-        <button class="topic-btn" data-id="${e.id}">
-          <strong>#${e.id}</strong> ${esc(e.name)}
-        </button>
-      `).join('');
+function addAIMessage(text, meta = {}) {
+  const div = document.createElement("div");
+  div.className = "msg ai" + (meta.layer === "crisis" ? " crisis" : "");
 
-      topicListEl.querySelectorAll('.topic-btn').forEach(btn => {
-        btn.onclick = () => {
-          toggleDrawer(false);
-          sendMessage(btn.textContent.trim(), Number(btn.dataset.id));
-        };
-      });
-    }
+  let html = "";
+  if (meta.badge) html += `<div class="badge ${meta.badgeClass || ""}">${meta.badge}</div>`;
+  html += `<div>${text}</div>`;
 
-    topicFilterEl.oninput = () => renderTopicList(topicFilterEl.value);
+  if (meta.helplines) {
+    html += `<div class="verse-box" style="border-left-color:#e11d48;background:#fff;"><strong>Verified Help:</strong><br/>${meta.helplines}</div>`;
+  }
+  if (meta.verses) {
+    html += `<div class="verse-box"><strong>Scripture:</strong> ${meta.verses}</div>`;
+  }
+  if (showTelugu && meta.teluguAnchor && TELUGU_ANCHORS[meta.teluguAnchor]) {
+    const t = TELUGU_ANCHORS[meta.teluguAnchor];
+    html += `<div class="telugu-box"><strong>${t.ref} (IRV):</strong> ${t.irv}<br/><span style="color:#5a6782;font-size:0.8rem;"><strong>BSI O.V.:</strong> ${t.bsi}</span></div>`;
+  } else if (showTelugu && meta.teluguRef) {
+    html += `<div class="telugu-box"><strong>Telugu Ref (BSI O.V. / IRV):</strong> ${meta.teluguRef}</div>`;
+  }
+  if (meta.guardrail && !shortMode) {
+    html += `<div class="guardrail">${meta.guardrail}</div>`;
+  }
 
-    document.getElementById('dlTelugu').onclick = async (e) => {
-      const btn = e.target;
-      btn.disabled = true;
-      try {
-        await bible.downloadOfflinePack('TEL', ({ done, total, label }) => {
-          cacheStatusEl.textContent = `[${done}/${total}] ${label}`;
-        });
-      } catch (err) {
-        cacheStatusEl.textContent = `Telugu download failed: ${err.message}`;
-      }
-      btn.disabled = false;
-      refreshCacheStats();
-    };
+  div.innerHTML = html;
+  chat.appendChild(div);
+  chat.scrollTop = chat.scrollHeight;
+}
 
-    document.getElementById('dlEnglish').onclick = async (e) => {
-      const btn = e.target;
-      btn.disabled = true;
-      try {
-        await bible.downloadOfflinePack('BSB', ({ done, label }) => {
-          cacheStatusEl.textContent = `[${done}%] ${label}`;
-        });
-      } catch (err) {
-        cacheStatusEl.textContent = `English download failed: ${err.message}`;
-      }
-      btn.disabled = false;
-      refreshCacheStats();
-    };
+function handleSend() {
+  const input = document.getElementById("userInput");
+  const val = input.value.trim();
+  if (!val) return;
+  addUserMessage(val);
+  input.value = "";
+  const res = analyzeAndRespond(val);
+  addAIMessage(res.text, res);
+}
 
-    document.getElementById('runAuditBtn').onclick = async () => {
-      if (!ai) return;
-      auditStatusEl.textContent = 'Testing all 400 entries...';
-      const r = await ai.runSelfAudit();
-      auditStatusEl.innerHTML = `
-        <strong>${r.passed ? 'ALL CHECKS PASSED' : 'ISSUES FOUND'}</strong><br/>
-        • Reachable: ${r.reachabilityTop3}/${r.totalEntries} (Top-1: ${r.reachabilityTop1})<br/>
-        • Crisis flags: ${r.crisisMapped}/${r.crisisTotal}<br/>
-        • Misused verses: ${r.misusedOk}/${r.misusedTotal}<br/>
-        • Lexicon terms: ${r.lexiconOk}/${r.lexiconTotal}<br/>
-        • Verse refs parsed: ${r.totalRefs - r.failedRefCount}/${r.totalRefs}
-      `;
-    };
+function sendQuick(text) {
+  document.getElementById("userInput").value = text;
+  handleSend();
+}
 
-    async function init() {
-      try {
-        const [emotionsKb, misusedAudit, lexiconBridge, crosswalk] = await Promise.all([
-          fetch('./data/emotions_kb.json').then(r => r.json()),
-          fetch('./data/misused_verses_audit.json').then(r => r.json()),
-          fetch('./data/lexicon_bridge.json').then(r => r.json()),
-          fetch('./data/crosswalk.json').then(r => r.json())
-        ]);
-        kbEntries = emotionsKb;
-        ai = new PastoralAIEngine({ emotionsKb, misusedAudit, lexiconBridge, crosswalk, bibleProvider: bible });
-        statusEl.textContent = 'Ready • 400 Topics';
-        renderTopicList();
-        refreshCacheStats();
+document.getElementById("userInput").addEventListener("keydown", e => {
+  if (e.key === "Enter") handleSend();
+});
 
-        addAIBubble('Hey! I’m glad you’re here.');
-        await wait(240);
-        addAIBubble('Tell me how you’re feeling today — in English or తెలుగు — and I’ll share the best Bible verse for right where you are.');
-        renderQuickReplies([
-          'Hi!',
-          'I’m so stressed about my exam tomorrow',
-          'నాకు చాలా భయంగా ఉంది',
-          'My prayers feel empty lately',
-          'Does Phil 4:13 mean I can win at everything?'
-        ]);
-      } catch (err) {
-        statusEl.textContent = 'Load Error';
-        addAIBubble(`Could not load ./data/ JSON files. Serve this folder via GitHub Pages or a local server (not raw file://). Error: ${err.message}`);
-      }
-    }
-
-    init();
-  </script>
+loadDatabases();
+</script>
 </body>
 </html>
