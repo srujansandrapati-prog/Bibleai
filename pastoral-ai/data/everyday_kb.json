@@ -1,0 +1,4192 @@
+{
+  "meta": {
+    "title": "Everyday Lay-Christian Scripture Atlas (Global & Telugu BSI O.V. / IRV)",
+    "total_domains": 15,
+    "total_clusters": 105,
+    "guardrails": [
+      "Strictly refuse prosperity-gospel outcome guarantees.",
+      "Strictly refuse 'fear is sin' or 'anxiety is weak faith' shaming.",
+      "Strictly refuse abuse-enabling misquotations weaponizing submission or forgiveness against victims."
+    ]
+  },
+  "domains": [
+    {
+      "id": 1,
+      "name": "Ordinary Daily Rhythms, Routine Boredom, Chores, and Commute Stress",
+      "summary": "Much of Christian life feels repetitive rather than dramatic—washing dishes at 8:30 p.m., folding laundry, sitting in a windowless office, enduring Hyderabad's congested JNTU–Raidurg corridor (where travel-news reporting notes private vehicles exceed 80% of traffic while buses represent just 2%), or managing summer power cuts and PG water shortages. Scripture dignifies unseen daily labor as genuine worship to Christ without pretending monotony always feels exciting. Cluster & Everyday Situation"
+    },
+    {
+      "id": 2,
+      "name": "Everyday Devotional Struggles, Spiritual Dryness, and Digital Distraction",
+      "summary": "Lay Christians frequently confess that opening the Bible makes them sleepy, prayers feel dry or one-sided, and late-night doomscrolling steals both rest and peace. Scripture meets spiritual dryness with patience rather than performance pressure, while firmly confronting digital enslavement and curated comparison. Cluster & Everyday Situation"
+    },
+    {
+      "id": 3,
+      "name": "Health, Medical Anxiety, Needles, Surgery, and Chronic or Terminal Illness",
+      "summary": "Medical fear is one of the most relatable yet least discussed lay struggles—from nearly fainting during a mandatory fasting blood draw or panicking in a dentist's chair to waiting 15 agonizing days for thyroid-cancer pathology results or living with incurable metastatic cancer. Scripture welcomes vulnerable bodily fear, affirms physicians and medicine as God's ordinary means, and refuses to tie diagnosis outcomes to faith scores. Cluster & Everyday Situation"
+    },
+    {
+      "id": 4,
+      "name": "Academic Pressure, High-Stakes Exams, Driving Tests, and Student Despair",
+      "summary": "From ordinary driving-license tests to the pressure-cooker of Telangana (TGBIE) and Andhra Pradesh (BIEAP) Intermediate board exams, EAMCET, NEET, and JEE, performance tests routinely hijack a student's sense of worth. Right after Telangana's 2026 Intermediate results, PTI reported four student suicides over exam distress plus a 17-year-old in Khammam district who died fearing failure even though he had passed. Nationally, NCRB data for 2024 (released May 2026) recorded 14,488 student suicides—including 1,071 under-18 deaths tied directly to exam failure—underscoring why Scripture's separation of human worth from test scores, its rebuke of cheating and crushing parental pressure, and its life-saving hope in despair are urgent. Cluster & Everyday Situation"
+    },
+    {
+      "id": 5,
+      "name": "Work, Career, Toxic Bosses, Job Hunting, and Workplace Integrity",
+      "summary": "Adults spend a third of their waking lives at work, where paycheck security, competence, and dignity collide. Lay Christians wrestle with Sunday-night dread over Monday mornings, harsh or passive-aggressive bosses, imposter syndrome, workplace blame-shifting and gossip, prolonged unemployment or TGPSC/APPSC recruitment delays, and guilt over working Sunday shifts. Scripture calls believers to faithful integrity and healthy boundaries—never requiring tolerance of workplace abuse or unethical fraud. Cluster & Everyday Situation"
+    },
+    {
+      "id": 6,
+      "name": "Money, Rent Stress, Debt Traps, Chit Funds, Gambling, and Predatory Loan Apps",
+      "summary": "Financial strain cuts directly into sleep, health, and faith—whether scraping together monthly rent after a vehicle clutch fails, stretching budgets across Hyderabad rents (which a commercial relocation guide estimates absorb 30–40% of typical urban household budgets), losing life savings in unregistered Andhra or Telangana chit-fund frauds, spiraling into betting-app debt, or facing illegal 7-day loan-app extortion. Scripture frees believers to ask God shamelessly for daily bread, warns bluntly against get-rich-quick gambling and debt slavery, rejects coercive tithing manipulation, and supports reporting financial criminals to civil authorities. Cluster & Everyday Situation"
+    },
+    {
+      "id": 7,
+      "name": "Everyday Marriage Friction, Parenting Temper, and Home Reconciliation",
+      "summary": "Close family life exposes human impatience faster than anything else—silly arguments on the drive home, snapping over unwashed dishes, blowing up at children over toys on the floor or breakfast porridge, or yelling in the car on the way to church before smiling \"I'm blessed!\" in the lobby. Scripture confronts ordinary harshness and hypocrisy while modeling humble, unconditional apology and daily grace (distinct from pattern-level domestic abuse, which is addressed separately in Domain 10). Cluster & Everyday Situation"
+    },
+    {
+      "id": 8,
+      "name": "Singleness, Birthdays, Aging Milestones, and Infertility Grief",
+      "summary": "Milestone birthdays (turning 28, 30, 40, or 50), New Year's Eves spent alone, weddings where relatives interrogate \"When are you getting married?\" or \"Any good news yet?\", and years of infertility grief cut deeply—especially in family-centered Indian and Telugu church cultures where unmarried or childless adults often feel invisible or treated as \"second-best\". Scripture validates unmet longing without offering cheap \"God definitely has a spouse or baby waiting next year\" promises, while declaring extraordinary honor over single, childless, and aging believers. Cluster & Everyday Situation"
+    },
+    {
+      "id": 9,
+      "name": "Extended Family, In-Laws, Joint-Family Boundaries, and Marriage Negotiations",
+      "summary": "In Telangana, Andhra Pradesh, and across South Asia, marriage joins two entire extended families—bringing rich support alongside sharp tensions over joint-family privacy, mothers-in-law and sisters-in-law (jethani/SIL) favoritism, husbands struggling to defend their wives, illegal dowry (katnam) expectations, and painful inter-denominational (CSI, Catholic, Pentecostal, Baptist) or interfaith wedding clashes. Scripture establishes clear marital loyalty alongside respectful parental honor, while firmly condemning dowry greed and coerced faith. Cluster & Everyday Situation"
+    },
+    {
+      "id": 10,
+      "name": "Domestic Violence, Dowry Cruelty, Emotional Abuse, and Protective Boundaries",
+      "summary": "Domestic abuse is not \"normal marital conflict\" or \"a bad temper\"; it is a pattern of sinful domination—physical, verbal, emotional, sexual, financial, or spiritual—that crushes a person's safety and dignity. According to India's NFHS-5 survey (cited in a July 2026 study of Telugu-speaking states), 35% of women in Andhra Pradesh and 33% in Telangana report experiencing domestic violence—both exceeding the 29% national average—alongside 8,973 reported dowry-harassment cases in Telangana in 2024. God's Word stands unmistakably on the side of the oppressed, condemns violence, dismantles abuse-enabling proof-texts, and affirms fleeing to safety and calling civil protection."
+    },
+    {
+      "id": 11,
+      "name": "Grief, Bereavement, Post-Funeral Loneliness, and Unbelieving Loved Ones",
+      "summary": "Grief does not follow a tidy timetable; it hits in the grocery store, while driving, on holidays, and months after church meals and phone calls fade. Worse still, grievers often endure hurtful spiritual clichés (\"she's in a better place,\" \"don't cry,\" \"be thankful for everything\") or agonize over a deceased loved one who never professed Christian faith. Scripture gives mourners full permission to weep, exposes shallow comforters, and anchors uncertain grief in God's perfect justice and compassion. Cluster & Everyday Situation"
+    },
+    {
+      "id": 12,
+      "name": "Caste Partiality, Church Politics, Gossip, and Legalism",
+      "summary": "Across Telangana, Andhra Pradesh, and South India, believers confront caste divisions imported into congregations and Christian matrimony portals (Mala–Madiga leadership factions, upper-caste vs. Dalit Christian silos), \"church aunties and uncles\" policing outfits and marital status through gossip, and strict legalistic assemblies banning modest jewelry, jeans, makeup, movies, or medicine. Scripture names caste partiality and slander outright sins while dismantling man-made religious rules."
+    },
+    {
+      "id": 13,
+      "name": "Pluralistic Workplace, Neighborhood, and First-Generation Family Conscience",
+      "summary": "Indian Christians live daily as a small minority (roughly 3% of the national population in academic commentary) woven deeply into multi-faith offices, apartments, colleges, and extended families. Ordinary conscience dilemmas arise constantly: wishing neighbors on Diwali or Sankranti, navigating office Ayudha Puja, prasadam, or kumkum offers politely, honoring Hindu parents as a first-generation believer, sharing hostel rooms with non-Christian roommates, and hosting evening cottage prayers (gruha prardhana) considerately. Paul's nuanced chapters in 1 Corinthians 8–10 and Romans 14 addressed an almost identical first-century pluralistic society. Cluster & Everyday Situation"
+    },
+    {
+      "id": 14,
+      "name": "Migration, Gulf and Diaspora Separation, Visa Anxiety, and Elderly Parents",
+      "summary": "Migration touches lakhs of Telangana and Andhra Pradesh households at opposite economic poles—from Gulf labor migrants in Saudi Arabia, Dubai, and Kuwait (where a March 2026 Times of India report noted that half lack health cards, nearly 96% remain stuck in the same job over a decade, 76% live in employer-arranged labor camps, and 39% endure intense labor in extreme heat) to US H1B and MS families navigating decade-long green-card backlogs while parents age alone in India. Scripture speaks directly to loneliness across oceans, employer wage theft, visa uncertainty, and filial care for aging parents. Cluster & Everyday Situation"
+    },
+    {
+      "id": 15,
+      "name": "Mental Health Stigma, Superstition, Generational Curses, and Crisis Care",
+      "summary": "and Crisis Care Across both global churches and South Asian communities, mental illness is still too frequently dismissed as demonic attack, \"weak faith,\" or ancestral punishment, while families fear community gossip (\"what will people say?\") and self-appointed preachers sell \"curse-breaking\" deliverance rituals. Scripture treats human beings as unified body-and-soul creatures (1 Thessalonians 5:23), rejects ancestral-curse terror, validates clinical counseling and medical care as gifts of God's wisdom, and meets acute despair with tender presence and urgent rescue. Cluster & Everyday Situation"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "1.1",
+      "domain_id": 1,
+      "domain_name": "Ordinary Daily Rhythms, Routine Boredom, Chores, and Commute Stress",
+      "title": "Routine Boredom & Repetitive Home Chores",
+      "situations": "First-Report Distinct: dishes, laundry, diapers, \"Groundhog Day\" fatigue, Telugu \"bore kodutundi\"",
+      "pastoral_functions": [
+        "Strength",
+        "Comfort",
+        "Wisdom"
+      ],
+      "scriptures": "Colossians 3:23–24 ( కొలొస్సయులకు 3:23–24); 1 Corinthians 10:31 (1 10:31); కొరింథీయులకు Luke 16:10 ( లూకా 16:10)",
+      "telugu_refs": [
+        "కొలొస్సయులకు 3:23–24",
+        "లూకా 16:10"
+      ],
+      "application": "Every unnoticed chore done with care is service offered directly to Jesus, not wasted survival. Faithfulness in small tasks builds durable character. Guardrail: Does not mean chores belong exclusively to one gender—households should share care fairly.",
+      "guardrail": "Does not mean chores belong exclusively to one gender—households should share care fairly.",
+      "short_reply": "Every unnoticed chore done with care is service offered directly to Jesus, not wasted survival. Faithfulness in small tasks builds durable character.",
+      "keywords": [
+        "bore",
+        "boredom",
+        "chores",
+        "commute",
+        "daily",
+        "day",
+        "diapers",
+        "dishes",
+        "fatigue",
+        "groundhog",
+        "home",
+        "kodutundi",
+        "laundry",
+        "ordinary",
+        "repetitive",
+        "rhythms",
+        "routine",
+        "stress",
+        "telugu"
+      ]
+    },
+    {
+      "id": "1.2",
+      "domain_id": 1,
+      "domain_name": "Ordinary Daily Rhythms, Routine Boredom, Chores, and Commute Stress",
+      "title": "End-of-Day Guilt",
+      "situations": "\"Did I Accomplish Anything?\"",
+      "pastoral_functions": [
+        "Comfort",
+        "Healing"
+      ],
+      "scriptures": "Psalm 139:16 ( కీర్తనలు 139:16); Psalm 118:24 ( 118:24); కీర్తనలు Matthew 11:28–30 ( 11:28–30) మత్తయి",
+      "telugu_refs": [
+        "కీర్తనలు 139:16"
+      ],
+      "application": "God numbered today before it began; your value is not measured by a spotless to-do list. Rest in Christ's gentle yoke instead of grading yourself harshly at night.",
+      "guardrail": "",
+      "short_reply": "God numbered today before it began; your value is not measured by a spotless to-do list. Rest in Christ's gentle yoke instead of grading yourself harshly at night.",
+      "keywords": [
+        "accomplish",
+        "anything",
+        "boredom",
+        "chores",
+        "commute",
+        "daily",
+        "did",
+        "end-of-day",
+        "guilt",
+        "ordinary",
+        "rhythms",
+        "routine",
+        "stress"
+      ]
+    },
+    {
+      "id": "1.3",
+      "domain_id": 1,
+      "domain_name": "Ordinary Daily Rhythms, Routine Boredom, Chores, and Commute Stress",
+      "title": "Broken-Down Car / Two-Wheeler & Commute Breakdowns",
+      "situations": "First-Report Distinct: stranded roadside, sudden repair bill, bus/auto scramble",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Strength"
+      ],
+      "scriptures": "Psalm 121:7–8 ( కీర్తనలు 121:7–8); Philippians 4:6–7 ( ఫిలిపీయులకు 4:6–7); Proverbs 19:21 ( 19:21) సామెతలు",
+      "telugu_refs": [
+        "కీర్తనలు 121:7–8",
+        "ఫిలిపీయులకు 4:6–7"
+      ],
+      "application": "God watches over your going out and coming in even when plans collapse on the roadside. Pray for calm, accept practical help from neighbors or mechanics, and take today's next step without panic. Guardrail: Psalm 121 promises God's keeping of your life, not mechanical immunity.",
+      "guardrail": "Psalm 121 promises God's keeping of your life, not mechanical immunity.",
+      "short_reply": "God watches over your going out and coming in even when plans collapse on the roadside. Pray for calm, accept practical help from neighbors or mechanics, and take today's next step without panic.",
+      "keywords": [
+        "auto",
+        "bill",
+        "boredom",
+        "breakdowns",
+        "broken-down",
+        "bus",
+        "car",
+        "chores",
+        "commute",
+        "daily",
+        "ordinary",
+        "repair",
+        "rhythms",
+        "roadside",
+        "routine",
+        "scramble",
+        "stranded",
+        "stress",
+        "sudden",
+        "two-wheeler"
+      ]
+    },
+    {
+      "id": "1.4",
+      "domain_id": 1,
+      "domain_name": "Ordinary Daily Rhythms, Routine Boredom, Chores, and Commute Stress",
+      "title": "Urban Traffic Jams & Commute Irritability",
+      "situations": "Hyderabad IT corridor jams, monsoon delays, road-rage temptation",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Wisdom",
+        "Strength"
+      ],
+      "scriptures": "James 1:19–20 ( 1:19–20); యాకోబు Proverbs 15:1 ( 15:1); 1 సామెతలు Thessalonians 5:17 (1 5:17) థెస్సలొనీకయులకు",
+      "telugu_refs": [],
+      "application": "Human anger never produces God's righteousness. Turn red lights and traffic crawls into one-line \"arrow prayers\" (\"Lord, slow my heart down\").",
+      "guardrail": "",
+      "short_reply": "Human anger never produces God's righteousness. Turn red lights and traffic crawls into one-line \"arrow prayers\" (\"Lord, slow my heart down\").",
+      "keywords": [
+        "boredom",
+        "chores",
+        "commute",
+        "corridor",
+        "daily",
+        "delays",
+        "hyderabad",
+        "irritability",
+        "jams",
+        "monsoon",
+        "ordinary",
+        "rhythms",
+        "road-rage",
+        "routine",
+        "stress",
+        "temptation",
+        "traffic",
+        "urban"
+      ]
+    },
+    {
+      "id": "1.5",
+      "domain_id": 1,
+      "domain_name": "Ordinary Daily Rhythms, Routine Boredom, Chores, and Commute Stress",
+      "title": "Power Cuts, Heatwaves & PG/Hostel Water Shortages",
+      "situations": "Telangana/AP summer outages, Madhapur/Ameerpet hostel water crises",
+      "pastoral_functions": [
+        "Strength",
+        "Lament",
+        "Comfort"
+      ],
+      "scriptures": "Philippians 4:11–13 ( 4:11–13); ఫిలిపీయులకు Psalm 46:1–2 ( కీర్తనలు 46:1–2); 1 Thessalonians 5:18 (1 5:18) థెస్సలొనీకయులకు",
+      "telugu_refs": [
+        "కీర్తనలు 46:1–2"
+      ],
+      "application": "Honest discomfort is valid, yet constant grumbling drains roommates and families. God remains a present refuge when basic infrastructure fails—as rural Telugu believers experience praising Him in night cottage prayers during outages.",
+      "guardrail": "",
+      "short_reply": "Honest discomfort is valid, yet constant grumbling drains roommates and families. God remains a present refuge when basic infrastructure fails—as rural Telugu believers experience praising Him in night cottage prayers during outages.",
+      "keywords": [
+        "ameerpet",
+        "boredom",
+        "chores",
+        "commute",
+        "crises",
+        "cuts",
+        "daily",
+        "heatwaves",
+        "hostel",
+        "madhapur",
+        "ordinary",
+        "outages",
+        "power",
+        "rhythms",
+        "routine",
+        "shortages",
+        "stress",
+        "summer",
+        "telangana",
+        "water"
+      ]
+    },
+    {
+      "id": "1.6",
+      "domain_id": 1,
+      "domain_name": "Ordinary Daily Rhythms, Routine Boredom, Chores, and Commute Stress",
+      "title": "Dull, Uninspiring Desk Work or Monotonous Shifts",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Gentle Conviction",
+        "Strength"
+      ],
+      "scriptures": "Colossians 3:17, 23–24 ( కొలొస్సయులకు 3:17, 23–24); Proverbs 22:29 ( 22:29) సామెతలు",
+      "telugu_refs": [
+        "కొలొస్సయులకు 3:17, 23–24"
+      ],
+      "application": "Like Jesus working years as an ordinary carpenter, menial work gains dignity when offered to God—yet honest boredom can also prompt prayerful exploration of new skills, vocations, or local service.",
+      "guardrail": "",
+      "short_reply": "Like Jesus working years as an ordinary carpenter, menial work gains dignity when offered to God—yet honest boredom can also prompt prayerful exploration of new skills, vocations, or local service.",
+      "keywords": [
+        "boredom",
+        "chores",
+        "commute",
+        "daily",
+        "desk",
+        "dull",
+        "monotonous",
+        "ordinary",
+        "rhythms",
+        "routine",
+        "shifts",
+        "stress",
+        "uninspiring",
+        "work"
+      ]
+    },
+    {
+      "id": "1.7",
+      "domain_id": 1,
+      "domain_name": "Ordinary Daily Rhythms, Routine Boredom, Chores, and Commute Stress",
+      "title": "Turning Waiting Lines & Transitions Into Breath Prayer",
+      "situations": "",
+      "pastoral_functions": [
+        "Healing",
+        "Comfort",
+        "Wisdom"
+      ],
+      "scriptures": "Psalm 46:10 ( కీర్తనలు 46:10); Isaiah 30:15 ( 30:15); Acts యిెషయా 17:28 ( అపొస్తలుల 17:28) కార్యములు IRV)",
+      "telugu_refs": [
+        "కీర్తనలు 46:10",
+        "అపొస్తలుల 17:28"
+      ],
+      "application": "God is not confined to church walls; inhaling \"Be still\" and exhaling \"and know that I am God\" turns queues, showers, and tea breaks into quiet connection.",
+      "guardrail": "",
+      "short_reply": "God is not confined to church walls; inhaling \"Be still\" and exhaling \"and know that I am God\" turns queues, showers, and tea breaks into quiet connection.",
+      "keywords": [
+        "boredom",
+        "breath",
+        "chores",
+        "commute",
+        "daily",
+        "lines",
+        "ordinary",
+        "prayer",
+        "rhythms",
+        "routine",
+        "stress",
+        "transitions",
+        "turning",
+        "waiting"
+      ]
+    },
+    {
+      "id": "2.1",
+      "domain_id": 2,
+      "domain_name": "Everyday Devotional Struggles, Spiritual Dryness, and Digital Distraction",
+      "title": "Doomscrolling & Late-Night Phone Procrastination",
+      "situations": "Sin/Trap: Reels/TikTok/YouTube compulsion, 2 a.m. regret, 47-second attention splits",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Wisdom",
+        "Strength"
+      ],
+      "scriptures": "1 Corinthians 6:12 (1 6:12); 1 కొరింథీయులకు Corinthians 9:25–27 (1 కొరింథీయులకు 9:25–27); Proverbs 25:28 ( 25:28) సామెతలు",
+      "telugu_refs": [
+        "1 కొరింథీయులకు 9:25–27"
+      ],
+      "application": "Not everything permissible is beneficial; refusing to be mastered by an algorithm restores freedom and guards your mind like city walls. Practical boundaries such as app blockers or social-media fasts align with wise self-control.",
+      "guardrail": "",
+      "short_reply": "Not everything permissible is beneficial; refusing to be mastered by an algorithm restores freedom and guards your mind like city walls. Practical boundaries such as app blockers or social-media fasts align with wise self-control.",
+      "keywords": [
+        "47-second",
+        "attention",
+        "compulsion",
+        "devotional",
+        "digital",
+        "distraction",
+        "doomscrolling",
+        "dryness",
+        "late-night",
+        "phone",
+        "procrastination",
+        "reels",
+        "regret",
+        "spiritual",
+        "splits",
+        "struggles",
+        "tiktok",
+        "youtube"
+      ]
+    },
+    {
+      "id": "2.2",
+      "domain_id": 2,
+      "domain_name": "Everyday Devotional Struggles, Spiritual Dryness, and Digital Distraction",
+      "title": "Finding Bible Reading Boring or Sleepy",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Gentle Conviction"
+      ],
+      "scriptures": "1 Peter 2:2 (1 పేతురు 2:2); Psalm 1:2 ( కీర్తనలు 1:2); Matthew 11:28–30 ( మత్తయి 11:28–30)",
+      "telugu_refs": [
+        "1 పేతురు 2:2",
+        "కీర్తనలు 1:2",
+        "మత్తయి 11:28–30"
+      ],
+      "application": "Finding genealogies or archaic language dry does not make you a fake Christian. Ask the Spirit for illumination, switch to a clearer translation (such as IRV Telugu alongside BSI O.V.), and study small passages thoughtfully rather than forcing joyless marathons.",
+      "guardrail": "",
+      "short_reply": "Finding genealogies or archaic language dry does not make you a fake Christian.",
+      "keywords": [
+        "bible",
+        "boring",
+        "devotional",
+        "digital",
+        "distraction",
+        "dryness",
+        "finding",
+        "reading",
+        "sleepy",
+        "spiritual",
+        "struggles"
+      ]
+    },
+    {
+      "id": "2.3",
+      "domain_id": 2,
+      "domain_name": "Everyday Devotional Struggles, Spiritual Dryness, and Digital Distraction",
+      "title": "Falling Asleep While Praying or Zoning Out in Church",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom"
+      ],
+      "scriptures": "Psalm 3:5 ( 3:5); కీర్తనలు Psalm 4:8 ( 4:8); కీర్తనలు Psalm 103:13–14 ( 103:13–14) కీర్తనలు IRV)",
+      "telugu_refs": [],
+      "application": "God is a compassionate Father who remembers we are dust; nodding off mid-prayer in bed is resting in His arms, not disrespect. In church, check sleep and medical health (such as sleep apnea) and take brief sermon notes instead of assuming a \"spirit of slumber\".",
+      "guardrail": "",
+      "short_reply": "God is a compassionate Father who remembers we are dust; nodding off mid-prayer in bed is resting in His arms, not disrespect.",
+      "keywords": [
+        "asleep",
+        "church",
+        "devotional",
+        "digital",
+        "distraction",
+        "dryness",
+        "falling",
+        "out",
+        "praying",
+        "spiritual",
+        "struggles",
+        "while",
+        "zoning"
+      ]
+    },
+    {
+      "id": "2.4",
+      "domain_id": 2,
+      "domain_name": "Everyday Devotional Struggles, Spiritual Dryness, and Digital Distraction",
+      "title": "Spiritual Dryness, Numbness & \"Pretending\" in Prayer",
+      "situations": "",
+      "pastoral_functions": [
+        "Honest Lament",
+        "Comfort",
+        "Healing"
+      ],
+      "scriptures": "Psalm 13:1–2 ( కీర్తనలు 13:1–2); Psalm 63:1 ( 63:1); Romans కీర్తనలు 8:26–27 ( 8:26–27) రోమా",
+      "telugu_refs": [
+        "కీర్తనలు 13:1–2"
+      ],
+      "application": "Seasons of dryness are normal in human faith; God's presence rests on His character, not your emotional temperature. When words dry up, the Holy Spirit intercedes through wordless groans.",
+      "guardrail": "",
+      "short_reply": "Seasons of dryness are normal in human faith; God's presence rests on His character, not your emotional temperature. When words dry up, the Holy Spirit intercedes through wordless groans.",
+      "keywords": [
+        "devotional",
+        "digital",
+        "distraction",
+        "dryness",
+        "numbness",
+        "prayer",
+        "pretending",
+        "spiritual",
+        "struggles"
+      ]
+    },
+    {
+      "id": "2.5",
+      "domain_id": 2,
+      "domain_name": "Everyday Devotional Struggles, Spiritual Dryness, and Digital Distraction",
+      "title": "\"Vending-Machine\" Bargaining & Unanswered Prayer Frustration",
+      "situations": "",
+      "pastoral_functions": [
+        "Honest Lament",
+        "Gentle Conviction",
+        "Wisdom"
+      ],
+      "scriptures": "Habakkuk 1:2 ( 1:2); Luke హబకూ్కకు 22:42 ( 22:42); లూకా James 4:8 ( యాకోబు 4:8)",
+      "telugu_refs": [
+        "యాకోబు 4:8"
+      ],
+      "application": "Bring exasperation honestly like Habakkuk, yet release transactional deals (\"if You grant X, I'll stop scrolling\"). Prayer is daily oxygen with a Father, not an emergency fire extinguisher.",
+      "guardrail": "",
+      "short_reply": "Bring exasperation honestly like Habakkuk, yet release transactional deals (\"if You grant X, I'll stop scrolling\"). Prayer is daily oxygen with a Father, not an emergency fire extinguisher.",
+      "keywords": [
+        "bargaining",
+        "devotional",
+        "digital",
+        "distraction",
+        "dryness",
+        "frustration",
+        "prayer",
+        "spiritual",
+        "struggles",
+        "unanswered",
+        "vending-machine"
+      ]
+    },
+    {
+      "id": "2.6",
+      "domain_id": 2,
+      "domain_name": "Everyday Devotional Struggles, Spiritual Dryness, and Digital Distraction",
+      "title": "\"Aesthetic\" Christian Social-Media Comparison & Messy Quiet-Time Guilt",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Gentle Conviction"
+      ],
+      "scriptures": "2 Corinthians 8:12 (2 8:12); కొరింథీయులకు Philemon 1:14 ( 1:14); 1 ఫిలేమోనుకు Samuel 16:7 (1 16:7) సమూయిేలు",
+      "telugu_refs": [],
+      "application": "God looks at a willing, sincere heart—not highlighters, coffee mugs, or Instagram feeds. Five honest, messy minutes honor Him far more than curated performance.",
+      "guardrail": "",
+      "short_reply": "God looks at a willing, sincere heart—not highlighters, coffee mugs, or Instagram feeds. Five honest, messy minutes honor Him far more than curated performance.",
+      "keywords": [
+        "aesthetic",
+        "comparison",
+        "devotional",
+        "digital",
+        "distraction",
+        "dryness",
+        "guilt",
+        "messy",
+        "quiet-time",
+        "social-media",
+        "spiritual",
+        "struggles"
+      ]
+    },
+    {
+      "id": "2.7",
+      "domain_id": 2,
+      "domain_name": "Everyday Devotional Struggles, Spiritual Dryness, and Digital Distraction",
+      "title": "\"Too Busy to Pray\" Schedule Overload & Silence Deprivation",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Comfort"
+      ],
+      "scriptures": "Mark 1:35 ( మారు్క 1:35); 1 Kings 19:12 (1 19:12); 1 రాజులు Thessalonians 5:17–18 (1 థెస్సలొనీకయులకు 5:17–18) IRV)",
+      "telugu_refs": [
+        "మారు్క 1:35",
+        "1 థెస్సలొనీకయులకు 5:17–18"
+      ],
+      "application": "Jesus withdrew to solitary quiet precisely when daily demands pressed hardest. Release streak-perfection guilt and reclaim everyday margins—before checking your phone, walking, or eating.",
+      "guardrail": "",
+      "short_reply": "Jesus withdrew to solitary quiet precisely when daily demands pressed hardest. Release streak-perfection guilt and reclaim everyday margins—before checking your phone, walking, or eating.",
+      "keywords": [
+        "busy",
+        "deprivation",
+        "devotional",
+        "digital",
+        "distraction",
+        "dryness",
+        "overload",
+        "pray",
+        "schedule",
+        "silence",
+        "spiritual",
+        "struggles",
+        "too"
+      ]
+    },
+    {
+      "id": "3.1",
+      "domain_id": 3,
+      "domain_name": "Health, Medical Anxiety, Needles, Surgery, and Chronic or Terminal Illness",
+      "title": "Fear of Needles, Blood Draws, IVs & Fainting",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Strength",
+        "Wisdom"
+      ],
+      "scriptures": "Hebrews 4:15–16 ( 4:15–16); హె్రయులకు Mark 9:24 ( మారు్క 9:24); Psalm 56:3 ( 56:3) కీర్తనలు",
+      "telugu_refs": [
+        "మారు్క 9:24"
+      ],
+      "application": "Jesus understands human weakness and involuntary flinching. Pray honestly (\"Lord, I believe; help my unbelief\"), breathe slowly, and bring a supportive companion if needed. Guardrail: Never label needle phobia a sin or lack of faith.",
+      "guardrail": "Never label needle phobia a sin or lack of faith.",
+      "short_reply": "Jesus understands human weakness and involuntary flinching. Pray honestly (\"Lord, I believe; help my unbelief\"), breathe slowly, and bring a supportive companion if needed.",
+      "keywords": [
+        "anxiety",
+        "blood",
+        "chronic",
+        "draws",
+        "fainting",
+        "fear",
+        "health",
+        "illness",
+        "ivs",
+        "medical",
+        "needles",
+        "surgery",
+        "terminal"
+      ]
+    },
+    {
+      "id": "3.2",
+      "domain_id": 3,
+      "domain_name": "Health, Medical Anxiety, Needles, Surgery, and Chronic or Terminal Illness",
+      "title": "Dentist Chair Claustrophobia & Root-Canal Dread",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Strength",
+        "Practical Wisdom"
+      ],
+      "scriptures": "Isaiah 41:10 ( యిెషయా 41:10); Isaiah 26:3 ( 26:3); యిెషయా Romans 15:13 ( రోమా 15:13)",
+      "telugu_refs": [
+        "యిెషయా 41:10",
+        "రోమా 15:13"
+      ],
+      "application": "God holds your right hand right in the dental chair. Pair Scripture meditation with practical steps—telling the dentist about your fear, agreeing on a pause hand-signal, and exercising beforehand.",
+      "guardrail": "",
+      "short_reply": "God holds your right hand right in the dental chair. Pair Scripture meditation with practical steps—telling the dentist about your fear, agreeing on a pause hand-signal, and exercising beforehand.",
+      "keywords": [
+        "anxiety",
+        "chair",
+        "chronic",
+        "claustrophobia",
+        "dentist",
+        "dread",
+        "health",
+        "illness",
+        "medical",
+        "needles",
+        "root-canal",
+        "surgery",
+        "terminal"
+      ]
+    },
+    {
+      "id": "3.3",
+      "domain_id": 3,
+      "domain_name": "Health, Medical Anxiety, Needles, Surgery, and Chronic or Terminal Illness",
+      "title": "Night-Before Surgery & General Anesthesia Terror",
+      "situations": "Wondering \"Will I wake up?\"",
+      "pastoral_functions": [
+        "Comfort",
+        "Strength",
+        "Honest Lament"
+      ],
+      "scriptures": "Psalm 3:5 ( 3:5); కీర్తనలు Isaiah 43:1–3 ( యిెషయా 43:1–3); Philippians 4:6–7 ( ఫిలిపీయులకు 4:6–7)",
+      "telugu_refs": [
+        "యిెషయా 43:1–3",
+        "ఫిలిపీయులకు 4:6–7"
+      ],
+      "application": "Praying \"I lie down and sleep; I wake again, for the Lord sustains me\" steadies the mind right before the mask goes on. Entrust both the medical team's hands and your fears to God.",
+      "guardrail": "",
+      "short_reply": "Praying \"I lie down and sleep; I wake again, for the Lord sustains me\" steadies the mind right before the mask goes on. Entrust both the medical team's hands and your fears to God.",
+      "keywords": [
+        "anesthesia",
+        "anxiety",
+        "chronic",
+        "general",
+        "health",
+        "illness",
+        "medical",
+        "needles",
+        "night-before",
+        "surgery",
+        "terminal",
+        "terror",
+        "wake",
+        "will",
+        "wondering"
+      ]
+    },
+    {
+      "id": "3.4",
+      "domain_id": 3,
+      "domain_name": "Health, Medical Anxiety, Needles, Surgery, and Chronic or Terminal Illness",
+      "title": "Waiting Days/Weeks for Biopsy, CT Scan, or Pathology Results",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Lament",
+        "Strength"
+      ],
+      "scriptures": "Psalm 34:4, 18 ( కీర్తనలు 34:4, 18); Philippians 4:6–7 ( ఫిలిపీయులకు 4:6–7); Matthew 6:34 ( 6:34) మత్తయి",
+      "telugu_refs": [
+        "కీర్తనలు 34:4, 18",
+        "ఫిలిపీయులకు IRV"
+      ],
+      "application": "Turn \"pins and needles\" waiting into repeated honest prayer. God's peace guards your heart today without demanding you solve tomorrow's lab report tonight. Guardrail: Do not misuse Isaiah 53:5 to guarantee a clear scan.",
+      "guardrail": "Do not misuse Isaiah 53:5 to guarantee a clear scan.",
+      "short_reply": "Turn \"pins and needles\" waiting into repeated honest prayer. God's peace guards your heart today without demanding you solve tomorrow's lab report tonight.",
+      "keywords": [
+        "anxiety",
+        "biopsy",
+        "chronic",
+        "days",
+        "health",
+        "illness",
+        "medical",
+        "needles",
+        "pathology",
+        "results",
+        "scan",
+        "surgery",
+        "terminal",
+        "waiting",
+        "weeks"
+      ]
+    },
+    {
+      "id": "3.5",
+      "domain_id": 3,
+      "domain_name": "Health, Medical Anxiety, Needles, Surgery, and Chronic or Terminal Illness",
+      "title": "Chronic, Unhealed, or Terminal Illness",
+      "situations": "Cancer progression, lifelong disability, recovering from addiction triggers in ER",
+      "pastoral_functions": [
+        "Healing",
+        "Comfort",
+        "Honest Lament",
+        "Strength"
+      ],
+      "scriptures": "2 Corinthians 12:7–10 (2 కొరింథీయులకు 12:7–10); Romans 8:35–39 ( రోమా 8:35–39); Philippians 1:21–24 ( ఫిలిపీయులకు 1:21–24); James 5:14–16 ( యాకోబు 5:14–16)",
+      "telugu_refs": [
+        "2 కొరింథీయులకు 12:7–10",
+        "రోమా 8:35–39",
+        "ఫిలిపీయులకు 1:21–24",
+        "యాకోబు 5:14–16"
+      ],
+      "application": "Pray boldly for healing through doctors or miracles, while anchoring your peace in Christ's sufficient grace and unbreakable love even if a cure does not come in this life.",
+      "guardrail": "",
+      "short_reply": "Pray boldly for healing through doctors or miracles, while anchoring your peace in Christ's sufficient grace and unbreakable love even if a cure does not come in this life.",
+      "keywords": [
+        "addiction",
+        "anxiety",
+        "cancer",
+        "chronic",
+        "disability",
+        "health",
+        "illness",
+        "lifelong",
+        "medical",
+        "needles",
+        "progression",
+        "recovering",
+        "surgery",
+        "terminal",
+        "triggers",
+        "unhealed"
+      ]
+    },
+    {
+      "id": "3.6",
+      "domain_id": 3,
+      "domain_name": "Health, Medical Anxiety, Needles, Surgery, and Chronic or Terminal Illness",
+      "title": "Avoiding Doctors Out of Fear or Religious Medicine-Rejection",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Gentle Conviction"
+      ],
+      "scriptures": "Matthew 9:12 ( మత్తయి 9:12); 1 Timothy 5:23 (1 5:23); Luke తిమోతికి 10:34 ( 10:34); 1 లూకా Corinthians 6:19–20 (1 కొరింథీయులకు 6:19–20)",
+      "telugu_refs": [
+        "మత్తయి 9:12",
+        "1 కొరింథీయులకు 6:19–20"
+      ],
+      "application": "Jesus affirmed that the sick need a physician, and Paul prescribed practical remedies for Timothy's ailments. Seeking timely medical treatment is wise stewardship, never unbelief.",
+      "guardrail": "",
+      "short_reply": "Jesus affirmed that the sick need a physician, and Paul prescribed practical remedies for Timothy's ailments. Seeking timely medical treatment is wise stewardship, never unbelief.",
+      "keywords": [
+        "anxiety",
+        "avoiding",
+        "chronic",
+        "doctors",
+        "fear",
+        "health",
+        "illness",
+        "medical",
+        "medicine-rejection",
+        "needles",
+        "out",
+        "religious",
+        "surgery",
+        "terminal"
+      ]
+    },
+    {
+      "id": "3.7",
+      "domain_id": 3,
+      "domain_name": "Health, Medical Anxiety, Needles, Surgery, and Chronic or Terminal Illness",
+      "title": "Family Caregiver Burnout & Gendered Care Isolation",
+      "situations": "Adult children or spouses carrying hospital care alone",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Protection & Boundaries"
+      ],
+      "scriptures": "Matthew 11:28 ( మత్తయి 11:28); Mark 6:31 ( 6:31); మారు్క Galatians 6:2 ( 6:2); గలతీయులకు Exodus 18:13–23 ( నిర్గమకాండము 18:13–23)",
+      "telugu_refs": [
+        "మత్తయి 11:28",
+        "నిర్గమకాండము 18:13–23"
+      ],
+      "application": "Physical limits are creaturely, not moral failures; you are a caregiver, not the Savior. Share care rotations fairly across sons and daughters alike and ask for respite before exhaustion breaks you.",
+      "guardrail": "",
+      "short_reply": "Physical limits are creaturely, not moral failures; you are a caregiver, not the Savior. Share care rotations fairly across sons and daughters alike and ask for respite before exhaustion breaks you.",
+      "keywords": [
+        "adult",
+        "alone",
+        "anxiety",
+        "burnout",
+        "care",
+        "caregiver",
+        "carrying",
+        "children",
+        "chronic",
+        "family",
+        "gendered",
+        "health",
+        "hospital",
+        "illness",
+        "isolation",
+        "medical",
+        "needles",
+        "spouses",
+        "surgery",
+        "terminal"
+      ]
+    },
+    {
+      "id": "4.1",
+      "domain_id": 4,
+      "domain_name": "Academic Pressure, High-Stakes Exams, Driving Tests, and Student Despair",
+      "title": "Driving Tests, Licensing Exams & Practical Skill Nerves",
+      "situations": "First-Report Distinct: trembling hands behind the wheel, fear of failing a practical test",
+      "pastoral_functions": [
+        "Comfort",
+        "Strength",
+        "Wisdom"
+      ],
+      "scriptures": "Isaiah 41:10 ( యిెషయా 41:10); 2 Timothy 1:7 (2 1:7); తిమోతికి Proverbs 3:5–6 ( 3:5–6) సామెతలు",
+      "telugu_refs": [
+        "యిెషయా 41:10"
+      ],
+      "application": "God grants power, love, and a sound mind/self-discipline (not /cowardice) పిరికితనము so nervous hands can stay focused and alert. Practice diligently, pray briefly before starting the engine, and remember a retest is an ordinary inconvenience, not a verdict on your life.",
+      "guardrail": "",
+      "short_reply": "God grants power, love, and a sound mind/self-discipline (not /cowardice) పిరికితనము so nervous hands can stay focused and alert.",
+      "keywords": [
+        "academic",
+        "behind",
+        "despair",
+        "driving",
+        "exams",
+        "failing",
+        "fear",
+        "hands",
+        "high-stakes",
+        "licensing",
+        "nerves",
+        "practical",
+        "pressure",
+        "skill",
+        "student",
+        "test",
+        "tests",
+        "trembling",
+        "wheel"
+      ]
+    },
+    {
+      "id": "4.2",
+      "domain_id": 4,
+      "domain_name": "Academic Pressure, High-Stakes Exams, Driving Tests, and Student Despair",
+      "title": "High-Stakes Board & Entrance Exam Panic",
+      "situations": "Intermediate IPE, EAMCET, NEET, JEE, medical/law finals; going blank in the exam hall",
+      "pastoral_functions": [
+        "Comfort",
+        "Strength",
+        "Wisdom"
+      ],
+      "scriptures": "Philippians 4:6–7 ( 4:6–7); ఫిలిపీయులకు John 14:27 ( యోహాను 14:27); James 1:5 ( 1:5); Psalm యాకోబు 56:3–4 ( 56:3–4) కీర్తనలు",
+      "telugu_refs": [
+        "యోహాను 14:27"
+      ],
+      "application": "Do not stake your entire future on one exam sheet. Ask God for calm recall and steady nerves, knowing no exam can measure your worth before Him. Guardrail: Never treat prayer as a shortcut to skip studying or a guarantee of miracle marks.",
+      "guardrail": "Never treat prayer as a shortcut to skip studying or a guarantee of miracle marks.",
+      "short_reply": "Do not stake your entire future on one exam sheet. Ask God for calm recall and steady nerves, knowing no exam can measure your worth before Him.",
+      "keywords": [
+        "academic",
+        "blank",
+        "board",
+        "despair",
+        "driving",
+        "eamcet",
+        "entrance",
+        "exam",
+        "exams",
+        "finals",
+        "going",
+        "hall",
+        "high-stakes",
+        "intermediate",
+        "ipe",
+        "jee",
+        "law",
+        "medical",
+        "neet",
+        "panic",
+        "pressure",
+        "student",
+        "tests"
+      ]
+    },
+    {
+      "id": "4.3",
+      "domain_id": 4,
+      "domain_name": "Academic Pressure, High-Stakes Exams, Driving Tests, and Student Despair",
+      "title": "Failing an Exam After Studying Hard & Praying",
+      "situations": "",
+      "pastoral_functions": [
+        "Honest Lament",
+        "Comfort",
+        "Wisdom"
+      ],
+      "scriptures": "Psalm 42:5, 11 ( కీర్తనలు 42:5, 11); Isaiah 55:8–9 ( యిెషయా 55:8–9); James 1:2–4 ( 1:2–4) యాకోబు",
+      "telugu_refs": [
+        "కీర్తనలు 42:5, 11",
+        "యిెషయా 55:8–9"
+      ],
+      "application": "Bring bitter disappointment honestly to God—He did not break a contract, because faith is not a vending machine. Grieve the setback, review study methods with a mentor, and take the supplementary or alternative route with dignity.",
+      "guardrail": "",
+      "short_reply": "Bring bitter disappointment honestly to God—He did not break a contract, because faith is not a vending machine. Grieve the setback, review study methods with a mentor, and take the supplementary or alternative route with dignity.",
+      "keywords": [
+        "academic",
+        "despair",
+        "driving",
+        "exam",
+        "exams",
+        "failing",
+        "hard",
+        "high-stakes",
+        "praying",
+        "pressure",
+        "student",
+        "studying",
+        "tests"
+      ]
+    },
+    {
+      "id": "4.4",
+      "domain_id": 4,
+      "domain_name": "Academic Pressure, High-Stakes Exams, Driving Tests, and Student Despair",
+      "title": "Drop-Year Loneliness & Relatives' Stigma",
+      "situations": "NEET/JEE/EAMCET repeater burnout, friends moving ahead, PG isolation",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Strength"
+      ],
+      "scriptures": "Psalm 37:23–24 ( 37:23–24); కీర్తనలు Proverbs 17:17 ( 17:17); సామెతలు Hebrews 12:1–2 ( 12:1–2) హె్రయులకు",
+      "telugu_refs": [],
+      "application": "Your identity is not \"the dropper\". Build one honest friendship (such as campus UESI/ICEU fellowship), keep non-academic rhythms alive, and change your study strategy rather than grinding blindly in isolation.",
+      "guardrail": "",
+      "short_reply": "Your identity is not \"the dropper\". Build one honest friendship (such as campus UESI/ICEU fellowship), keep non-academic rhythms alive, and change your study strategy rather than grinding blindly in isolation.",
+      "keywords": [
+        "academic",
+        "ahead",
+        "burnout",
+        "despair",
+        "driving",
+        "drop-year",
+        "eamcet",
+        "exams",
+        "friends",
+        "high-stakes",
+        "isolation",
+        "jee",
+        "loneliness",
+        "moving",
+        "neet",
+        "pressure",
+        "relatives'",
+        "repeater",
+        "stigma",
+        "student",
+        "tests"
+      ]
+    },
+    {
+      "id": "4.5",
+      "domain_id": 4,
+      "domain_name": "Academic Pressure, High-Stakes Exams, Driving Tests, and Student Despair",
+      "title": "Parental Academic Pressure & Sibling/Cousin Comparison",
+      "situations": "Convicting parents & comforting teens",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Healing",
+        "Wisdom"
+      ],
+      "scriptures": "Colossians 3:21 ( 3:21); కొలొస్సయులకు Ephesians 6:4 ( 6:4); ఎఫెసీయులకు Proverbs 3:3–4 ( 3:3–4); సామెతలు Psalm 139:14 ( కీర్తనలు 139:14)",
+      "telugu_refs": [
+        "కీర్తనలు 139:14"
+      ],
+      "application": "To parents: Constant mark comparisons and \"trophy-child\" pressure provoke discouragement ( ); మనసు్సకు్రంగకుండునట్ల your child is not your report card. To students: You are fearfully and wonderfully made regardless of your rank.",
+      "guardrail": "",
+      "short_reply": "To parents: Constant mark comparisons and \"trophy-child\" pressure provoke discouragement ( ); మనసు్సకు్రంగకుండునట్ల your child is not your report card. To students: You are fearfully and wonderfully made regardless of your rank.",
+      "keywords": [
+        "academic",
+        "comforting",
+        "comparison",
+        "convicting",
+        "cousin",
+        "despair",
+        "driving",
+        "exams",
+        "high-stakes",
+        "parental",
+        "parents",
+        "pressure",
+        "sibling",
+        "student",
+        "teens",
+        "tests"
+      ]
+    },
+    {
+      "id": "4.6",
+      "domain_id": 4,
+      "domain_name": "Academic Pressure, High-Stakes Exams, Driving Tests, and Student Despair",
+      "title": "Temptation to Cheat, Copy, or Use Leaked Papers",
+      "situations": "Sin/Trap: exam shortcuts, SSC/TSPSC leak scandals",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Wisdom"
+      ],
+      "scriptures": "Proverbs 11:1, 3, 18 ( 11:1, 3, 18); సామెతలు Proverbs 19:1, 22 ( 19:1, 22); సామెతలు Luke 16:10 ( లూకా 16:10)",
+      "telugu_refs": [
+        "లూకా 16:10"
+      ],
+      "application": "Dishonest scales and deceptive shortcuts destroy integrity. An honest average score honors God far more than a fraudulent distinction.",
+      "guardrail": "",
+      "short_reply": "Dishonest scales and deceptive shortcuts destroy integrity. An honest average score honors God far more than a fraudulent distinction.",
+      "keywords": [
+        "academic",
+        "cheat",
+        "copy",
+        "despair",
+        "driving",
+        "exam",
+        "exams",
+        "high-stakes",
+        "leak",
+        "leaked",
+        "papers",
+        "pressure",
+        "scandals",
+        "shortcuts",
+        "ssc",
+        "student",
+        "temptation",
+        "tests",
+        "tspsc",
+        "use"
+      ]
+    },
+    {
+      "id": "4.7",
+      "domain_id": 4,
+      "domain_name": "Academic Pressure, High-Stakes Exams, Driving Tests, and Student Despair",
+      "title": "Hostel Ragging, Bullying & Acute Exam-Result Suicidal Despair",
+      "situations": "Protection/Crisis: TGBIE/BIEAP results panic, coaching-hostel trauma",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Honest Lament",
+        "Healing"
+      ],
+      "scriptures": "1 Kings 19:4–8 (1 19:4–8); Psalm రాజులు 88:1–2, 13 ( కీర్తనలు 88:1–2, 13); 2 Corinthians 1:8–9 (2 1:8–9); కొరింథీయులకు Psalm 34:18 ( కీర్తనలు 34:18); Proverbs 11:14 ( 11:14) సామెతలు",
+      "telugu_refs": [
+        "కీర్తనలు 88:1–2, 13",
+        "కీర్తనలు 34:18"
+      ],
+      "application": "Even Elijah and Paul reached utter despair of life; God answered with physical rest, gentle care, and companions—never shame. Your life is infinitely more precious than any mark. Immediate action: Tell a trusted adult, report ragging (1800-180-5522), and call Tele-MANAS 14416 or Manodarpan 8448440632 (or 112 in immediate danger).",
+      "guardrail": "",
+      "short_reply": "Even Elijah and Paul reached utter despair of life; God answered with physical rest, gentle care, and companions—never shame. Your life is infinitely more precious than any mark.",
+      "keywords": [
+        "academic",
+        "acute",
+        "bieap",
+        "bullying",
+        "coaching-hostel",
+        "despair",
+        "driving",
+        "exam-result",
+        "exams",
+        "high-stakes",
+        "hostel",
+        "panic",
+        "pressure",
+        "ragging",
+        "results",
+        "student",
+        "suicidal",
+        "tests",
+        "tgbie",
+        "trauma"
+      ]
+    },
+    {
+      "id": "5.1",
+      "domain_id": 5,
+      "domain_name": "Work, Career, Toxic Bosses, Job Hunting, and Workplace Integrity",
+      "title": "Sunday-Night Dread & Long Seasons of Career Silence",
+      "situations": "Knot in stomach before Monday; praying years for a new path",
+      "pastoral_functions": [
+        "Strength",
+        "Honest Lament",
+        "Wisdom"
+      ],
+      "scriptures": "Joshua 1:9 ( యిెహోషువ 1:9); Psalm 27:1, 14 ( 27:1, 14); కీర్తనలు Proverbs 27:12 ( 27:12) సామెతలు",
+      "telugu_refs": [
+        "యిెహోషువ 1:9"
+      ],
+      "application": "God goes with you into Monday morning. Persistent dread can be both a classroom of faithful waiting and a prudent warning sign to set boundaries or plan a healthy transition.",
+      "guardrail": "",
+      "short_reply": "God goes with you into Monday morning. Persistent dread can be both a classroom of faithful waiting and a prudent warning sign to set boundaries or plan a healthy transition.",
+      "keywords": [
+        "before",
+        "bosses",
+        "career",
+        "dread",
+        "hunting",
+        "integrity",
+        "job",
+        "knot",
+        "long",
+        "monday",
+        "new",
+        "path",
+        "praying",
+        "seasons",
+        "silence",
+        "stomach",
+        "sunday-night",
+        "toxic",
+        "work",
+        "workplace",
+        "years"
+      ]
+    },
+    {
+      "id": "5.2",
+      "domain_id": 5,
+      "domain_name": "Work, Career, Toxic Bosses, Job Hunting, and Workplace Integrity",
+      "title": "Rude, Micromanaging, Yelling, or Toxic Bosses",
+      "situations": "Including harsh ministry/Christian-comp any leaders",
+      "pastoral_functions": [
+        "Strength",
+        "Wisdom",
+        "Protection & Boundaries"
+      ],
+      "scriptures": "Colossians 3:23–25 ( కొలొస్సయులకు 3:23–25); Luke 6:28 ( 6:28); 1 Peter లూకా 2:18–23 (1 పేతురు 2:18–23); Proverbs 22:3 ( 22:3) సామెతలు",
+      "telugu_refs": [
+        "కొలొస్సయులకు 3:23–25",
+        "1 పేతురు 2:18–23"
+      ],
+      "application": "You ultimately serve Christ, not a boss's unstable mood; God holds unjust superiors accountable without favoritism (Col 3:25). Pray for them without letting them define your worth. Guardrail: 1 Peter 2:18 and Romans 13:1 do not forbid reporting harassment, taking earned PTO, or resigning from an abusive job.",
+      "guardrail": "1 Peter 2:18 and Romans 13:1 do not forbid reporting harassment, taking earned PTO, or resigning from an abusive job.",
+      "short_reply": "You ultimately serve Christ, not a boss's unstable mood; God holds unjust superiors accountable without favoritism (Col 3:25). Pray for them without letting them define your worth.",
+      "keywords": [
+        "any",
+        "bosses",
+        "career",
+        "christian-comp",
+        "harsh",
+        "hunting",
+        "including",
+        "integrity",
+        "job",
+        "leaders",
+        "micromanaging",
+        "ministry",
+        "rude",
+        "toxic",
+        "work",
+        "workplace",
+        "yelling"
+      ]
+    },
+    {
+      "id": "5.3",
+      "domain_id": 5,
+      "domain_name": "Work, Career, Toxic Bosses, Job Hunting, and Workplace Integrity",
+      "title": "Workplace Blame-Shifting, Covering Mistakes & Office Gossip",
+      "situations": "Sin/Trap: pinning delays on a coworker, \"venting\" fests, eye-rolling",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Healing",
+        "Wisdom"
+      ],
+      "scriptures": "Proverbs 28:13 ( 28:13); సామెతలు Ephesians 4:25, 29 ( 4:25, 29); ఎఫెసీయులకు 1 Peter 2:11 (1 పేతురు 2:11)",
+      "telugu_refs": [
+        "1 పేతురు 2:11"
+      ],
+      "application": "Covering up your own shortcomings by shifting blame onto colleagues erodes character; confessing honestly brings mercy. \"Venting\" about bosses or peers often plants bitterness—turn snark into prayer.",
+      "guardrail": "",
+      "short_reply": "Covering up your own shortcomings by shifting blame onto colleagues erodes character; confessing honestly brings mercy. \"Venting\" about bosses or peers often plants bitterness—turn snark into prayer.",
+      "keywords": [
+        "blame-shifting",
+        "bosses",
+        "career",
+        "covering",
+        "coworker",
+        "delays",
+        "eye-rolling",
+        "fests",
+        "gossip",
+        "hunting",
+        "integrity",
+        "job",
+        "mistakes",
+        "office",
+        "pinning",
+        "toxic",
+        "venting",
+        "work",
+        "workplace"
+      ]
+    },
+    {
+      "id": "5.4",
+      "domain_id": 5,
+      "domain_name": "Work, Career, Toxic Bosses, Job Hunting, and Workplace Integrity",
+      "title": "Workplace Imposter Syndrome & Presentation Fear",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Strength",
+        "Wisdom"
+      ],
+      "scriptures": "Exodus 3:12 ( 3:12); 1 నిర్గమకాండము Corinthians 15:10 (1 15:10); 2 కొరింథీయులకు Corinthians 3:5–6 (2 3:5–6) కొరింథీయులకు",
+      "telugu_refs": [],
+      "application": "Moses, Gideon, and Jeremiah felt utterly inadequate—God answered not with flattery, but with \"I will be with you\". Shift from proving yourself to faithful stewardship of today's assignment.",
+      "guardrail": "",
+      "short_reply": "Moses, Gideon, and Jeremiah felt utterly inadequate—God answered not with flattery, but with \"I will be with you\". Shift from proving yourself to faithful stewardship of today's assignment.",
+      "keywords": [
+        "bosses",
+        "career",
+        "fear",
+        "hunting",
+        "imposter",
+        "integrity",
+        "job",
+        "presentation",
+        "syndrome",
+        "toxic",
+        "work",
+        "workplace"
+      ]
+    },
+    {
+      "id": "5.5",
+      "domain_id": 5,
+      "domain_name": "Work, Career, Toxic Bosses, Job Hunting, and Workplace Integrity",
+      "title": "Prolonged Job Hunting, Ghosting, Layoffs & TGPSC/APPSC Delays",
+      "situations": "Plus IT LPA package comparison envy",
+      "pastoral_functions": [
+        "Honest Lament",
+        "Comfort",
+        "Wisdom"
+      ],
+      "scriptures": "Psalm 23:1–4 ( కీర్తనలు 23:1–4); Psalm 73:2–14, 25–26 ( కీర్తనలు 73:2–14, 25–26); Proverbs 19:21 ( 19:21); సామెతలు James 1:2–5 ( యాకోబు 1:2–5)",
+      "telugu_refs": [
+        "కీర్తనలు 23:1–4",
+        "కీర్తనలు 73:2–14, 25–26",
+        "యాకోబు 1:2–5"
+      ],
+      "application": "Being ghosted or delayed by halted government notifications hurts deeply; bring that ache honestly to God like Asaph in Psalm 73 when nonbelievers seem to cruise into dream roles. Resist measuring your worth by salary packages while combining prayer with practical reskilling and networking.",
+      "guardrail": "",
+      "short_reply": "Being ghosted or delayed by halted government notifications hurts deeply; bring that ache honestly to God like Asaph in Psalm 73 when nonbelievers seem to cruise into dream roles.",
+      "keywords": [
+        "appsc",
+        "bosses",
+        "career",
+        "comparison",
+        "delays",
+        "envy",
+        "ghosting",
+        "hunting",
+        "integrity",
+        "job",
+        "layoffs",
+        "lpa",
+        "package",
+        "plus",
+        "prolonged",
+        "tgpsc",
+        "toxic",
+        "work",
+        "workplace"
+      ]
+    },
+    {
+      "id": "5.6",
+      "domain_id": 5,
+      "domain_name": "Work, Career, Toxic Bosses, Job Hunting, and Workplace Integrity",
+      "title": "Working Sunday Shifts & Church-Attendance Guilt",
+      "situations": "Nurses, doctors, retail, rotational IT shifts, firefighters",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Freedom from Legalism"
+      ],
+      "scriptures": "Mark 2:27–28 ( మారు్క 2:27–28); Romans 14:5–6 ( 14:5–6); రోమా Colossians 2:16–17 ( కొలొస్సయులకు 2:16–17); Acts 20:7 ( అపొస్తలులకార్యములు 20:7)",
+      "telugu_refs": [
+        "మారు్క 2:27–28",
+        "కొలొస్సయులకు 2:16–17",
+        "అపొస్తలులకార్యములు 20:7"
+      ],
+      "application": "Working a necessary Sunday shift is not a sin; Sabbath was made for humanity as a gift of rest, not a legal cage. Ask respectfully for shift accommodations where feasible, attend an evening or midweek service, and guard another full day for rest and worship.",
+      "guardrail": "",
+      "short_reply": "Working a necessary Sunday shift is not a sin; Sabbath was made for humanity as a gift of rest, not a legal cage. Ask respectfully for shift accommodations where feasible, attend an evening or midweek service, and guard another full day for rest and worship.",
+      "keywords": [
+        "bosses",
+        "career",
+        "church-attendance",
+        "doctors",
+        "firefighters",
+        "guilt",
+        "hunting",
+        "integrity",
+        "job",
+        "nurses",
+        "retail",
+        "rotational",
+        "shifts",
+        "sunday",
+        "toxic",
+        "work",
+        "working",
+        "workplace"
+      ]
+    },
+    {
+      "id": "5.7",
+      "domain_id": 5,
+      "domain_name": "Work, Career, Toxic Bosses, Job Hunting, and Workplace Integrity",
+      "title": "Pressure to Lie, Bribe, or Falsify Work Records",
+      "situations": "Sin/Trap & Boundary: ethical courage at work",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Protection & Boundaries"
+      ],
+      "scriptures": "Acts 5:29 ( అపొస్తలుల 5:29); కార్యములు Proverbs 11:1, 3 ( 11:1, 3); సామెతలు Romans 13:5 ( రోమా 13:5) IRV)",
+      "telugu_refs": [
+        "అపొస్తలుల 5:29",
+        "రోమా 13:5"
+      ],
+      "application": "Respect for managers stops where dishonesty or harm begins: \"We must obey God rather than men\". Turning down corrupt industries or fraudulent sign-offs may cost short-term gain, yet keeps your conscience clean before God.",
+      "guardrail": "",
+      "short_reply": "Respect for managers stops where dishonesty or harm begins: \"We must obey God rather than men\". Turning down corrupt industries or fraudulent sign-offs may cost short-term gain, yet keeps your conscience clean before God.",
+      "keywords": [
+        "bosses",
+        "boundary",
+        "bribe",
+        "career",
+        "courage",
+        "ethical",
+        "falsify",
+        "hunting",
+        "integrity",
+        "job",
+        "lie",
+        "pressure",
+        "records",
+        "toxic",
+        "work",
+        "workplace"
+      ]
+    },
+    {
+      "id": "6.1",
+      "domain_id": 6,
+      "domain_name": "Money, Rent Stress, Debt Traps, Chit Funds, Gambling, and Predatory Loan Apps",
+      "title": "Paycheck-to-Paychec k Rent Stress & Ashamed to Ask God for Money",
+      "situations": "First-Report Distinct: zero margin after rent/car repair",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Strength"
+      ],
+      "scriptures": "Matthew 6:11, 25–34 ( 6:11, 25–34); మత్తయి Philippians 4:19 ( 4:19); ఫిలిపీయులకు Proverbs 30:8–9 ( 30:8–9) సామెతలు",
+      "telugu_refs": [],
+      "application": "Never feel ashamed asking God for rent or groceries—Jesus explicitly taught us to pray for daily bread. Pair daily trust with strict budgeting and honest community support. Guardrail: God promises daily care and presence, not guaranteed luxury.",
+      "guardrail": "God promises daily care and presence, not guaranteed luxury.",
+      "short_reply": "Never feel ashamed asking God for rent or groceries—Jesus explicitly taught us to pray for daily bread. Pair daily trust with strict budgeting and honest community support.",
+      "keywords": [
+        "apps",
+        "ashamed",
+        "ask",
+        "car",
+        "chit",
+        "debt",
+        "funds",
+        "gambling",
+        "god",
+        "loan",
+        "margin",
+        "money",
+        "paycheck-to-paychec",
+        "predatory",
+        "rent",
+        "repair",
+        "stress",
+        "traps",
+        "zero"
+      ]
+    },
+    {
+      "id": "6.2",
+      "domain_id": 6,
+      "domain_name": "Money, Rent Stress, Debt Traps, Chit Funds, Gambling, and Predatory Loan Apps",
+      "title": "Middle-Class EMI Stretch, Medical-Bill & Gold-Loan Burden",
+      "situations": "Telangana/AP housing/medical/school -fee debt",
+      "pastoral_functions": [
+        "Wisdom",
+        "Comfort",
+        "Gentle Conviction"
+      ],
+      "scriptures": "Proverbs 22:7, 26–27 ( 22:7, 26–27); సామెతలు Hebrews 13:5–6 ( 13:5–6); హె్రయులకు Proverbs 24:27 ( 24:27) సామెతలు",
+      "telugu_refs": [],
+      "application": "Borrowing binds future freedom (\"the borrower is slave to the lender\") and reckless guarantees put your home at risk, so live by realistic need rather than pin-code prestige. When unavoidable medical debt hits, lean on church community and transparent repayment plans.",
+      "guardrail": "",
+      "short_reply": "Borrowing binds future freedom (\"the borrower is slave to the lender\") and reckless guarantees put your home at risk, so live by realistic need rather than pin-code prestige.",
+      "keywords": [
+        "-fee",
+        "apps",
+        "burden",
+        "chit",
+        "debt",
+        "emi",
+        "funds",
+        "gambling",
+        "gold-loan",
+        "housing",
+        "loan",
+        "medical",
+        "medical-bill",
+        "middle-class",
+        "money",
+        "predatory",
+        "rent",
+        "school",
+        "stress",
+        "stretch",
+        "telangana",
+        "traps"
+      ]
+    },
+    {
+      "id": "6.3",
+      "domain_id": 6,
+      "domain_name": "Money, Rent Stress, Debt Traps, Chit Funds, Gambling, and Predatory Loan Apps",
+      "title": "Online Betting Apps, Gambling & Get-Rich-Quick Debt",
+      "situations": "Sin/Trap: fantasy/betting apps, quick-money shortcuts, lifestyle loans",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Wisdom",
+        "Healing"
+      ],
+      "scriptures": "Proverbs 13:11 ( 13:11); సామెతలు Proverbs 28:19–22 ( 28:19–22); 1 సామెతలు Timothy 6:9–10 (1 6:9–10); 1 తిమోతికి Corinthians 10:13 (1 10:13) కొరింథీయులకు",
+      "telugu_refs": [],
+      "application": "Hasty, easy-money traps plunge people into ruin and pierce them with griefs; honest wealth grows little by little through patient work. If addicted, break secrecy immediately—God provides a way of escape through confession, accountability, and counseling.",
+      "guardrail": "",
+      "short_reply": "Hasty, easy-money traps plunge people into ruin and pierce them with griefs; honest wealth grows little by little through patient work.",
+      "keywords": [
+        "apps",
+        "betting",
+        "chit",
+        "debt",
+        "fantasy",
+        "funds",
+        "gambling",
+        "get-rich-quick",
+        "lifestyle",
+        "loan",
+        "loans",
+        "money",
+        "online",
+        "predatory",
+        "quick-money",
+        "rent",
+        "shortcuts",
+        "stress",
+        "traps"
+      ]
+    },
+    {
+      "id": "6.4",
+      "domain_id": 6,
+      "domain_name": "Money, Rent Stress, Debt Traps, Chit Funds, Gambling, and Predatory Loan Apps",
+      "title": "Losing Savings in Chit-Fund Frauds or Financial Scams",
+      "situations": "Telangana/AP unregistered chit-fund collapses",
+      "pastoral_functions": [
+        "Honest Lament",
+        "Protection & Boundaries",
+        "Wisdom"
+      ],
+      "scriptures": "Psalm 10:17–18 ( 10:17–18); కీర్తనలు Proverbs 22:22–23 ( 22:22–23); సామెతలు Romans 13:3–4 ( రోమా 13:3–4); Matthew 6:19–21 ( మత్తయి 6:19–21)",
+      "telugu_refs": [
+        "రోమా 13:3–4",
+        "మత్తయి 6:19–21"
+      ],
+      "application": "Losing hard-earned family savings to fraud is a devastating injustice; God sees and opposes cheaters. Filing police complaints and pursuing legal recovery aligns with Romans 13:3–4 while guarding your heart from consuming vengeance.",
+      "guardrail": "",
+      "short_reply": "Losing hard-earned family savings to fraud is a devastating injustice; God sees and opposes cheaters. Filing police complaints and pursuing legal recovery aligns with Romans 13:3–4 while guarding your heart from consuming vengeance.",
+      "keywords": [
+        "apps",
+        "chit",
+        "chit-fund",
+        "collapses",
+        "debt",
+        "financial",
+        "frauds",
+        "funds",
+        "gambling",
+        "loan",
+        "losing",
+        "money",
+        "predatory",
+        "rent",
+        "savings",
+        "scams",
+        "stress",
+        "telangana",
+        "traps",
+        "unregistered"
+      ]
+    },
+    {
+      "id": "6.5",
+      "domain_id": 6,
+      "domain_name": "Money, Rent Stress, Debt Traps, Chit Funds, Gambling, and Predatory Loan Apps",
+      "title": "Predatory 7-Day Loan-App Blackmail & Contact-List Extortion",
+      "situations": "Protection/Crisis: fake RBI notices, morphed photos, suicidal shame",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Comfort",
+        "Wisdom"
+      ],
+      "scriptures": "Psalm 72:14 ( కీర్తనలు 72:14); Psalm 34:18 ( 34:18); కీర్తనలు Ephesians 5:11 ( 5:11); ఎఫెసీయులకు Proverbs 28:13 ( 28:13); సామెతలు Romans 13:3–4 ( రోమా 13:3–4)",
+      "telugu_refs": [
+        "కీర్తనలు 72:14",
+        "రోమా 13:3–4"
+      ],
+      "application": "Illegal 7-day loan apps weaponize fear, shame, and artificial urgency—they are the criminals committing extortion. Expose the darkness by telling trusted family, proactively warning contacts of a cyber-extortion data breach, reporting immediately to Cyber Crime 1930, and calling Tele-MANAS 14416 if shame feels unbearable.",
+      "guardrail": "",
+      "short_reply": "Illegal 7-day loan apps weaponize fear, shame, and artificial urgency—they are the criminals committing extortion.",
+      "keywords": [
+        "7-day",
+        "apps",
+        "blackmail",
+        "chit",
+        "contact-list",
+        "debt",
+        "extortion",
+        "fake",
+        "funds",
+        "gambling",
+        "loan",
+        "loan-app",
+        "money",
+        "morphed",
+        "notices",
+        "photos",
+        "predatory",
+        "rbi",
+        "rent",
+        "shame",
+        "stress",
+        "suicidal",
+        "traps"
+      ]
+    },
+    {
+      "id": "6.6",
+      "domain_id": 6,
+      "domain_name": "Money, Rent Stress, Debt Traps, Chit Funds, Gambling, and Predatory Loan Apps",
+      "title": "Tithing Guilt & Prosperity \"Seed-Faith\" Coercion",
+      "situations": "",
+      "pastoral_functions": [
+        "Freedom from Legalism",
+        "Wisdom"
+      ],
+      "scriptures": "2 Corinthians 9:6–7 (2 9:6–7); 2 కొరింథీయులకు Corinthians 8:12 (2 8:12); కొరింథీయులకు Acts 20:35 ( అపొస్తలుల 20:35) కార్యములు IRV)",
+      "telugu_refs": [
+        "అపొస్తలుల 20:35"
+      ],
+      "application": "New Covenant giving flows from gratitude, never fear of a Malachi 3 curse or pressure to \"buy a breakthrough\". God accepts what you give cheerfully from what you actually have.",
+      "guardrail": "",
+      "short_reply": "New Covenant giving flows from gratitude, never fear of a Malachi 3 curse or pressure to \"buy a breakthrough\". God accepts what you give cheerfully from what you actually have.",
+      "keywords": [
+        "apps",
+        "chit",
+        "coercion",
+        "debt",
+        "funds",
+        "gambling",
+        "guilt",
+        "loan",
+        "money",
+        "predatory",
+        "prosperity",
+        "rent",
+        "seed-faith",
+        "stress",
+        "tithing",
+        "traps"
+      ]
+    },
+    {
+      "id": "6.7",
+      "domain_id": 6,
+      "domain_name": "Money, Rent Stress, Debt Traps, Chit Funds, Gambling, and Predatory Loan Apps",
+      "title": "Covetousness, Lifestyle Comparison & Greed",
+      "situations": "Sin/Trap: buying status gadgets on credit, envying wealthier families",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Healing"
+      ],
+      "scriptures": "Luke 12:15 ( లూకా 12:15); Hebrews 13:5 ( 13:5); హె్రయులకు Ecclesiastes 5:10 ( 5:10); 1 Timothy ప్రసంగి 6:6–10 (1 తిమోతికి 6:6–10)",
+      "telugu_refs": [
+        "లూకా 12:15",
+        "1 తిమోతికి 6:6–10"
+      ],
+      "application": "Life does not consist in the abundance of possessions, and whoever loves money never has enough. Contentment grows from resting in God's unchanging \"I will never leave you\" rather than chasing the next upgrade.",
+      "guardrail": "",
+      "short_reply": "Life does not consist in the abundance of possessions, and whoever loves money never has enough. Contentment grows from resting in God's unchanging \"I will never leave you\" rather than chasing the next upgrade.",
+      "keywords": [
+        "apps",
+        "buying",
+        "chit",
+        "comparison",
+        "covetousness",
+        "credit",
+        "debt",
+        "envying",
+        "families",
+        "funds",
+        "gadgets",
+        "gambling",
+        "greed",
+        "lifestyle",
+        "loan",
+        "money",
+        "predatory",
+        "rent",
+        "status",
+        "stress",
+        "traps",
+        "wealthier"
+      ]
+    },
+    {
+      "id": "7.1",
+      "domain_id": 7,
+      "domain_name": "Everyday Marriage Friction, Parenting Temper, and Home Reconciliation",
+      "title": "Silly Spousal Fights, Chores/Dishes & Sulking",
+      "situations": "",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Wisdom",
+        "Healing"
+      ],
+      "scriptures": "Ephesians 4:26–27, 32 ( ఎఫెసీయులకు 4:26–27, 32); Proverbs 15:1 ( 15:1); సామెతలు Proverbs 19:11 ( 19:11) సామెతలు",
+      "telugu_refs": [
+        "ఎఫెసీయులకు 4:26–27, 32"
+      ],
+      "application": "Address irritation before sundown so sulking does not give the enemy a foothold. Choose to lose a petty argument rather than wound your partner—small acts of practical kindness soften stubborn pride.",
+      "guardrail": "",
+      "short_reply": "Address irritation before sundown so sulking does not give the enemy a foothold. Choose to lose a petty argument rather than wound your partner—small acts of practical kindness soften stubborn pride.",
+      "keywords": [
+        "chores",
+        "dishes",
+        "fights",
+        "friction",
+        "home",
+        "marriage",
+        "parenting",
+        "reconciliation",
+        "silly",
+        "spousal",
+        "sulking",
+        "temper"
+      ]
+    },
+    {
+      "id": "7.2",
+      "domain_id": 7,
+      "domain_name": "Everyday Marriage Friction, Parenting Temper, and Home Reconciliation",
+      "title": "Fighting on the Way to Church & Sunday-Lobby Hypocrisy",
+      "situations": "Sin/Trap: yelling in the car, faking smiles at church",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Healing"
+      ],
+      "scriptures": "Matthew 5:23–24 ( 5:23–24); 1 మత్తయి Peter 3:7 (1 పేతురు 3:7); 1 John 1:9 (1 1:9) యోహాను IRV)",
+      "telugu_refs": [
+        "1 పేతురు 3:7"
+      ],
+      "application": "Jesus values genuine reconciliation at home above polished outward worship. Pause even in the church parking lot, own your harsh words simply, and enter worship honestly rather than wearing a mask.",
+      "guardrail": "",
+      "short_reply": "Jesus values genuine reconciliation at home above polished outward worship. Pause even in the church parking lot, own your harsh words simply, and enter worship honestly rather than wearing a mask.",
+      "keywords": [
+        "car",
+        "church",
+        "faking",
+        "fighting",
+        "friction",
+        "home",
+        "hypocrisy",
+        "marriage",
+        "parenting",
+        "reconciliation",
+        "smiles",
+        "sunday-lobby",
+        "temper",
+        "way",
+        "yelling"
+      ]
+    },
+    {
+      "id": "7.3",
+      "domain_id": 7,
+      "domain_name": "Everyday Marriage Friction, Parenting Temper, and Home Reconciliation",
+      "title": "Losing Your Temper & Yelling at Your Children",
+      "situations": "Sin/Trap: snapping over toys, messes, homework, porridge",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Comfort",
+        "Healing"
+      ],
+      "scriptures": "James 1:19–20 ( 1:19–20); యాకోబు Ephesians 6:4 ( 6:4); ఎఫెసీయులకు Psalm 103:8–14 ( 103:8–14) కీర్తనలు",
+      "telugu_refs": [],
+      "application": "Human anger does not build godly righteousness in children. Kneeling down, looking your child in the eye, and apologizing unconditionally models the gospel far better than pretending parents never sin.",
+      "guardrail": "",
+      "short_reply": "Human anger does not build godly righteousness in children. Kneeling down, looking your child in the eye, and apologizing unconditionally models the gospel far better than pretending parents never sin.",
+      "keywords": [
+        "children",
+        "friction",
+        "home",
+        "homework",
+        "losing",
+        "marriage",
+        "messes",
+        "parenting",
+        "porridge",
+        "reconciliation",
+        "snapping",
+        "temper",
+        "toys",
+        "yelling"
+      ]
+    },
+    {
+      "id": "7.4",
+      "domain_id": 7,
+      "domain_name": "Everyday Marriage Friction, Parenting Temper, and Home Reconciliation",
+      "title": "Conditional Apologies & Blame-Shifting at Home",
+      "situations": "Sin/Trap: \"I'm sorry, BUT if you hadn't...\"",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Wisdom"
+      ],
+      "scriptures": "Proverbs 28:13 ( 28:13); సామెతలు Matthew 7:3–5 ( మత్తయి 7:3–5); James 5:16 ( 5:16) యాకోబు",
+      "telugu_refs": [
+        "మత్తయి 7:3–5"
+      ],
+      "application": "Shifting blame onto stress, childhood, or your spouse keeps the fight alive. Own the plank in your own eye cleanly, ask how deeply your words hurt, and back your apology with changed habits.",
+      "guardrail": "",
+      "short_reply": "Shifting blame onto stress, childhood, or your spouse keeps the fight alive. Own the plank in your own eye cleanly, ask how deeply your words hurt, and back your apology with changed habits.",
+      "keywords": [
+        "apologies",
+        "blame-shifting",
+        "but",
+        "conditional",
+        "friction",
+        "hadn't",
+        "home",
+        "i'm",
+        "marriage",
+        "parenting",
+        "reconciliation",
+        "sorry",
+        "temper",
+        "you"
+      ]
+    },
+    {
+      "id": "7.5",
+      "domain_id": 7,
+      "domain_name": "Everyday Marriage Friction, Parenting Temper, and Home Reconciliation",
+      "title": "Chronic Resentment, Bitterness & Refusing Sincere Apologies",
+      "situations": "Sin/Trap: score-keeping in normal marital friction",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Healing"
+      ],
+      "scriptures": "Ephesians 4:31–32 ( 4:31–32); ఎఫెసీయులకు Colossians 3:12–13 ( కొలొస్సయులకు 3:12–13); Matthew 18:21–22 ( మత్తయి 18:21–22); Hebrews 12:15 ( హె్రయులకు 12:15)",
+      "telugu_refs": [
+        "కొలొస్సయులకు 3:12–13",
+        "మత్తయి 18:21–22",
+        "హె్రయులకు 12:15"
+      ],
+      "application": "Everyday close life requires repeated forgiveness. Nursing grudges or hardening against grace spreads poisonous bitterness that defiles the whole home. Guardrail: Applies to ordinary human friction—never forces an abused spouse to drop safety boundaries.",
+      "guardrail": "Applies to ordinary human friction—never forces an abused spouse to drop safety boundaries.",
+      "short_reply": "Everyday close life requires repeated forgiveness. Nursing grudges or hardening against grace spreads poisonous bitterness that defiles the whole home.",
+      "keywords": [
+        "apologies",
+        "bitterness",
+        "chronic",
+        "friction",
+        "home",
+        "marital",
+        "marriage",
+        "normal",
+        "parenting",
+        "reconciliation",
+        "refusing",
+        "resentment",
+        "score-keeping",
+        "sincere",
+        "temper"
+      ]
+    },
+    {
+      "id": "7.6",
+      "domain_id": 7,
+      "domain_name": "Everyday Marriage Friction, Parenting Temper, and Home Reconciliation",
+      "title": "Control-Freak Perfectionism vs. Surrendered Parenting",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Comfort"
+      ],
+      "scriptures": "Luke 10:41–42 ( లూకా 10:41–42); Proverbs 19:21 ( 19:21); సామెతలు Galatians 5:22–23 ( 5:22–23) గలతీయులకు",
+      "telugu_refs": [
+        "లూకా 10:41–42"
+      ],
+      "application": "Anger over spilled food or messy rooms often masks an idol of control. Small daily surrenders—choosing patience over perfection—cultivate a peaceful home where kids see real grace.",
+      "guardrail": "",
+      "short_reply": "Anger over spilled food or messy rooms often masks an idol of control. Small daily surrenders—choosing patience over perfection—cultivate a peaceful home where kids see real grace.",
+      "keywords": [
+        "control-freak",
+        "friction",
+        "home",
+        "marriage",
+        "parenting",
+        "perfectionism",
+        "reconciliation",
+        "surrendered",
+        "temper"
+      ]
+    },
+    {
+      "id": "7.7",
+      "domain_id": 7,
+      "domain_name": "Everyday Marriage Friction, Parenting Temper, and Home Reconciliation",
+      "title": "Balancing Firm Discipline With Warm Nurture",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Gentle Conviction"
+      ],
+      "scriptures": "Ephesians 6:4 ( 6:4); ఎఫెసీయులకు Colossians 3:21 ( 3:21); కొలొస్సయులకు Hebrews 12:5–11 ( 12:5–11) హె్రయులకు",
+      "telugu_refs": [],
+      "application": "Avoid both harsh, belittling authoritarianism (which crushes children) and passive neglect (like Eli's sons in 1 Sam 3–4). Pair clear, consistent responsibility with abundant affection and encouragement.",
+      "guardrail": "",
+      "short_reply": "Avoid both harsh, belittling authoritarianism (which crushes children) and passive neglect (like Eli's sons in 1 Sam 3–4). Pair clear, consistent responsibility with abundant affection and encouragement.",
+      "keywords": [
+        "balancing",
+        "discipline",
+        "firm",
+        "friction",
+        "home",
+        "marriage",
+        "nurture",
+        "parenting",
+        "reconciliation",
+        "temper",
+        "warm"
+      ]
+    },
+    {
+      "id": "8.1",
+      "domain_id": 8,
+      "domain_name": "Singleness, Birthdays, Aging Milestones, and Infertility Grief",
+      "title": "Birthdays, Growing Older & Unmet Timeline Grief",
+      "situations": "First-Report Distinct: milestone birthdays, feeling behind peers",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Honest Lament"
+      ],
+      "scriptures": "Psalm 90:12–14 ( 90:12–14); కీర్తనలు Psalm 139:16 ( కీర్తనలు 139:16); Lamentations 3:22–24 ( విలాపవాక్యములు 3:22–24)",
+      "telugu_refs": [
+        "కీర్తనలు 139:16",
+        "విలాపవాక్యములు 3:22–24"
+      ],
+      "application": "Birthdays invite honest gratitude for life alongside asking God for a wise heart to number our days ( మా ). దినములులెకి్కంచుటకు Even when milestones arrive without hoped-for changes, God's mercies meet you fresh this morning.",
+      "guardrail": "",
+      "short_reply": "Birthdays invite honest gratitude for life alongside asking God for a wise heart to number our days ( మా ). దినములులెకి్కంచుటకు Even when milestones arrive without hoped-for changes, God's mercies meet you fresh this morning.",
+      "keywords": [
+        "aging",
+        "behind",
+        "birthdays",
+        "feeling",
+        "grief",
+        "growing",
+        "infertility",
+        "milestone",
+        "milestones",
+        "older",
+        "peers",
+        "singleness",
+        "timeline",
+        "unmet"
+      ]
+    },
+    {
+      "id": "8.2",
+      "domain_id": 8,
+      "domain_name": "Singleness, Birthdays, Aging Milestones, and Infertility Grief",
+      "title": "Prolonged Singleness Fatigue & Feeling Invisible at Church",
+      "situations": "30s/40s/50s singles crying under covers, church couple-centrism",
+      "pastoral_functions": [
+        "Honest Lament",
+        "Comfort",
+        "Dignity"
+      ],
+      "scriptures": "Isaiah 56:3–5 ( యిెషయా 56:3–5); Psalm 43:5 ( 43:5); కీర్తనలు Proverbs 13:12 ( 13:12); 1 సామెతలు Corinthians 7:32–35 (1 కొరింథీయులకు 7:32–35) IRV)",
+      "telugu_refs": [
+        "యిెషయా 56:3–5",
+        "1 కొరింథీయులకు 7:32–35"
+      ],
+      "application": "Hope deferred genuinely makes the heart sick—it is not sinful to desire marriage and pray plainly for it. Yet God gives unmarried believers a permanent name and full dignity inside His house \"better than sons and daughters\". Guardrail: Never promise a spouse as a reward for \"contentment\".",
+      "guardrail": "Never promise a spouse as a reward for \"contentment\".",
+      "short_reply": "Hope deferred genuinely makes the heart sick—it is not sinful to desire marriage and pray plainly for it. Yet God gives unmarried believers a permanent name and full dignity inside His house \"better than sons and daughters\".",
+      "keywords": [
+        "30s",
+        "40s",
+        "50s",
+        "aging",
+        "birthdays",
+        "church",
+        "couple-centrism",
+        "covers",
+        "crying",
+        "fatigue",
+        "feeling",
+        "grief",
+        "infertility",
+        "invisible",
+        "milestones",
+        "prolonged",
+        "singleness",
+        "singles",
+        "under"
+      ]
+    },
+    {
+      "id": "8.3",
+      "domain_id": 8,
+      "domain_name": "Singleness, Birthdays, Aging Milestones, and Infertility Grief",
+      "title": "Relatives' Invasive Questions & Arranged-Marriage Rejection Fatigue",
+      "situations": "Telugu/Indian wedding interrogations, age/looks/salary filters",
+      "pastoral_functions": [
+        "Strength",
+        "Wisdom",
+        "Protection & Boundaries"
+      ],
+      "scriptures": "1 Samuel 16:7 (1 16:7); సమూయిేలు Proverbs 29:25 ( 29:25); 1 సామెతలు Peter 3:15 (1 పేతురు 3:15)",
+      "telugu_refs": [
+        "1 పేతురు 3:15"
+      ],
+      "application": "Fear of relatives' opinions is a snare. God evaluates the heart, not matrimony-biodata metrics. Answer intrusive relatives graciously yet firmly—never let social panic rush you into an unsafe or mismatched marriage.",
+      "guardrail": "",
+      "short_reply": "Fear of relatives' opinions is a snare. God evaluates the heart, not matrimony-biodata metrics.",
+      "keywords": [
+        "age",
+        "aging",
+        "arranged-marriage",
+        "birthdays",
+        "fatigue",
+        "filters",
+        "grief",
+        "indian",
+        "infertility",
+        "interrogations",
+        "invasive",
+        "looks",
+        "milestones",
+        "questions",
+        "rejection",
+        "relatives'",
+        "salary",
+        "singleness",
+        "telugu",
+        "wedding"
+      ]
+    },
+    {
+      "id": "8.4",
+      "domain_id": 8,
+      "domain_name": "Singleness, Birthdays, Aging Milestones, and Infertility Grief",
+      "title": "Infertility, Childlessness & Relatives'/Aunties' Insensitive Remarks",
+      "situations": "",
+      "pastoral_functions": [
+        "Honest Lament",
+        "Comfort",
+        "Healing"
+      ],
+      "scriptures": "1 Samuel 1:6–18 (1 1:6–18); సమూయిేలు Psalm 56:8 ( కీర్తనలు 56:8); Isaiah 54:1–8 & 56:3–5 ( యిెషయా 54:1–8; 56:3–5)",
+      "telugu_refs": [
+        "కీర్తనలు 56:8",
+        "యిెషయా 54:1–8; 56:3–5"
+      ],
+      "application": "Hannah wept bitterly in God's house amid Peninnah's taunts and even a religious leader's misjudgment—and God honored her raw tears. Guardrail: Never quote Hannah to guarantee biological conception; God is utterly good and enough whether or not a couple bears children.",
+      "guardrail": "Never quote Hannah to guarantee biological conception; God is utterly good and enough whether or not a couple bears children.",
+      "short_reply": "Hannah wept bitterly in God's house amid Peninnah's taunts and even a religious leader's misjudgment—and God honored her raw tears.",
+      "keywords": [
+        "aging",
+        "aunties'",
+        "birthdays",
+        "childlessness",
+        "grief",
+        "infertility",
+        "insensitive",
+        "milestones",
+        "relatives'",
+        "remarks",
+        "singleness"
+      ]
+    },
+    {
+      "id": "8.5",
+      "domain_id": 8,
+      "domain_name": "Singleness, Birthdays, Aging Milestones, and Infertility Grief",
+      "title": "Aging, Gray Hairs & Fear of Becoming a Burden",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Dignity",
+        "Strength"
+      ],
+      "scriptures": "Isaiah 46:4 ( యిెషయా 46:4); Psalm 71:18 ( 71:18); Psalm కీర్తనలు 92:14 ( 92:14) కీర్తనలు",
+      "telugu_refs": [
+        "యిెషయా 46:4"
+      ],
+      "application": "God pledges directly: \"Even to your old age and gray hairs I will carry you\" ( తలవెండు్రకలునెరయువరకునిను్న ). ఎతి్తకొనువాడనునేనే Declining physical strength never diminishes your value or fruitfulness in God's family.",
+      "guardrail": "",
+      "short_reply": "God pledges directly: \"Even to your old age and gray hairs I will carry you\" ( తలవెండు్రకలునెరయువరకునిను్న ). ఎతి్తకొనువాడనునేనే Declining physical strength never diminishes your value or fruitfulness in God's family.",
+      "keywords": [
+        "aging",
+        "becoming",
+        "birthdays",
+        "burden",
+        "fear",
+        "gray",
+        "grief",
+        "hairs",
+        "infertility",
+        "milestones",
+        "singleness"
+      ]
+    },
+    {
+      "id": "8.6",
+      "domain_id": 8,
+      "domain_name": "Singleness, Birthdays, Aging Milestones, and Infertility Grief",
+      "title": "Church & Friends Offering Cruel Clichés to Singles/Childless",
+      "situations": "Convicting the community",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Wisdom"
+      ],
+      "scriptures": "Romans 12:15 ( రోమా 12:15); Colossians 3:12 ( కొలొస్సయులకు 3:12); 1 Corinthians 12:12 (1 కొరింథీయులకు 12:12)",
+      "telugu_refs": [
+        "రోమా 12:15",
+        "కొలొస్సయులకు 3:12",
+        "1 కొరింథీయులకు IRV"
+      ],
+      "application": "Offering breezy \"look on the bright side\" platitudes to a grieving single or infertile friend deepens their wound. Walk alongside them in compassion, include them across church life, and ask simply: \"How can I pray with you?\".",
+      "guardrail": "",
+      "short_reply": "Offering breezy \"look on the bright side\" platitudes to a grieving single or infertile friend deepens their wound. Walk alongside them in compassion, include them across church life, and ask simply: \"How can I pray with you?\".",
+      "keywords": [
+        "aging",
+        "birthdays",
+        "childless",
+        "church",
+        "clich",
+        "community",
+        "convicting",
+        "cruel",
+        "friends",
+        "grief",
+        "infertility",
+        "milestones",
+        "offering",
+        "singleness",
+        "singles"
+      ]
+    },
+    {
+      "id": "8.7",
+      "domain_id": 8,
+      "domain_name": "Singleness, Birthdays, Aging Milestones, and Infertility Grief",
+      "title": "Fear of Growing Old Alone Without Family Backup",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Strength"
+      ],
+      "scriptures": "Hebrews 13:5 ( 13:5); హె్రయులకు Isaiah 56:3–5 ( యిెషయా 56:3–5); 1 Corinthians 12:12 (1 కొరింథీయులకు 12:12)",
+      "telugu_refs": [
+        "యిెషయా 56:3–5",
+        "1 కొరింథీయులకు 12:12"
+      ],
+      "application": "God promises He will never forsake you and gives unmarried believers a cherished place in His household—calling local churches to build tangible, lasting kinship for single and older members.",
+      "guardrail": "",
+      "short_reply": "God promises He will never forsake you and gives unmarried believers a cherished place in His household—calling local churches to build tangible, lasting kinship for single and older members.",
+      "keywords": [
+        "aging",
+        "alone",
+        "backup",
+        "birthdays",
+        "family",
+        "fear",
+        "grief",
+        "growing",
+        "infertility",
+        "milestones",
+        "old",
+        "singleness",
+        "without"
+      ]
+    },
+    {
+      "id": "9.1",
+      "domain_id": 9,
+      "domain_name": "Extended Family, In-Laws, Joint-Family Boundaries, and Marriage Negotiations",
+      "title": "Joint-Family Privacy Erosion & Controlling In-Laws",
+      "situations": "In-laws controlling kitchen, parenting, decisions; WhatsApp guilt",
+      "pastoral_functions": [
+        "Wisdom",
+        "Protection & Boundaries",
+        "Comfort"
+      ],
+      "scriptures": "Genesis 2:24 ( 2:24); ఆదికాండము Proverbs 4:23 ( 4:23); సామెతలు Romans 12:18 ( రోమా 12:18)",
+      "telugu_refs": [
+        "రోమా 12:18"
+      ],
+      "application": "Marriage creates a new primary household unit (\"leave and cleave\")—honoring parents does not mean surrendering adult autonomy or allowing intrusive control. Living separately nearby can actually preserve love and respect for parents. Guardrail: Never misuse Gen 2:24 to isolate a spouse from healthy family support.",
+      "guardrail": "Never misuse Gen 2:24 to isolate a spouse from healthy family support.",
+      "short_reply": "Marriage creates a new primary household unit (\"leave and cleave\")—honoring parents does not mean surrendering adult autonomy or allowing intrusive control. Living separately nearby can actually preserve love and respect for parents.",
+      "keywords": [
+        "boundaries",
+        "controlling",
+        "decisions",
+        "erosion",
+        "extended",
+        "family",
+        "guilt",
+        "in-laws",
+        "joint-family",
+        "kitchen",
+        "marriage",
+        "negotiations",
+        "parenting",
+        "privacy",
+        "whatsapp"
+      ]
+    },
+    {
+      "id": "9.2",
+      "domain_id": 9,
+      "domain_name": "Extended Family, In-Laws, Joint-Family Boundaries, and Marriage Negotiations",
+      "title": "Spouse Caught Between Mother/Parents and Partner",
+      "situations": "Husband refusing to stand up for wife or calling mom mid-fight",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Wisdom"
+      ],
+      "scriptures": "Genesis 2:24 ( 2:24); ఆదికాండము Ephesians 5:25, 28–31 ( ఎఫెసీయులకు 5:25, 28–31); 1 Timothy 5:8 (1 తిమోతికి 5:8)",
+      "telugu_refs": [
+        "ఎఫెసీయులకు 5:25, 28–31",
+        "1 తిమోతికి 5:8"
+      ],
+      "application": "A husband who stays silent while his family mistreats his wife abdicates Christlike love. Each spouse should protect the marriage publicly, address their own parents calmly in private, and care for parents cooperatively without sacrificing their partner.",
+      "guardrail": "",
+      "short_reply": "A husband who stays silent while his family mistreats his wife abdicates Christlike love.",
+      "keywords": [
+        "between",
+        "boundaries",
+        "calling",
+        "caught",
+        "extended",
+        "family",
+        "husband",
+        "in-laws",
+        "joint-family",
+        "marriage",
+        "mid-fight",
+        "mom",
+        "mother",
+        "negotiations",
+        "parents",
+        "partner",
+        "refusing",
+        "spouse",
+        "stand",
+        "wife"
+      ]
+    },
+    {
+      "id": "9.3",
+      "domain_id": 9,
+      "domain_name": "Extended Family, In-Laws, Joint-Family Boundaries, and Marriage Negotiations",
+      "title": "Dowry (Katnam) Greed & Property/Gold Demands",
+      "situations": "Sin/Trap: demanding cash/land/gold in Christian marriages, saddling bride's parents with debt",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Protection & Boundaries"
+      ],
+      "scriptures": "Luke 12:15 ( లూకా 12:15); 1 Timothy 6:9–10 (1 తిమోతికి 6:9–10); Proverbs 19:14 ( 19:14); సామెతలు Proverbs 22:16 ( 22:16) సామెతలు",
+      "telugu_refs": [
+        "లూకా 12:15",
+        "1 తిమోతికి 6:9–10"
+      ],
+      "application": "Demanding katnam reduces an image-bearer of God to a financial transaction and violates both biblical righteousness and Indian law (Dowry Prohibition Act, 1961). Walk away firmly from any proposal that puts a price tag on marriage—mirroring Telugu Christian ministries like Hebron that insist on No Caste, No Dowry.",
+      "guardrail": "",
+      "short_reply": "Demanding katnam reduces an image-bearer of God to a financial transaction and violates both biblical righteousness and Indian law (Dowry Prohibition Act, 1961).",
+      "keywords": [
+        "boundaries",
+        "bride's",
+        "cash",
+        "debt",
+        "demanding",
+        "demands",
+        "dowry",
+        "extended",
+        "family",
+        "gold",
+        "greed",
+        "in-laws",
+        "joint-family",
+        "katnam",
+        "land",
+        "marriage",
+        "marriages",
+        "negotiations",
+        "parents",
+        "property",
+        "saddling"
+      ]
+    },
+    {
+      "id": "9.4",
+      "domain_id": 9,
+      "domain_name": "Extended Family, In-Laws, Joint-Family Boundaries, and Marriage Negotiations",
+      "title": "Inter-Denominational Marriage Opposition",
+      "situations": "CSI vs. Catholic vs. Pentecostal vs. Baptist/AELC family clashes",
+      "pastoral_functions": [
+        "Wisdom",
+        "Gentle Conviction",
+        "Comfort"
+      ],
+      "scriptures": "Ephesians 4:1–6 ( 4:1–6); ఎఫెసీయులకు Romans 14:1–13 ( రోమా 14:1–13); 1 Corinthians 1:10–17 (1 కొరింథీయులకు 1:10–17)",
+      "telugu_refs": [
+        "రోమా 14:1–13",
+        "1 కొరింథీయులకు 1:10–17"
+      ],
+      "application": "There is one Lord, one faith, one Spirit. While couples must discuss real practical differences (baptism, liturgy, raising kids) honestly beforehand, families sin when tribal denominational pride treats sincere brothers and sisters in Christ as outsiders.",
+      "guardrail": "",
+      "short_reply": "There is one Lord, one faith, one Spirit. While couples must discuss real practical differences (baptism, liturgy, raising kids) honestly beforehand, families sin when tribal denominational pride treats sincere brothers and sisters in Christ as outsiders.",
+      "keywords": [
+        "aelc",
+        "baptist",
+        "boundaries",
+        "catholic",
+        "clashes",
+        "csi",
+        "extended",
+        "family",
+        "in-laws",
+        "inter-denominational",
+        "joint-family",
+        "marriage",
+        "negotiations",
+        "opposition",
+        "pentecostal"
+      ]
+    },
+    {
+      "id": "9.5",
+      "domain_id": 9,
+      "domain_name": "Extended Family, In-Laws, Joint-Family Boundaries, and Marriage Negotiations",
+      "title": "Interfaith Marriage Tension & Coerced \"Paper Conversions\"",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Gentle Conviction",
+        "Comfort"
+      ],
+      "scriptures": "2 Corinthians 6:14 (2 6:14); 1 కొరింథీయులకు Corinthians 7:12–16 (1 కొరింథీయులకు 7:12–16); 1 Peter 3:15 (1 3:15) పేతురు",
+      "telugu_refs": [
+        "1 కొరింథీయులకు 7:12–16"
+      ],
+      "application": "Scripture advises unmarried believers wisely to share core spiritual allegiance before marriage (2 Cor 6:14), yet never approves forcing fake conversions merely for church prestige. For those already in interfaith marriages, 1 Cor 7:12–16 calls for faithful love and peace without manipulation.",
+      "guardrail": "",
+      "short_reply": "Scripture advises unmarried believers wisely to share core spiritual allegiance before marriage (2 Cor 6:14), yet never approves forcing fake conversions merely for church prestige.",
+      "keywords": [
+        "boundaries",
+        "coerced",
+        "conversions",
+        "extended",
+        "family",
+        "in-laws",
+        "interfaith",
+        "joint-family",
+        "marriage",
+        "negotiations",
+        "paper",
+        "tension"
+      ]
+    },
+    {
+      "id": "9.6",
+      "domain_id": 9,
+      "domain_name": "Extended Family, In-Laws, Joint-Family Boundaries, and Marriage Negotiations",
+      "title": "Sibling & In-Law Favoritism or Inheritance Disputes",
+      "situations": "Jethani favoritism, family property splits",
+      "pastoral_functions": [
+        "Healing",
+        "Wisdom",
+        "Gentle Conviction"
+      ],
+      "scriptures": "Luke 12:13–15 ( లూకా 12:13–15); James 3:14–18 ( యాకోబు 3:14–18); Psalm 133:1–3 ( కీర్తనలు 133:1–3)",
+      "telugu_refs": [
+        "లూకా 12:13–15",
+        "యాకోబు 3:14–18",
+        "కీర్తనలు 133:1–3"
+      ],
+      "application": "Parental favoritism wounds deeply (as in Jacob's family). Guard your heart from envy, refuse to center your identity on in-law approval, and pursue fair, transparent legal clarity rather than covert resentment.",
+      "guardrail": "",
+      "short_reply": "Parental favoritism wounds deeply (as in Jacob's family). Guard your heart from envy, refuse to center your identity on in-law approval, and pursue fair, transparent legal clarity rather than covert resentment.",
+      "keywords": [
+        "boundaries",
+        "disputes",
+        "extended",
+        "family",
+        "favoritism",
+        "in-law",
+        "in-laws",
+        "inheritance",
+        "jethani",
+        "joint-family",
+        "marriage",
+        "negotiations",
+        "property",
+        "sibling",
+        "splits"
+      ]
+    },
+    {
+      "id": "9.7",
+      "domain_id": 9,
+      "domain_name": "Extended Family, In-Laws, Joint-Family Boundaries, and Marriage Negotiations",
+      "title": "Intimate Marital Distress & In-Law Taboo/Stigma",
+      "situations": "Non-consummation, marital distance, involving families",
+      "pastoral_functions": [
+        "Wisdom",
+        "Comfort",
+        "Healing"
+      ],
+      "scriptures": "1 Corinthians 7:3–5 (1 7:3–5); కొరింథీయులకు Proverbs 11:14 ( 11:14); సామెతలు Proverbs 15:22 ( 15:22) సామెతలు",
+      "telugu_refs": [],
+      "application": "Marital intimacy is mutual, consensual, and sacred—never one-sided coercion or cold abandonment. When deep distress arises, seek qualified medical, pastoral, or professional marriage counselors rather than venting to defensive relatives.",
+      "guardrail": "",
+      "short_reply": "Marital intimacy is mutual, consensual, and sacred—never one-sided coercion or cold abandonment. When deep distress arises, seek qualified medical, pastoral, or professional marriage counselors rather than venting to defensive relatives.",
+      "keywords": [
+        "boundaries",
+        "distance",
+        "distress",
+        "extended",
+        "families",
+        "family",
+        "in-law",
+        "in-laws",
+        "intimate",
+        "involving",
+        "joint-family",
+        "marital",
+        "marriage",
+        "negotiations",
+        "non-consummation",
+        "stigma",
+        "taboo"
+      ]
+    },
+    {
+      "id": "10.1",
+      "domain_id": 10,
+      "domain_name": "Domestic Violence, Dowry Cruelty, Emotional Abuse, and Protective Boundaries",
+      "title": "Physical Violence & Threats Inside Marriage",
+      "situations": "Hitting, choking, pushing, terror in the home",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Comfort",
+        "Conviction of Abuser"
+      ],
+      "scriptures": "Psalm 11:5 ( కీర్తనలు 11:5); Psalm 72:14 ( 72:14); కీర్తనలు Proverbs 22:3 ( 22:3); 1 సామెతలు Samuel 19:11–12 (1 19:11–12); సమూయిేలు Romans 13:3–4 ( రోమా 13:3–4)",
+      "telugu_refs": [
+        "కీర్తనలు 11:5",
+        "రోమా 13:3–4"
+      ],
+      "application": "God hates those who love and practice violence ( హింసించడంపనిగాపెట్టకున్నవాళ్ళను ). Abuse ఆయనదే్వషిసా్తడు is never the victim's fault. Taking refuge—fleeing to safety, calling 112 / 181, contacting Sakhi/Bharosa/SHE or Shakti Teams, and obtaining a PWDVA Protection Order—is biblical wisdom, not rebellion.",
+      "guardrail": "",
+      "short_reply": "God hates those who love and practice violence ( హింసించడంపనిగాపెట్టకున్నవాళ్ళను ). Abuse ఆయనదే్వషిసా్తడు is never the victim's fault.",
+      "keywords": [
+        "abuse",
+        "boundaries",
+        "choking",
+        "cruelty",
+        "domestic",
+        "dowry",
+        "emotional",
+        "hitting",
+        "home",
+        "inside",
+        "marriage",
+        "physical",
+        "protective",
+        "pushing",
+        "terror",
+        "threats",
+        "violence"
+      ]
+    },
+    {
+      "id": "10.2",
+      "domain_id": 10,
+      "domain_name": "Domestic Violence, Dowry Cruelty, Emotional Abuse, and Protective Boundaries",
+      "title": "Dowry Cruelty (Katnam Harassment) & Financial/Streedhan Control",
+      "situations": "",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Justice",
+        "Comfort"
+      ],
+      "scriptures": "Psalm 10:17–18 ( 10:17–18); కీర్తనలు Jeremiah 22:3 ( 22:3); Isaiah యిర్మయా 1:17 ( 1:17); 1 యిెషయా Timothy 5:8 (1 తిమోతికి 5:8)",
+      "telugu_refs": [
+        "1 తిమోతికి 5:8"
+      ],
+      "application": "God hears the cry of the oppressed and commands delivering the exploited from their oppressors. Withholding necessities or torturing a wife and her parents for dowry is criminal cruelty and blatant sin—use legal protection (BNS Sec 85 / PWDVA / 181).",
+      "guardrail": "",
+      "short_reply": "God hears the cry of the oppressed and commands delivering the exploited from their oppressors. Withholding necessities or torturing a wife and her parents for dowry is criminal cruelty and blatant sin—use legal protection (BNS Sec 85 / PWDVA / 181).",
+      "keywords": [
+        "abuse",
+        "boundaries",
+        "control",
+        "cruelty",
+        "domestic",
+        "dowry",
+        "emotional",
+        "financial",
+        "harassment",
+        "katnam",
+        "protective",
+        "streedhan",
+        "violence"
+      ]
+    },
+    {
+      "id": "10.3",
+      "domain_id": 10,
+      "domain_name": "Domestic Violence, Dowry Cruelty, Emotional Abuse, and Protective Boundaries",
+      "title": "Verbal Degradation, Gaslighting & Spiritual Intimidation",
+      "situations": "",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Healing",
+        "Clarity"
+      ],
+      "scriptures": "Proverbs 12:18 ( 12:18); సామెతలు Psalm 55:4–5, 12–14 ( 55:4–5, 12–14); కీర్తనలు Isaiah 5:20 ( యిెషయా 5:20); Ephesians 5:11 ( 5:11) ఎఫెసీయులకు",
+      "telugu_refs": [
+        "యిెషయా 5:20"
+      ],
+      "application": "Twisting reality to make a spouse doubt their own sanity or weaponizing Bible verses to dominate is spiritual darkness. Bring hidden cruelty into the light with safe, trauma-informed counselors rather than minimizing it.",
+      "guardrail": "",
+      "short_reply": "Twisting reality to make a spouse doubt their own sanity or weaponizing Bible verses to dominate is spiritual darkness. Bring hidden cruelty into the light with safe, trauma-informed counselors rather than minimizing it.",
+      "keywords": [
+        "abuse",
+        "boundaries",
+        "cruelty",
+        "degradation",
+        "domestic",
+        "dowry",
+        "emotional",
+        "gaslighting",
+        "intimidation",
+        "protective",
+        "spiritual",
+        "verbal",
+        "violence"
+      ]
+    },
+    {
+      "id": "10.4",
+      "domain_id": 10,
+      "domain_name": "Domestic Violence, Dowry Cruelty, Emotional Abuse, and Protective Boundaries",
+      "title": "Sexual Coercion Inside Marriage",
+      "situations": "",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Dignity"
+      ],
+      "scriptures": "1 Thessalonians 4:3–6 (1 థెస్సలొనీకయులకు 4:3–6); Ephesians 5:28–29 ( ఎఫెసీయులకు 5:28–29); 1 Corinthians 7:4 (1 7:4 — కొరింథీయులకు read mutually)",
+      "telugu_refs": [
+        "1 థెస్సలొనీకయులకు 4:3–6",
+        "ఎఫెసీయులకు IRV",
+        "1 7:4 — కొరింథీయులకు read mutually"
+      ],
+      "application": "Paul explicitly forbids taking advantage of or wronging another in sexual matters; 1 Cor 7:4 teaches mutual self-giving love, never one-sided entitlement or coercion.",
+      "guardrail": "",
+      "short_reply": "Paul explicitly forbids taking advantage of or wronging another in sexual matters; 1 Cor 7:4 teaches mutual self-giving love, never one-sided entitlement or coercion.",
+      "keywords": [
+        "abuse",
+        "boundaries",
+        "coercion",
+        "cruelty",
+        "domestic",
+        "dowry",
+        "emotional",
+        "inside",
+        "marriage",
+        "protective",
+        "sexual",
+        "violence"
+      ]
+    },
+    {
+      "id": "10.5",
+      "domain_id": 10,
+      "domain_name": "Domestic Violence, Dowry Cruelty, Emotional Abuse, and Protective Boundaries",
+      "title": "Church Pressure to \"Submit, Keep Quiet & Stay\"",
+      "situations": "Refuting abuse-enabling counsel",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Conviction of Cover-Up"
+      ],
+      "scriptures": "Malachi 2:14–16 ( 2:14–16); 1 మలాకీ Corinthians 7:10–11, 15 (1 కొరింథీయులకు 7:10–11, 15); Psalm 82:3–4 ( 82:3–4); కీర్తనలు 1 Corinthians 5:11 (1 5:11) కొరింథీయులకు",
+      "telugu_refs": [
+        "1 కొరింథీయులకు 7:10–11, 15"
+      ],
+      "application": "Marital vows do not turn cruelty into righteousness. Malachi 2:16 condemns the treacherous, violent husband—not the injured wife. Churches that silence victims fail Christ; separation for safety is thoroughly biblical, and a growing consensus of pastors and theologians recognizes chronic unrepentant abuse as covenant-breaking desertion under 1 Cor 7:15 (though Christian traditions still debate divorce-and-remarriage boundaries).",
+      "guardrail": "",
+      "short_reply": "Marital vows do not turn cruelty into righteousness. Malachi 2:16 condemns the treacherous, violent husband—not the injured wife.",
+      "keywords": [
+        "abuse",
+        "abuse-enabling",
+        "boundaries",
+        "church",
+        "counsel",
+        "cruelty",
+        "domestic",
+        "dowry",
+        "emotional",
+        "keep",
+        "pressure",
+        "protective",
+        "quiet",
+        "refuting",
+        "stay",
+        "submit",
+        "violence"
+      ]
+    },
+    {
+      "id": "10.6",
+      "domain_id": 10,
+      "domain_name": "Domestic Violence, Dowry Cruelty, Emotional Abuse, and Protective Boundaries",
+      "title": "Children & Teens Trapped in Violent/Explosive Homes",
+      "situations": "Locking bedroom doors, feeling guilty for fear",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Comfort"
+      ],
+      "scriptures": "Psalm 10:17–18 ( 10:17–18); కీర్తనలు Psalm 82:3–4 ( కీర్తనలు 82:3–4); Proverbs 22:3 ( 22:3) సామెతలు",
+      "telugu_refs": [
+        "కీర్తనలు 82:3–4"
+      ],
+      "application": "Parents' fights and violence are never a child's fault; locking a door to stay safe is not disobedience. Confide in a safe school counselor, trusted relative, pastor, or call Childline 1098 / 112.",
+      "guardrail": "",
+      "short_reply": "Parents' fights and violence are never a child's fault; locking a door to stay safe is not disobedience. Confide in a safe school counselor, trusted relative, pastor, or call Childline 1098 / 112.",
+      "keywords": [
+        "abuse",
+        "bedroom",
+        "boundaries",
+        "children",
+        "cruelty",
+        "domestic",
+        "doors",
+        "dowry",
+        "emotional",
+        "explosive",
+        "fear",
+        "feeling",
+        "guilty",
+        "homes",
+        "locking",
+        "protective",
+        "teens",
+        "trapped",
+        "violence",
+        "violent"
+      ]
+    },
+    {
+      "id": "10.7",
+      "domain_id": 10,
+      "domain_name": "Domestic Violence, Dowry Cruelty, Emotional Abuse, and Protective Boundaries",
+      "title": "Navigating Forgiveness vs. Trust & Legal Accountability",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Healing",
+        "Protection & Boundaries"
+      ],
+      "scriptures": "Romans 12:19–13:4 ( 12:19–13:4); రోమా Proverbs 19:19 ( 19:19); Luke సామెతలు 17:3–4 ( 17:3–4) లూకా IRV)",
+      "telugu_refs": [],
+      "application": "Releasing personal bitterness over time does not require restoring unsafe access or shielding an abuser from legal consequences. Genuine repentance bears verified, long-term fruit rather than quick words.",
+      "guardrail": "",
+      "short_reply": "Releasing personal bitterness over time does not require restoring unsafe access or shielding an abuser from legal consequences. Genuine repentance bears verified, long-term fruit rather than quick words.",
+      "keywords": [
+        "abuse",
+        "accountability",
+        "boundaries",
+        "cruelty",
+        "domestic",
+        "dowry",
+        "emotional",
+        "forgiveness",
+        "legal",
+        "navigating",
+        "protective",
+        "trust",
+        "violence"
+      ]
+    },
+    {
+      "id": "11.1",
+      "domain_id": 11,
+      "domain_name": "Grief, Bereavement, Post-Funeral Loneliness, and Unbelieving Loved Ones",
+      "title": "Raw Grief After Losing a Parent, Grandparent, Spouse, or Child",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Honest Lament",
+        "Healing"
+      ],
+      "scriptures": "Psalm 34:18 ( కీర్తనలు 34:18); Psalm 147:3 ( 147:3); Psalm కీర్తనలు 56:8 ( 56:8); కీర్తనలు John 11:32–36 ( 11:32–36) యోహాను",
+      "telugu_refs": [
+        "కీర్తనలు 34:18"
+      ],
+      "application": "Jesus stood at Lazarus's tomb and wept—proving sorrow is love's honest voice, not weak faith. God gathers every tear in His bottle and stays closest to the crushed in spirit.",
+      "guardrail": "",
+      "short_reply": "Jesus stood at Lazarus's tomb and wept—proving sorrow is love's honest voice, not weak faith. God gathers every tear in His bottle and stays closest to the crushed in spirit.",
+      "keywords": [
+        "bereavement",
+        "child",
+        "grandparent",
+        "grief",
+        "loneliness",
+        "losing",
+        "loved",
+        "ones",
+        "parent",
+        "post-funeral",
+        "raw",
+        "spouse",
+        "unbelieving"
+      ]
+    },
+    {
+      "id": "11.2",
+      "domain_id": 11,
+      "domain_name": "Grief, Bereavement, Post-Funeral Loneliness, and Unbelieving Loved Ones",
+      "title": "Fear That a Loved One's Slow Death Is God's Punishment",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Healing",
+        "Truth John 9:2–3 ("
+      ],
+      "scriptures": "యోహాను 9:2–3); Psalm 46:1–2 ( 46:1–2); Psalm కీర్తనలు 103:8–14 ( కీర్తనలు 103:8–14)",
+      "telugu_refs": [
+        "కీర్తనలు 103:8–14"
+      ],
+      "application": "Jesus rejected the assumption that tragic affliction is divine payback. Death is an enemy in a fallen world, not God punishing you for past mistakes.",
+      "guardrail": "",
+      "short_reply": "Jesus rejected the assumption that tragic affliction is divine payback. Death is an enemy in a fallen world, not God punishing you for past mistakes.",
+      "keywords": [
+        "bereavement",
+        "death",
+        "fear",
+        "god's",
+        "grief",
+        "loneliness",
+        "loved",
+        "one's",
+        "ones",
+        "post-funeral",
+        "punishment",
+        "slow",
+        "unbelieving"
+      ]
+    },
+    {
+      "id": "11.3",
+      "domain_id": 11,
+      "domain_name": "Grief, Bereavement, Post-Funeral Loneliness, and Unbelieving Loved Ones",
+      "title": "Sudden Grief Waves Months or Years Later",
+      "situations": "Crying in the grocery store, car, or anniversaries",
+      "pastoral_functions": [
+        "Comfort",
+        "Honest Lament"
+      ],
+      "scriptures": "Matthew 5:4 ( మత్తయి 5:4); 1 Thessalonians 4:13–14 (1 థెస్సలొనీకయులకు 4:13–14); Psalm 73:26 ( 73:26) కీర్తనలు",
+      "telugu_refs": [
+        "మత్తయి 5:4",
+        "1 థెస్సలొనీకయులకు 4:13–14"
+      ],
+      "application": "Paul does not forbid Christians from grieving—he promises our grief is held by resurrection hope. Sudden tears years later are normal, never a relapse of faith.",
+      "guardrail": "",
+      "short_reply": "Paul does not forbid Christians from grieving—he promises our grief is held by resurrection hope. Sudden tears years later are normal, never a relapse of faith.",
+      "keywords": [
+        "anniversaries",
+        "bereavement",
+        "car",
+        "crying",
+        "grief",
+        "grocery",
+        "later",
+        "loneliness",
+        "loved",
+        "months",
+        "ones",
+        "post-funeral",
+        "store",
+        "sudden",
+        "unbelieving",
+        "waves",
+        "years"
+      ]
+    },
+    {
+      "id": "11.4",
+      "domain_id": 11,
+      "domain_name": "Grief, Bereavement, Post-Funeral Loneliness, and Unbelieving Loved Ones",
+      "title": "Hurt by Grief Platitudes & Forced-Gratitude Clichés",
+      "situations": "",
+      "pastoral_functions": [
+        "Honest Lament",
+        "Wisdom",
+        "Truth"
+      ],
+      "scriptures": "Job 7:11 ( 7:11); యోబు Psalm 34:18 ( కీర్తనలు 34:18); 1 Thessalonians 5:18 (1 5:18 థెస్సలొనీకయులకు — \"in,\" not \"for\") IRV)",
+      "telugu_refs": [
+        "కీర్తనలు 34:18",
+        "1 5:18 థెస్సలొనీకయులకు — \"in,\" not \"for\""
+      ],
+      "application": "You never have to pretend to be thankful for death or cruelty—you can be honest about pain while thanking God that He carries you in it. The Book of Job exposes lecturing comforters while honoring Job's raw honesty.",
+      "guardrail": "",
+      "short_reply": "You never have to pretend to be thankful for death or cruelty—you can be honest about pain while thanking God that He carries you in it. The Book of Job exposes lecturing comforters while honoring Job's raw honesty.",
+      "keywords": [
+        "bereavement",
+        "clich",
+        "forced-gratitude",
+        "grief",
+        "hurt",
+        "loneliness",
+        "loved",
+        "ones",
+        "platitudes",
+        "post-funeral",
+        "unbelieving"
+      ]
+    },
+    {
+      "id": "11.5",
+      "domain_id": 11,
+      "domain_name": "Grief, Bereavement, Post-Funeral Loneliness, and Unbelieving Loved Ones",
+      "title": "Post-Funeral Loneliness When Church Friends Disappear",
+      "situations": "And guarding against hardening bitterness",
+      "pastoral_functions": [
+        "Comfort",
+        "Honest Lament",
+        "Gentle Conviction"
+      ],
+      "scriptures": "2 Corinthians 1:3–4 (2 1:3–4); కొరింథీయులకు Psalm 142 ( కీర్తనలు 142); Hebrews 12:15 ( 12:15) హె్రయులకు",
+      "telugu_refs": [
+        "కీర్తనలు 142"
+      ],
+      "application": "Being forgotten weeks after the burial adds real pain on top of grief; pour that abandonment out to God like David. Seek safe support so friends' clumsiness does not harden into lifelong bitterness.",
+      "guardrail": "",
+      "short_reply": "Being forgotten weeks after the burial adds real pain on top of grief; pour that abandonment out to God like David. Seek safe support so friends' clumsiness does not harden into lifelong bitterness.",
+      "keywords": [
+        "against",
+        "bereavement",
+        "bitterness",
+        "church",
+        "disappear",
+        "friends",
+        "grief",
+        "guarding",
+        "hardening",
+        "loneliness",
+        "loved",
+        "ones",
+        "post-funeral",
+        "unbelieving"
+      ]
+    },
+    {
+      "id": "11.6",
+      "domain_id": 11,
+      "domain_name": "Grief, Bereavement, Post-Funeral Loneliness, and Unbelieving Loved Ones",
+      "title": "Grieving an Unbelieving Parent, Grandparent, or Friend",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Honest Lament",
+        "Trust"
+      ],
+      "scriptures": "Genesis 18:25 ( 18:25); 1 ఆదికాండము Timothy 2:3–4 (1 2:3–4); Psalm తిమోతికి 103:8–14 ( కీర్తనలు 103:8–14); Revelation 21:4 ( 21:4) ప్రకటన",
+      "telugu_refs": [
+        "కీర్తనలు 103:8–14"
+      ],
+      "application": "Neither you nor anyone else sees the final secret movements of a person's heart before God. Rest your aching questions in Abraham's anchor: \"Shall not the Judge of all the earth do what is just?\"—a Judge who is simultaneously perfectly righteous and abounding in mercy.",
+      "guardrail": "",
+      "short_reply": "Neither you nor anyone else sees the final secret movements of a person's heart before God.",
+      "keywords": [
+        "bereavement",
+        "friend",
+        "grandparent",
+        "grief",
+        "grieving",
+        "loneliness",
+        "loved",
+        "ones",
+        "parent",
+        "post-funeral",
+        "unbelieving"
+      ]
+    },
+    {
+      "id": "11.7",
+      "domain_id": 11,
+      "domain_name": "Grief, Bereavement, Post-Funeral Loneliness, and Unbelieving Loved Ones",
+      "title": "How Friends & Churches Should Comfort the Bereaved",
+      "situations": "Practical ministry guidance",
+      "pastoral_functions": [
+        "Wisdom",
+        "Gentle Conviction"
+      ],
+      "scriptures": "Romans 12:15 ( రోమా 12:15); Colossians 3:12 ( కొలొస్సయులకు 3:12); John 13:34–35 ( 13:34–35); యోహాను James 2:15–16 ( 2:15–16) యాకోబు",
+      "telugu_refs": [
+        "రోమా 12:15",
+        "కొలొస్సయులకు 3:12"
+      ],
+      "application": "Skip sermons and vague \"let me know if you need anything\" offers—show up quietly, remember the deceased's name aloud, drop off meals or groceries, and check in three months later.",
+      "guardrail": "",
+      "short_reply": "Skip sermons and vague \"let me know if you need anything\" offers—show up quietly, remember the deceased's name aloud, drop off meals or groceries, and check in three months later.",
+      "keywords": [
+        "bereaved",
+        "bereavement",
+        "churches",
+        "comfort",
+        "friends",
+        "grief",
+        "guidance",
+        "how",
+        "loneliness",
+        "loved",
+        "ministry",
+        "ones",
+        "post-funeral",
+        "practical",
+        "should",
+        "unbelieving"
+      ]
+    },
+    {
+      "id": "12.1",
+      "domain_id": 12,
+      "domain_name": "Caste Partiality, Church Politics, Gossip, and Legalism",
+      "title": "Caste Partiality in Church Leadership & Christian Matrimony",
+      "situations": "Sin/Trap: Mala–Madiga factions, Reddy/Kamma/Dalit silos, caste matrimony filters",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Dignity",
+        "Healing"
+      ],
+      "scriptures": "Galatians 3:28 ( 3:28); గలతీయులకు James 2:1–9 ( యాకోబు 2:1–9); Acts 10:28, 34–35 ( అపొస్తలుల 10:28, కార్యములు 34–35); 1 Corinthians 12:12 (1 కొరింథీయులకు 12:12)",
+      "telugu_refs": [
+        "యాకోబు 2:1–9",
+        "అపొస్తలుల 10:28, కార్యములు 34–35",
+        "1 కొరింథీయులకు 12:12"
+      ],
+      "application": "James states bluntly that showing favoritism/partiality ( ) is sin పక్షపాతం incompatible with faith in the Lord of glory. In Christ, no caste holds superiority or controls the church; believers are one indivisible body.",
+      "guardrail": "",
+      "short_reply": "James states bluntly that showing favoritism/partiality ( ) is sin పక్షపాతం incompatible with faith in the Lord of glory. In Christ, no caste holds superiority or controls the church; believers are one indivisible body.",
+      "keywords": [
+        "carry",
+        "caste",
+        "christians",
+        "church",
+        "communities",
+        "dalit",
+        "deepest",
+        "factions",
+        "filters",
+        "gossip",
+        "happen",
+        "inside",
+        "kamma",
+        "leadership",
+        "legalism",
+        "madiga",
+        "mala",
+        "matrimony",
+        "ordinary",
+        "partiality",
+        "politics",
+        "reddy",
+        "silos",
+        "some",
+        "wounds"
+      ]
+    },
+    {
+      "id": "12.2",
+      "domain_id": 12,
+      "domain_name": "Caste Partiality, Church Politics, Gossip, and Legalism",
+      "title": "Church Gossip & Slander Disguised as \"Concern\" or \"Prayer Requests\"",
+      "situations": "Sin/Trap: church aunties/uncles judging outfits, youth, divorcees",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Protection & Boundaries"
+      ],
+      "scriptures": "Proverbs 16:28 ( 16:28); సామెతలు Proverbs 18:8 ( 18:8); సామెతలు Proverbs 26:20 ( 26:20); సామెతలు James 1:26 & 4:11 ( 1:26; 4:11); యాకోబు Ephesians 4:29 ( 4:29) ఎఫెసీయులకు",
+      "telugu_refs": [],
+      "application": "Even a true story shared to savor drama rather than help is sinful gossip that wounds deeply and divides friends. Without wood, fire goes out—refuse to pass rumors on, and address real issues privately (Matt 18:15).",
+      "guardrail": "",
+      "short_reply": "Even a true story shared to savor drama rather than help is sinful gossip that wounds deeply and divides friends. Without wood, fire goes out—refuse to pass rumors on, and address real issues privately (Matt 18:15).",
+      "keywords": [
+        "aunties",
+        "carry",
+        "caste",
+        "christians",
+        "church",
+        "communities",
+        "concern",
+        "deepest",
+        "disguised",
+        "divorcees",
+        "gossip",
+        "happen",
+        "inside",
+        "judging",
+        "legalism",
+        "ordinary",
+        "outfits",
+        "partiality",
+        "politics",
+        "prayer",
+        "requests",
+        "slander",
+        "some",
+        "uncles",
+        "wounds",
+        "youth"
+      ]
+    },
+    {
+      "id": "12.3",
+      "domain_id": 12,
+      "domain_name": "Caste Partiality, Church Politics, Gossip, and Legalism",
+      "title": "Dress, Jewelry, Makeup & Cinema Legalism",
+      "situations": "Sin/Trap: shaming women for jeans, modest gold/ornaments, kajal, or movies",
+      "pastoral_functions": [
+        "Freedom from Legalism",
+        "Wisdom",
+        "Gentle Conviction"
+      ],
+      "scriptures": "Colossians 2:20–23 ( కొలొస్సయులకు 2:20–23); Romans 14:1–4, 17 ( రోమా 14:1–4, 17); 1 Peter 3:3–4 (1 3:3–4 పేతురు — heart priority, not dress ban); 1 Samuel 16:7 (1 సమూయిేలు 16:7)",
+      "telugu_refs": [
+        "కొలొస్సయులకు 2:20–23",
+        "రోమా 14:1–4, 17",
+        "1 3:3–4 పేతురు — heart priority, not dress ban",
+        "1 సమూయిేలు 16:7"
+      ],
+      "application": "Man-made rules cannot sanctify the heart. Modesty is about humility and contextual respect, never shaming women or blaming them for others' lust. God's kingdom is righteousness, peace, and joy—not dress-code policing.",
+      "guardrail": "",
+      "short_reply": "Man-made rules cannot sanctify the heart. Modesty is about humility and contextual respect, never shaming women or blaming them for others' lust.",
+      "keywords": [
+        "carry",
+        "caste",
+        "christians",
+        "church",
+        "cinema",
+        "communities",
+        "deepest",
+        "dress",
+        "gold",
+        "gossip",
+        "happen",
+        "inside",
+        "jeans",
+        "jewelry",
+        "kajal",
+        "legalism",
+        "makeup",
+        "modest",
+        "movies",
+        "ordinary",
+        "ornaments",
+        "partiality",
+        "politics",
+        "shaming",
+        "some",
+        "women",
+        "wounds"
+      ]
+    },
+    {
+      "id": "12.4",
+      "domain_id": 12,
+      "domain_name": "Caste Partiality, Church Politics, Gossip, and Legalism",
+      "title": "Strict Cult-Like Church Control & Youth Living \"Double Lives\"",
+      "situations": "",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Healing",
+        "Comfort"
+      ],
+      "scriptures": "Galatians 5:1 ( 5:1); Luke గలతీయులకు 11:46 ( 11:46); లూకా Matthew 11:28–30 ( 11:28–30) మత్తయి IRV)",
+      "telugu_refs": [],
+      "application": "Jesus rebuked religious leaders who piled crushing, unbiblical burdens on people without lifting a finger to help. Leaving a controlling, shame-driven assembly (such as one condemning doctors or shunning families) for a healthy, gospel-centered church is faithfulness, not rebellion.",
+      "guardrail": "",
+      "short_reply": "Jesus rebuked religious leaders who piled crushing, unbiblical burdens on people without lifting a finger to help.",
+      "keywords": [
+        "carry",
+        "caste",
+        "christians",
+        "church",
+        "communities",
+        "control",
+        "cult-like",
+        "deepest",
+        "double",
+        "gossip",
+        "happen",
+        "inside",
+        "legalism",
+        "lives",
+        "living",
+        "ordinary",
+        "partiality",
+        "politics",
+        "some",
+        "strict",
+        "wounds",
+        "youth"
+      ]
+    },
+    {
+      "id": "12.5",
+      "domain_id": 12,
+      "domain_name": "Caste Partiality, Church Politics, Gossip, and Legalism",
+      "title": "Spiritual Imposter Syndrome & Feeling Unworthy at Church",
+      "situations": "New converts or returning believers after failure",
+      "pastoral_functions": [
+        "Comfort",
+        "Healing",
+        "Dignity"
+      ],
+      "scriptures": "Romans 8:1 ( రోమా 8:1); 2 Corinthians 5:17 (2 కొరింథీయులకు 5:17); Psalm 34:22 ( 34:22); కీర్తనలు Ephesians 2:8 ( 2:8) ఎఫెసీయులకు",
+      "telugu_refs": [
+        "రోమా 8:1",
+        "2 కొరింథీయులకు 5:17"
+      ],
+      "application": "No Christian enters church on personal worthiness; Christ's grace—not your past track record—makes you belong.",
+      "guardrail": "",
+      "short_reply": "No Christian enters church on personal worthiness; Christ's grace—not your past track record—makes you belong.",
+      "keywords": [
+        "believers",
+        "carry",
+        "caste",
+        "christians",
+        "church",
+        "communities",
+        "converts",
+        "deepest",
+        "failure",
+        "feeling",
+        "gossip",
+        "happen",
+        "imposter",
+        "inside",
+        "legalism",
+        "new",
+        "ordinary",
+        "partiality",
+        "politics",
+        "returning",
+        "some",
+        "spiritual",
+        "syndrome",
+        "unworthy",
+        "wounds"
+      ]
+    },
+    {
+      "id": "12.6",
+      "domain_id": 12,
+      "domain_name": "Caste Partiality, Church Politics, Gossip, and Legalism",
+      "title": "\"Legacy Christian\" vs. New-Convert Elitism",
+      "situations": "",
+      "pastoral_functions": [
+        "Gentle Conviction",
+        "Unity"
+      ],
+      "scriptures": "Ephesians 2:14 ( 2:14); 2 ఎఫెసీయులకు Corinthians 5:17 (2 5:17); కొరింథీయులకు Luke 18:10–14 ( లూకా 18:10–14)",
+      "telugu_refs": [
+        "లూకా 18:10–14"
+      ],
+      "application": "Multi-generational church heritage never makes anyone superior to a first-generation believer; at the cross all stand equally as receivers of mercy.",
+      "guardrail": "",
+      "short_reply": "Multi-generational church heritage never makes anyone superior to a first-generation believer; at the cross all stand equally as receivers of mercy.",
+      "keywords": [
+        "carry",
+        "caste",
+        "christians",
+        "church",
+        "communities",
+        "deepest",
+        "elitism",
+        "gossip",
+        "happen",
+        "inside",
+        "legacy",
+        "legalism",
+        "new-convert",
+        "ordinary",
+        "partiality",
+        "politics",
+        "some",
+        "wounds"
+      ]
+    },
+    {
+      "id": "12.7",
+      "domain_id": 12,
+      "domain_name": "Caste Partiality, Church Politics, Gossip, and Legalism",
+      "title": "Handling Church Conflict Transparently Without Factions",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Gentle Conviction"
+      ],
+      "scriptures": "Matthew 18:15–17 ( 18:15–17); మత్తయి Ephesians 4:1–3, 15 ( 4:1–3, ఎఫెసీయులకు 15); 2 Timothy 2:23–25 (2 తిమోతికి 2:23–25)",
+      "telugu_refs": [
+        "4:1–3, ఎఫెసీయులకు 15",
+        "2 తిమోతికి 2:23–25"
+      ],
+      "application": "Speak truth in love directly rather than forming caste or clique blocs; transparent accountability and gentle correction protect the church's witness.",
+      "guardrail": "",
+      "short_reply": "Speak truth in love directly rather than forming caste or clique blocs; transparent accountability and gentle correction protect the church's witness.",
+      "keywords": [
+        "carry",
+        "caste",
+        "christians",
+        "church",
+        "communities",
+        "conflict",
+        "deepest",
+        "factions",
+        "gossip",
+        "handling",
+        "happen",
+        "inside",
+        "legalism",
+        "ordinary",
+        "partiality",
+        "politics",
+        "some",
+        "transparently",
+        "without",
+        "wounds"
+      ]
+    },
+    {
+      "id": "13.1",
+      "domain_id": 13,
+      "domain_name": "Pluralistic Workplace, Neighborhood, and First-Generation Family Conscience",
+      "title": "Diwali, Sankranti & Festival Wishes/Invitations",
+      "situations": "Balancing love for neighbors with exclusive worship of Christ",
+      "pastoral_functions": [
+        "Wisdom",
+        "Gentle Conviction",
+        "Freedom of Conscience"
+      ],
+      "scriptures": "1 Corinthians 10:14–33 (1 కొరింథీయులకు 10:14–33); Romans 14:5, 13–19 ( 14:5, రోమా 13–19); John 1:4–5 ( 1:4–5); 1 యోహాను Peter 3:15–16 (1 3:15–16) పేతురు",
+      "telugu_refs": [
+        "1 కొరింథీయులకు 10:14–33",
+        "14:5, రోమా 13–19"
+      ],
+      "application": "Christians do not participate in idol worship itself (1 Cor 10:14–21), yet believers conscientiously differ on warm seasonal greetings or sharing non-ritual family meals. Whatever you decide before God, act with genuine courtesy and refuse to judge fellow Christians who hold a different secondary conviction.",
+      "guardrail": "",
+      "short_reply": "Christians do not participate in idol worship itself (1 Cor 10:14–21), yet believers conscientiously differ on warm seasonal greetings or sharing non-ritual family meals.",
+      "keywords": [
+        "balancing",
+        "christ",
+        "conscience",
+        "diwali",
+        "exclusive",
+        "family",
+        "festival",
+        "first-generation",
+        "invitations",
+        "love",
+        "neighborhood",
+        "neighbors",
+        "pluralistic",
+        "sankranti",
+        "wishes",
+        "workplace",
+        "worship"
+      ]
+    },
+    {
+      "id": "13.2",
+      "domain_id": 13,
+      "domain_name": "Pluralistic Workplace, Neighborhood, and First-Generation Family Conscience",
+      "title": "Office Ayudha Puja, Prasadam & Kumkum/Tilak Dilemmas",
+      "situations": "Workplace courtesy without violating conscience",
+      "pastoral_functions": [
+        "Wisdom",
+        "Protection of Conscience"
+      ],
+      "scriptures": "1 Corinthians 8:4–13 (1 కొరింథీయులకు 8:4–13); 1 Corinthians 10:25–31 (1 కొరింథీయులకు 10:25–31); 1 Peter 3:15–16 (1 పేతురు 3:15–16)",
+      "telugu_refs": [
+        "1 కొరింథీయులకు 8:4–13",
+        "1 కొరింథీయులకు 10:25–31",
+        "1 పేతురు 3:15–16"
+      ],
+      "application": "Idols hold no real spiritual power over ordinary food, so do not live in superstitious fear; yet refrain graciously when eating or participating is explicitly framed as ritual worship or would wound a weaker believer's or colleague's conscience. Decline warmly—never disdainfully.",
+      "guardrail": "",
+      "short_reply": "Idols hold no real spiritual power over ordinary food, so do not live in superstitious fear; yet refrain graciously when eating or participating is explicitly framed as ritual worship or would wound a weaker believer's or colleague's conscience.",
+      "keywords": [
+        "ayudha",
+        "conscience",
+        "courtesy",
+        "dilemmas",
+        "family",
+        "first-generation",
+        "kumkum",
+        "neighborhood",
+        "office",
+        "pluralistic",
+        "prasadam",
+        "puja",
+        "tilak",
+        "violating",
+        "without",
+        "workplace"
+      ]
+    },
+    {
+      "id": "13.3",
+      "domain_id": 13,
+      "domain_name": "Pluralistic Workplace, Neighborhood, and First-Generation Family Conscience",
+      "title": "First-Generation Christians & Hindu Parents' Ritual Expectations",
+      "situations": "Family festivals, funeral rites, fear of hurting parents",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Courage"
+      ],
+      "scriptures": "Daniel 1 & 3 ( దానియిేలు 1; 3); Ephesians 6:1–3 ( 6:1–3); 1 ఎఫెసీయులకు Peter 3:15–16 (1 3:15–16); 1 పేతురు John 1:9 (1 యోహాను 1:9)",
+      "telugu_refs": [
+        "దానియిేలు 1; 3",
+        "1 యోహాను 1:9"
+      ],
+      "application": "Honor your parents warmly in every non-worship way—presence, affection, service, and financial care—while setting humble, clear boundaries around rituals invoking other deities. If you stumbled under intense family pressure, confess and receive Christ's grace without despair.",
+      "guardrail": "",
+      "short_reply": "Honor your parents warmly in every non-worship way—presence, affection, service, and financial care—while setting humble, clear boundaries around rituals invoking other deities.",
+      "keywords": [
+        "christians",
+        "conscience",
+        "expectations",
+        "family",
+        "fear",
+        "festivals",
+        "first-generation",
+        "funeral",
+        "hindu",
+        "hurting",
+        "neighborhood",
+        "parents",
+        "parents'",
+        "pluralistic",
+        "rites",
+        "ritual",
+        "workplace"
+      ]
+    },
+    {
+      "id": "13.4",
+      "domain_id": 13,
+      "domain_name": "Pluralistic Workplace, Neighborhood, and First-Generation Family Conscience",
+      "title": "Living With Non-Christian Roommates in Hostels/PGs",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Strength"
+      ],
+      "scriptures": "Matthew 5:16 ( మత్తయి 5:16); 1 Peter 2:12 (1 2:12); Proverbs పేతురు 13:20 ( 13:20); సామెతలు Proverbs 17:17 ( 17:17) సామెతలు",
+      "telugu_refs": [
+        "మత్తయి 5:16"
+      ],
+      "application": "Live as quiet, respectful light through everyday integrity and kindness rather than pestering roommates. Guard against drifting lukewarm by anchoring yourself in a local church or campus fellowship (such as UESI/ICEU).",
+      "guardrail": "",
+      "short_reply": "Live as quiet, respectful light through everyday integrity and kindness rather than pestering roommates. Guard against drifting lukewarm by anchoring yourself in a local church or campus fellowship (such as UESI/ICEU).",
+      "keywords": [
+        "conscience",
+        "family",
+        "first-generation",
+        "hostels",
+        "living",
+        "neighborhood",
+        "non-christian",
+        "pgs",
+        "pluralistic",
+        "roommates",
+        "workplace"
+      ]
+    },
+    {
+      "id": "13.5",
+      "domain_id": 13,
+      "domain_name": "Pluralistic Workplace, Neighborhood, and First-Generation Family Conscience",
+      "title": "Hosting Cottage Prayers (Gruha Prardhana) & Neighbor Courtesy",
+      "situations": "Noise boundaries, hosting perfectionism, Martha-stress",
+      "pastoral_functions": [
+        "Wisdom",
+        "Comfort"
+      ],
+      "scriptures": "Luke 10:38–42 ( లూకా 10:38–42); Romans 12:18 & 14:19 ( రోమా 12:18; 14:19); 3 John 5–8 (3 1:5–8) యోహాను",
+      "telugu_refs": [
+        "లూకా 10:38–42",
+        "రోమా 12:18; 14:19"
+      ],
+      "application": "Offer warm hospitality without Martha-anxiety over a spotless house or elaborate snacks. Honor neighbors' peace by avoiding intrusive loudspeakers at night—love of neighbor includes acoustic courtesy.",
+      "guardrail": "",
+      "short_reply": "Offer warm hospitality without Martha-anxiety over a spotless house or elaborate snacks. Honor neighbors' peace by avoiding intrusive loudspeakers at night—love of neighbor includes acoustic courtesy.",
+      "keywords": [
+        "boundaries",
+        "conscience",
+        "cottage",
+        "courtesy",
+        "family",
+        "first-generation",
+        "gruha",
+        "hosting",
+        "martha-stress",
+        "neighbor",
+        "neighborhood",
+        "noise",
+        "perfectionism",
+        "pluralistic",
+        "prardhana",
+        "prayers",
+        "workplace"
+      ]
+    },
+    {
+      "id": "13.6",
+      "domain_id": 13,
+      "domain_name": "Pluralistic Workplace, Neighborhood, and First-Generation Family Conscience",
+      "title": "Facing Village Ostracism, Anti-Minority Taunts, or Burial Disputes",
+      "situations": "",
+      "pastoral_functions": [
+        "Strength",
+        "Honest Lament",
+        "Protection & Boundaries"
+      ],
+      "scriptures": "Romans 12:17–21 ( 12:17–21); 1 రోమా Peter 4:12–13 (1 4:12–13); Acts పేతురు 23:3 ( అపొస్తలుల 23:3 — lawful కార్యములు rights)",
+      "telugu_refs": [
+        "అపొస్తలుల 23:3 — lawful కార్యములు rights"
+      ],
+      "application": "Christ shares the rejection of His people; refuse hatred and retaliation while lawfully invoking constitutional protections and community solidarity when rights or safety are threatened.",
+      "guardrail": "",
+      "short_reply": "Christ shares the rejection of His people; refuse hatred and retaliation while lawfully invoking constitutional protections and community solidarity when rights or safety are threatened.",
+      "keywords": [
+        "anti-minority",
+        "burial",
+        "conscience",
+        "disputes",
+        "facing",
+        "family",
+        "first-generation",
+        "neighborhood",
+        "ostracism",
+        "pluralistic",
+        "taunts",
+        "village",
+        "workplace"
+      ]
+    },
+    {
+      "id": "13.7",
+      "domain_id": 13,
+      "domain_name": "Pluralistic Workplace, Neighborhood, and First-Generation Family Conscience",
+      "title": "Hosting Holiday/Birthday Family Gatherings With Difficult Relatives",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Boundaries",
+        "Comfort"
+      ],
+      "scriptures": "Proverbs 15:1 ( 15:1); సామెతలు Romans 12:18 ( రోమా 12:18); Luke 10:41–42 ( 10:41–42) లూకా",
+      "telugu_refs": [
+        "రోమా 12:18"
+      ],
+      "application": "You are not required to absorb unsafe verbal attacks just because \"they're family,\" nor do event details matter more than people. Step away briefly to ground yourself, keep words gracious, and release perfectionism.",
+      "guardrail": "",
+      "short_reply": "You are not required to absorb unsafe verbal attacks just because \"they're family,\" nor do event details matter more than people. Step away briefly to ground yourself, keep words gracious, and release perfectionism.",
+      "keywords": [
+        "birthday",
+        "conscience",
+        "difficult",
+        "family",
+        "first-generation",
+        "gatherings",
+        "holiday",
+        "hosting",
+        "neighborhood",
+        "pluralistic",
+        "relatives",
+        "workplace"
+      ]
+    },
+    {
+      "id": "14.1",
+      "domain_id": 14,
+      "domain_name": "Migration, Gulf and Diaspora Separation, Visa Anxiety, and Elderly Parents",
+      "title": "Gulf Labor-Camp Isolation, Extreme Heat & Health Vulnerability",
+      "situations": "Telangana/AP Gulf workers missing family, lacking health cards",
+      "pastoral_functions": [
+        "Comfort",
+        "Honest Lament",
+        "Wisdom"
+      ],
+      "scriptures": "Psalm 121:5–8 ( కీర్తనలు 121:5–8); Isaiah 43:2 ( 43:2); 1 యిెషయా Corinthians 6:19–20 (1 కొరింథీయులకు 6:19–20)",
+      "telugu_refs": [
+        "కీర్తనలు 121:5–8",
+        "1 కొరింథీయులకు 6:19–20"
+      ],
+      "application": "No desert or labor camp lies beyond God's watch. Steward your body carefully (hydration, balanced meals, diabetes and blood-pressure tracking) and reject sedative or substance coping that endangers both health and legal safety under strict foreign drug laws.",
+      "guardrail": "",
+      "short_reply": "No desert or labor camp lies beyond God's watch. Steward your body carefully (hydration, balanced meals, diabetes and blood-pressure tracking) and reject sedative or substance coping that endangers both health and legal safety under strict foreign drug laws.",
+      "keywords": [
+        "anxiety",
+        "cards",
+        "diaspora",
+        "elderly",
+        "extreme",
+        "family",
+        "gulf",
+        "health",
+        "heat",
+        "isolation",
+        "labor-camp",
+        "lacking",
+        "migration",
+        "missing",
+        "parents",
+        "separation",
+        "telangana",
+        "visa",
+        "vulnerability",
+        "workers"
+      ]
+    },
+    {
+      "id": "14.2",
+      "domain_id": 14,
+      "domain_name": "Migration, Gulf and Diaspora Separation, Visa Anxiety, and Elderly Parents",
+      "title": "Foreign Wage Theft, Sudden Layoffs & Stranded Migrant Workers",
+      "situations": "",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Honest Lament"
+      ],
+      "scriptures": "Psalm 146:7–9 ( కీర్తనలు 146:7–9); Proverbs 22:22–23 ( సామెతలు 22:22–23); Jeremiah 22:3 ( 22:3) యిర్మయా",
+      "telugu_refs": [
+        "కీర్తనలు 146:7–9",
+        "సామెతలు 22:22–23"
+      ],
+      "application": "God executes justice for the oppressed and champions the cause of exploited workers. Seek verified embassy legal aid, migrant-welfare helplines, and church solidarity rather than enduring wage theft silently.",
+      "guardrail": "",
+      "short_reply": "God executes justice for the oppressed and champions the cause of exploited workers. Seek verified embassy legal aid, migrant-welfare helplines, and church solidarity rather than enduring wage theft silently.",
+      "keywords": [
+        "anxiety",
+        "diaspora",
+        "elderly",
+        "foreign",
+        "gulf",
+        "layoffs",
+        "migrant",
+        "migration",
+        "parents",
+        "separation",
+        "stranded",
+        "sudden",
+        "theft",
+        "visa",
+        "wage",
+        "workers"
+      ]
+    },
+    {
+      "id": "14.3",
+      "domain_id": 14,
+      "domain_name": "Migration, Gulf and Diaspora Separation, Visa Anxiety, and Elderly Parents",
+      "title": "Left-Behind Spouses & Children Managing Alone",
+      "situations": "Remittance pauses, school-fee fear, single-handed parenting",
+      "pastoral_functions": [
+        "Comfort",
+        "Strength",
+        "Wisdom"
+      ],
+      "scriptures": "Isaiah 41:10 ( యిెషయా 41:10); Philippians 4:6–7 ( ఫిలిపీయులకు 4:6–7); Galatians 6:2 ( 6:2) గలతీయులకు",
+      "telugu_refs": [
+        "యిెషయా 41:10",
+        "ఫిలిపీయులకు 4:6–7"
+      ],
+      "application": "Carrying an entire household while your partner works thousands of kilometers away is exhausting. Lean on local church fellowship and transparent family budgeting rather than isolating in debt or shame.",
+      "guardrail": "",
+      "short_reply": "Carrying an entire household while your partner works thousands of kilometers away is exhausting. Lean on local church fellowship and transparent family budgeting rather than isolating in debt or shame.",
+      "keywords": [
+        "alone",
+        "anxiety",
+        "children",
+        "diaspora",
+        "elderly",
+        "fear",
+        "gulf",
+        "left-behind",
+        "managing",
+        "migration",
+        "parenting",
+        "parents",
+        "pauses",
+        "remittance",
+        "school-fee",
+        "separation",
+        "single-handed",
+        "spouses",
+        "visa"
+      ]
+    },
+    {
+      "id": "14.4",
+      "domain_id": 14,
+      "domain_name": "Migration, Gulf and Diaspora Separation, Visa Anxiety, and Elderly Parents",
+      "title": "US H1B / Visa / Green-Card Backlog & \"Aging-Out\" Anxiety",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Perspective"
+      ],
+      "scriptures": "Proverbs 19:21 ( 19:21); సామెతలు James 4:13–16 ( 4:13–16); యాకోబు Jeremiah 29:4–7 ( 29:4–7); 1 యిర్మయా Peter 2:11 (1 పేతురు 2:11)",
+      "telugu_refs": [
+        "1 పేతురు IRV"
+      ],
+      "application": "Foreign citizenship is a practical option, not an ultimate identity—believers are citizens of God's kingdom wherever they live. Hold plans with \"If the Lord wills,\" build realistic financial and family contingency plans rather than gambling passively, and protect children from absorbing chronic parental panic.",
+      "guardrail": "",
+      "short_reply": "Foreign citizenship is a practical option, not an ultimate identity—believers are citizens of God's kingdom wherever they live.",
+      "keywords": [
+        "aging-out",
+        "anxiety",
+        "backlog",
+        "diaspora",
+        "elderly",
+        "green-card",
+        "gulf",
+        "h1b",
+        "migration",
+        "parents",
+        "separation",
+        "visa"
+      ]
+    },
+    {
+      "id": "14.5",
+      "domain_id": 14,
+      "domain_name": "Migration, Gulf and Diaspora Separation, Visa Anxiety, and Elderly Parents",
+      "title": "Missing a Parent's Funeral Due to Visa-Stamping Traps",
+      "situations": "",
+      "pastoral_functions": [
+        "Honest Lament",
+        "Comfort",
+        "Healing"
+      ],
+      "scriptures": "Psalm 34:18 ( కీర్తనలు 34:18); Psalm 56:8 ( 56:8); Romans కీర్తనలు 8:1 ( 8:1) రోమా",
+      "telugu_refs": [
+        "కీర్తనలు 34:18"
+      ],
+      "application": "Being legally blocked from flying home when a mother or father passes is agonizing—refuse self-condemnation over an impossible immigration constraint. Grieve honestly with local believers and honor your parent's memory in love.",
+      "guardrail": "",
+      "short_reply": "Being legally blocked from flying home when a mother or father passes is agonizing—refuse self-condemnation over an impossible immigration constraint. Grieve honestly with local believers and honor your parent's memory in love.",
+      "keywords": [
+        "anxiety",
+        "diaspora",
+        "due",
+        "elderly",
+        "funeral",
+        "gulf",
+        "migration",
+        "missing",
+        "parent's",
+        "parents",
+        "separation",
+        "traps",
+        "visa",
+        "visa-stamping"
+      ]
+    },
+    {
+      "id": "14.6",
+      "domain_id": 14,
+      "domain_name": "Migration, Gulf and Diaspora Separation, Visa Anxiety, and Elderly Parents",
+      "title": "Elderly Parents Living Alone in India While Children Are Abroad",
+      "situations": "Torn between career abroad and caring for aging/widowed parents",
+      "pastoral_functions": [
+        "Wisdom",
+        "Comfort",
+        "Gentle Conviction"
+      ],
+      "scriptures": "1 Timothy 5:8 (1 5:8); తిమోతికి Ephesians 6:2–3 ( 6:2–3); ఎఫెసీయులకు Isaiah 46:4 ( యిెషయా 46:4); Proverbs 15:22 ( 15:22) సామెతలు",
+      "telugu_refs": [
+        "యిెషయా 46:4"
+      ],
+      "application": "To adult children: Honoring aging parents requires concrete care—whether returning home, arranging reliable local companionship and medical support, or sharing duties fairly among siblings. To aging parents: God Himself carries you even when your children live across oceans.",
+      "guardrail": "",
+      "short_reply": "To adult children: Honoring aging parents requires concrete care—whether returning home, arranging reliable local companionship and medical support, or sharing duties fairly among siblings.",
+      "keywords": [
+        "abroad",
+        "aging",
+        "alone",
+        "anxiety",
+        "are",
+        "between",
+        "career",
+        "caring",
+        "children",
+        "diaspora",
+        "elderly",
+        "gulf",
+        "india",
+        "living",
+        "migration",
+        "parents",
+        "separation",
+        "torn",
+        "visa",
+        "while",
+        "widowed"
+      ]
+    },
+    {
+      "id": "14.7",
+      "domain_id": 14,
+      "domain_name": "Migration, Gulf and Diaspora Separation, Visa Anxiety, and Elderly Parents",
+      "title": "Reverse Culture Shock & Feeling \"In-Between\" After Returning to India",
+      "situations": "",
+      "pastoral_functions": [
+        "Comfort",
+        "Strength"
+      ],
+      "scriptures": "1 Peter 2:11 (1 పేతురు 2:11); Psalm 46:1 ( 46:1); Hebrews కీర్తనలు 13:5 ( 13:5) హె్రయులకు",
+      "telugu_refs": [
+        "1 పేతురు 2:11"
+      ],
+      "application": "Feeling like an outsider in both countries echoes God's pilgrim people; God Himself remains your unshakable refuge and home across every geographic transition.",
+      "guardrail": "",
+      "short_reply": "Feeling like an outsider in both countries echoes God's pilgrim people; God Himself remains your unshakable refuge and home across every geographic transition.",
+      "keywords": [
+        "anxiety",
+        "culture",
+        "diaspora",
+        "elderly",
+        "feeling",
+        "gulf",
+        "in-between",
+        "india",
+        "migration",
+        "parents",
+        "returning",
+        "reverse",
+        "separation",
+        "shock",
+        "visa"
+      ]
+    },
+    {
+      "id": "15.1",
+      "domain_id": 15,
+      "domain_name": "Mental Health Stigma, Superstition, Generational Curses, and Crisis Care",
+      "title": "Clinical Depression, Panic Attacks & \"Pray It Away\" Stigma",
+      "situations": "",
+      "pastoral_functions": [
+        "Healing",
+        "Comfort",
+        "Wisdom"
+      ],
+      "scriptures": "Matthew 9:12 ( మత్తయి 9:12); Proverbs 11:14 & 15:22 ( సామెతలు 11:14; 15:22); 1 Kings 19:4–8 (1 రాజులు 19:4–8); Psalm 42:5 ( 42:5) కీర్తనలు",
+      "telugu_refs": [
+        "మత్తయి 9:12",
+        "సామెతలు 11:14; 15:22",
+        "1 రాజులు 19:4–8"
+      ],
+      "application": "Depression and anxiety disorders have real biological and neurological roots—we never tell a cancer patient to merely \"pray it away\" without doctors. Therapy, psychiatric care, and prayer work together under God's mercy.",
+      "guardrail": "",
+      "short_reply": "Depression and anxiety disorders have real biological and neurological roots—we never tell a cancer patient to merely \"pray it away\" without doctors. Therapy, psychiatric care, and prayer work together under God's mercy.",
+      "keywords": [
+        "attacks",
+        "away",
+        "clinical",
+        "curses",
+        "depression",
+        "generational",
+        "health",
+        "mental",
+        "panic",
+        "pray",
+        "stigma",
+        "superstition"
+      ]
+    },
+    {
+      "id": "15.2",
+      "domain_id": 15,
+      "domain_name": "Mental Health Stigma, Superstition, Generational Curses, and Crisis Care",
+      "title": "Religious OCD Intrusive Thoughts & Physical Symptoms During Prayer",
+      "situations": "Scrupulosity, hyperventilation numbness",
+      "pastoral_functions": [
+        "Comfort",
+        "Wisdom",
+        "Truth Romans 8:1 ("
+      ],
+      "scriptures": "రోమా 8:1); 1 John 3:20 (1 3:20); యోహాను Hebrews 4:15–16 ( 4:15–16) హె్రయులకు",
+      "telugu_refs": [],
+      "application": "Unwanted intrusive thoughts are symptoms of an anxious brain, not willful sin—God knows all things and is greater than our anxious hearts. Likewise, dizziness or tingling during intense breathing in prayer can simply reflect physiological hyperventilation; consult a clinician calmly.",
+      "guardrail": "",
+      "short_reply": "Unwanted intrusive thoughts are symptoms of an anxious brain, not willful sin—God knows all things and is greater than our anxious hearts.",
+      "keywords": [
+        "curses",
+        "during",
+        "generational",
+        "health",
+        "hyperventilation",
+        "intrusive",
+        "mental",
+        "numbness",
+        "ocd",
+        "physical",
+        "prayer",
+        "religious",
+        "scrupulosity",
+        "stigma",
+        "superstition",
+        "symptoms",
+        "thoughts"
+      ]
+    },
+    {
+      "id": "15.3",
+      "domain_id": 15,
+      "domain_name": "Mental Health Stigma, Superstition, Generational Curses, and Crisis Care",
+      "title": "Fear of Generational Curses (Taratarala Shapam), Dishti, or Chetabadi",
+      "situations": "",
+      "pastoral_functions": [
+        "Protection & Dignity",
+        "Gentle Conviction",
+        "Freedom"
+      ],
+      "scriptures": "Ezekiel 18:2, 20 ( 18:2, 20); యిెహెజే్కలు Galatians 3:13 ( 3:13); గలతీయులకు Colossians 1:13–14 ( కొలొస్సయులకు 1:13–14); Deuteronomy 18:10–12 ( ది్వతీయోపదేశకాండము 18:10–12)",
+      "telugu_refs": [
+        "కొలొస్సయులకు 1:13–14",
+        "ది్వతీయోపదేశకాండము 18:10–12"
+      ],
+      "application": "Christ became a curse for us and transferred believers out of darkness—no ancestral curse or evil eye (dishti) overrules His finished cross. Take personal responsibility for learned family habits without letting profiteering preachers terrify you.",
+      "guardrail": "",
+      "short_reply": "Christ became a curse for us and transferred believers out of darkness—no ancestral curse or evil eye (dishti) overrules His finished cross. Take personal responsibility for learned family habits without letting profiteering preachers terrify you.",
+      "keywords": [
+        "chetabadi",
+        "curses",
+        "dishti",
+        "fear",
+        "generational",
+        "health",
+        "mental",
+        "shapam",
+        "stigma",
+        "superstition",
+        "taratarala"
+      ]
+    },
+    {
+      "id": "15.4",
+      "domain_id": 15,
+      "domain_name": "Mental Health Stigma, Superstition, Generational Curses, and Crisis Care",
+      "title": "Feeling \"Too Far Gone\" or Fear of Losing the Holy Spirit",
+      "situations": "",
+      "pastoral_functions": [
+        "Healing",
+        "Comfort",
+        "Gentle Conviction"
+      ],
+      "scriptures": "1 John 1:9 (1 యోహాను 1:9); Psalm 51:10–12 ( 51:10–12); కీర్తనలు Psalm 34:22 ( కీర్తనలు 34:22); Romans 8:38–39 ( 8:38–39) రోమా",
+      "telugu_refs": [
+        "1 యోహాను 1:9",
+        "కీర్తనలు 34:22"
+      ],
+      "application": "Despair over sin is often evidence the Spirit has not abandoned you. Bring hidden habits into the light, pray David's prayer for a renewed heart ( ), శుద్ధహృదయము and walk forward in Christ's unbreakable mercy.",
+      "guardrail": "",
+      "short_reply": "Despair over sin is often evidence the Spirit has not abandoned you. Bring hidden habits into the light, pray David's prayer for a renewed heart ( ), శుద్ధహృదయము and walk forward in Christ's unbreakable mercy.",
+      "keywords": [
+        "curses",
+        "far",
+        "fear",
+        "feeling",
+        "generational",
+        "gone",
+        "health",
+        "holy",
+        "losing",
+        "mental",
+        "spirit",
+        "stigma",
+        "superstition",
+        "too"
+      ]
+    },
+    {
+      "id": "15.5",
+      "domain_id": 15,
+      "domain_name": "Mental Health Stigma, Superstition, Generational Curses, and Crisis Care",
+      "title": "South Asian Parental Mental-Health Denial & WhatsApp Misinformation",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Gentle Conviction",
+        "Protection"
+      ],
+      "scriptures": "James 1:19 ( యాకోబు 1:19); Proverbs 12:15 ( 12:15); 1 సామెతలు Thessalonians 5:23 (1 5:23) థెస్సలొనీకయులకు",
+      "telugu_refs": [
+        "యాకోబు 1:19"
+      ],
+      "application": "To parents: Dismissing a teenager's distress (\"you don't know what stress is\") or fearing \"log kya kahenge\" blocks life-saving care. Listen calmly without judgment and seek verified Telugu or English clinical support.",
+      "guardrail": "",
+      "short_reply": "To parents: Dismissing a teenager's distress (\"you don't know what stress is\") or fearing \"log kya kahenge\" blocks life-saving care. Listen calmly without judgment and seek verified Telugu or English clinical support.",
+      "keywords": [
+        "asian",
+        "curses",
+        "denial",
+        "generational",
+        "health",
+        "mental",
+        "mental-health",
+        "misinformation",
+        "parental",
+        "south",
+        "stigma",
+        "superstition",
+        "whatsapp"
+      ]
+    },
+    {
+      "id": "15.6",
+      "domain_id": 15,
+      "domain_name": "Mental Health Stigma, Superstition, Generational Curses, and Crisis Care",
+      "title": "Acute Suicidal Thoughts & Feeling Like a Burden",
+      "situations": "Protection/Crisis: personal despair or noticing warning signs in someone else",
+      "pastoral_functions": [
+        "Protection & Boundaries",
+        "Honest Lament",
+        "Hope"
+      ],
+      "scriptures": "1 Kings 19:4–8 (1 19:4–8); Psalm రాజులు 88:1–2, 13 ( కీర్తనలు 88:1–2, 13); 2 Corinthians 1:8–9 (2 1:8–9); కొరింథీయులకు Psalm 139:14–16 ( 139:14–16); కీర్తనలు John 10:28 ( యోహాను 10:28)",
+      "telugu_refs": [
+        "కీర్తనలు 88:1–2, 13",
+        "యోహాను 10:28"
+      ],
+      "application": "Wanting pain to stop is a wound God tends, not an unforgivable sin—yet life belongs to God and your story is not over. Tell one safe person immediately, do not stay alone, and call Tele-MANAS 14416 or 112 right away.",
+      "guardrail": "",
+      "short_reply": "Wanting pain to stop is a wound God tends, not an unforgivable sin—yet life belongs to God and your story is not over. Tell one safe person immediately, do not stay alone, and call Tele-MANAS 14416 or 112 right away.",
+      "keywords": [
+        "acute",
+        "burden",
+        "curses",
+        "despair",
+        "else",
+        "feeling",
+        "generational",
+        "health",
+        "like",
+        "mental",
+        "noticing",
+        "personal",
+        "signs",
+        "someone",
+        "stigma",
+        "suicidal",
+        "superstition",
+        "thoughts",
+        "warning"
+      ]
+    },
+    {
+      "id": "15.7",
+      "domain_id": 15,
+      "domain_name": "Mental Health Stigma, Superstition, Generational Curses, and Crisis Care",
+      "title": "Walking With a Friend in Crisis Without Lecturing",
+      "situations": "",
+      "pastoral_functions": [
+        "Wisdom",
+        "Compassion Galatians 6:2"
+      ],
+      "scriptures": "( 6:2); గలతీయులకు Proverbs 17:17 ( 17:17); సామెతలు Psalm 82:3–4 ( కీర్తనలు 82:3–4) IRV)",
+      "telugu_refs": [
+        "కీర్తనలు 82:3–4"
+      ],
+      "application": "Ask kindly and directly (\"Are you thinking about harming yourself?\"—asking brings relief, not harm), listen without lecturing, never promise lethal secrecy, remove immediate danger, and make the first helpline call together.",
+      "guardrail": "",
+      "short_reply": "Ask kindly and directly (\"Are you thinking about harming yourself?\"—asking brings relief, not harm), listen without lecturing, never promise lethal secrecy, remove immediate danger, and make the first helpline call together.",
+      "keywords": [
+        "curses",
+        "friend",
+        "generational",
+        "health",
+        "lecturing",
+        "mental",
+        "stigma",
+        "superstition",
+        "walking",
+        "without"
+      ]
+    }
+  ],
+  "telugu_anchors": [
+    {
+      "ref": "Isaiah 41:10",
+      "telugu_ref": "యెషయా 41:10",
+      "role": "Presence in fear",
+      "bsi_ov": "నీకు తోడైయున్నాను భయపడకుము నేను నీ దేవుడనై యున్నాను దిగులుపడకుము నేను నిన్ను బలపరతును నీకు సహాయము చేయువాడను నేనే నీతియను నా దక్షిణహస్తముతో నిన్ను ఆదుకొందును.",
+      "irv": "నీకు తోడుగా ఉన్నాను, భయపడవద్దు. నేను నీ దేవుణ్ణి. దిగులు పడవద్దు. నేను నిన్ను బలపరుస్తాను. నీకు సహాయం చేస్తాను. నీతి అనే నా కుడిచేతితో నిన్ను ఆదుకుంటాను."
+    },
+    {
+      "ref": "Psalm 34:18",
+      "telugu_ref": "కీర్తనలు 34:18",
+      "role": "Nearness in heartbreak",
+      "bsi_ov": "విరిగిన హృదయముగలవారికి యెహోవా ఆసన్నుడు నలిగిన మనస్సుగలవారిని ఆయన రక్షించును.",
+      "irv": "విరిగిన హృదయం గల వాళ్లకు యెహోవా సమీపంగా ఉన్నాడు. నలిగిపోయిన మనస్సు గల వాళ్లను ఆయన రక్షిస్తాడు."
+    },
+    {
+      "ref": "Psalm 23:4",
+      "telugu_ref": "కీర్తనలు 23:4",
+      "role": "Walking dark valleys",
+      "bsi_ov": "గాఢాంధకారపు లోయలో నేను సంచరించినను ఏ అపాయమునకు భయపడను నీవు నాకు తోడై యుందువు నీ దుడ్డుకఱ్ఱయు నీ దండమును నన్ను ఆదరించును.",
+      "irv": "చావు నీడ ఉన్న లోయ గుండా నేను నడిచినా, ఏ హానికీ భయపడను. ఎందుకంటే నువ్వు నాతో ఉన్నావు. నీ దండం, నీ చేతికర్ర నాకు ఆదరణ కలిగిస్తాయి."
+    },
+    {
+      "ref": "Psalm 56:8",
+      "telugu_ref": "కీర్తనలు 56:8",
+      "role": "Tears honored by God",
+      "bsi_ov": "నా సంచారములను నీవు లెక్కించియున్నావు నా కన్నీళ్లు నీ బుడ్డిలో నుంచబడి యున్నవి అవి నీ కవిలెలో కనబడును గదా.",
+      "irv": "నా పలాయనాలను నువ్వు లెక్కించావు. నా అశ్రువులు నీ ఎదుట ఉన్న సీసాలో నింపావు. అవన్నీ నీ పుస్తకంలో కనిపిస్తాయి కదా."
+    },
+    {
+      "ref": "Psalm 11:5",
+      "telugu_ref": "కీర్తనలు 11:5",
+      "role": "God hates violence",
+      "bsi_ov": "యెహోవా నీతిమంతులను పరిశీలించును దుష్టులును బలాత్కారాసక్తులును ఆయనకు అసహ్యులు.",
+      "irv": "యెహోవా న్యాయవంతులనూ, దుర్మార్గులనూ, ఇద్దరినీ పరిశీలన చేస్తున్నాడు. హింసించడం పనిగా పెట్టుకున్న వాళ్ళను ఆయన ద్వేషిస్తాడు."
+    },
+    {
+      "ref": "Proverbs 22:3",
+      "telugu_ref": "సామెతలు 22:3",
+      "role": "Refuge & boundaries",
+      "bsi_ov": "బుద్ధిమంతుడు అపాయము వచ్చుట చూచి దాగును జ్ఞానములేనివారు యోచింపక ఆపదలో పడుదురు.",
+      "irv": "బుద్ధిమంతుడు అపాయం రావడం చూసి దాక్కుంటాడు. అజ్ఞానులు అనాలోచనగా పోయి బాధలు కొని తెచ్చుకుంటారు."
+    },
+    {
+      "ref": "Proverbs 13:11",
+      "telugu_ref": "సామెతలు 13:11",
+      "role": "Against betting/easy money",
+      "bsi_ov": "మోసముచేత సంపాదించిన ధనము క్షీణించిపోవును కష్టము చేసి కూర్చుకొనువాడు తన ఆస్తిని వృద్ధిచేసికొనును.",
+      "irv": "మోసం చేసి సంపాదించిన సొత్తు తరిగి పోతుంది. కష్టపడి ధనం సంపాదించిన వాడు దాన్ని వృద్ధి పరుచుకుంటాడు."
+    },
+    {
+      "ref": "Isaiah 46:4",
+      "telugu_ref": "యెషయా 46:4",
+      "role": "Aging & gray hairs",
+      "bsi_ov": "ముదిమి వచ్చువరకు నిన్ను ఎత్తికొనువాడను నేనే తల వెండ్రుకలు నెరయువరకు నిన్ను ఎత్తికొనువాడను నేనే నేనే చేసియున్నాను చంకపెట్టుకొనువాడను నేనే నిన్ను ఎత్తికొనుచు రక్షించువాడను నేనే.",
+      "irv": "నువ్వు ముసలివాడివయ్యే వరకూ, నీ తల వెండ్రుకలు తెల్లగా అయ్యే వరకూ నిన్ను మోసేవాణ్ణి నేనే. నేనే నిన్ను చేశాను, నిన్ను ఎత్తుకునే వాణ్ణి, నిన్ను మోస్తూ రక్షించేవాణ్ణి కూడా నేనే."
+    },
+    {
+      "ref": "Matthew 11:28-29",
+      "telugu_ref": "మత్తయి 11:28-29",
+      "role": "Rest for the weary",
+      "bsi_ov": "ప్రయాసపడి భారము మోసికొనుచున్న సమస్త జనులారా, నా యొద్దకు రండి; నేను మీకు విశ్రాంతి కలుగజేతును. నేను సాత్వికుడను దీనమనస్సు గలవాడను...",
+      "irv": "మోయలేని బరువు మోస్తూ అలిసిపోయిన మీరంతా నా దగ్గరికి రండి. నేను మీకు విశ్రాంతినిస్తాను. నేను దీనుణ్ణి, వినయ మనసు గల వాణ్ణి..."
+    },
+    {
+      "ref": "John 9:3",
+      "telugu_ref": "యోహాను 9:3",
+      "role": "Not ancestral/personal sin",
+      "bsi_ov": "యేసు—వీడైనను వీని కన్నవారైనను పాపము చేయలేదు గాని, దేవుని క్రియలు వీనియందు ప్రత్యక్షపరచబడుటకే వీడు గ్రుడ్డివాడుగా పుట్టెను.",
+      "irv": "అందుకు యేసు, “వీడైనా, వీడిని కన్నవారైనా ఏ పాపమూ చేయలేదు. దేవుని పనులు వీడిలో వెల్లడి కావడానికే వీడు గుడ్డివాడుగా పుట్టాడు.”"
+    },
+    {
+      "ref": "1 Corinthians 6:12",
+      "telugu_ref": "1 కొరింథీయులకు 6:12",
+      "role": "Freedom from doomscrolling",
+      "bsi_ov": "అన్నిటియందు నాకు స్వాతంత్య్రము కలదుగాని అన్నియు చేయదగినవి కావు. అన్నిటియందు నాకు స్వాతంత్య్రము కలదుగాని నేను దేనిచేతను లోపరచుకొనబడనొల్లను.",
+      "irv": "...అన్ని విషయాల్లో స్వేచ్ఛ ఉంది గాని దేనినీ నన్ను లోపరచుకోనివ్వను."
+    },
+    {
+      "ref": "Galatians 3:28",
+      "telugu_ref": "గలతీయులకు 3:28",
+      "role": "No caste division in Christ",
+      "bsi_ov": "ఇందులో యూదుడని గ్రీసుదేశస్థుడని లేదు, దాసుడని స్వతంత్రుడని లేదు, పురుషుడని స్త్రీ అని లేదు; యేసుక్రీస్తునందు మీరందరును ఏకముగా ఉన్నారు.",
+      "irv": "ఇందులో యూదుడు-గ్రీసుదేశస్థుడనీ దాసుడు-స్వతంత్రుడనీ పురుషుడు-స్త్రీ అనీ తేడా లేదు. యేసు క్రీస్తులో మీరంతా ఒక్కటిగా ఉన్నారు."
+    },
+    {
+      "ref": "Philippians 4:6-7",
+      "telugu_ref": "ఫిలిప్పీయులకు 4:6-7",
+      "role": "Prayer over worry",
+      "bsi_ov": "దేనినిగూర్చియు చింతపడకుడి గాని ప్రతి విషయములోను ప్రార్థన విజ్ఞాపనములచేత కృతజ్ఞతాపూర్వకముగా మీ విన్నపములు దేవునికి తెలియజేయుడి. అప్పుడు సమస్త జ్ఞానమునకు మించిన దేవుని సమాధానము...",
+      "irv": "దేన్ని గూర్చీ చింతపడవద్దు. ప్రతి విషయంలోను ప్రార్థన విజ్ఞాపనలతో కృతజ్ఞతాపూర్వకంగా మీ విన్నపాలు దేవునికి తెలియజేయండి. అప్పుడు సమస్త జ్ఞానానికీ మించిన దేవుని శాంతి..."
+    },
+    {
+      "ref": "Colossians 3:21",
+      "telugu_ref": "కొలొస్సయులకు 3:21",
+      "role": "Parents not crushing kids",
+      "bsi_ov": "తండ్రులారా, మీ పిల్లల మనస్సు క్రుంగకుండునట్లు వారికి కోపము పుట్టింపకుడి.",
+      "irv": "తండ్రులారా, మీ పిల్లలు నిరుత్సాహపడకుండేలా వారిని రెచ్చగొట్టవద్దు."
+    },
+    {
+      "ref": "2 Timothy 1:7",
+      "telugu_ref": "2 తిమోతికి 1:7",
+      "role": "Courage, not anxiety shaming",
+      "bsi_ov": "దేవుడు మనకు శక్తియు ప్రేమయు, ఇంద్రియ నిగ్రహమునుగల ఆత్మనే యిచ్చెను గాని పిరికితనముగల ఆత్మ నియ్యలేదు.",
+      "irv": "దేవుడు మనకు శక్తీ, ప్రేమా, నిగ్రహం కలిగించే ఆత్మనే ఇచ్చాడు గాని పిరికితనం కలిగించే ఆత్మను ఇవ్వలేదు."
+    },
+    {
+      "ref": "1 Peter 5:7",
+      "telugu_ref": "1 పేతురు 5:7",
+      "role": "Casting anxiety on God",
+      "bsi_ov": "ఆయన మిమ్మునుగూర్చి చింతించుచున్నాడు గనుక మీ చింత యావత్తు ఆయనమీద వేయుడి.",
+      "irv": "ఆయన మీ గురించి శ్రద్ధ వహిస్తున్నాడు. కాబట్టి మీ ఆందోళన అంతా ఆయన మీద వేయండి."
+    }
+  ],
+  "helplines": [
+    {
+      "category": "Immediate Danger to Life (Police / Fire / Ambulance)",
+      "keywords": [
+        "emergency",
+        "danger",
+        "police",
+        "ambulance",
+        "attack",
+        "112"
+      ],
+      "helpline": "112 (National ERSS; Police also 100) — 24/7 pan-India unified emergency response",
+      "biblical_pairing": "Proverbs 22:3 (సామెతలు 22:3) & Romans 13:3-4 (రోమా 13:3-4)"
+    },
+    {
+      "category": "Exam Stress, Depression, Anxiety & Suicidal Despair",
+      "keywords": [
+        "suicide",
+        "suicidal",
+        "kill myself",
+        "end my life",
+        "want to die",
+        "self harm",
+        "cutting",
+        "exam despair",
+        "hopeless"
+      ],
+      "helpline": "Tele-MANAS: 14416 or 1-800-891-4416 (24/7 free, confidential, Telugu & English) | Manodarpan (Students): 8448440632 | Roshni (Hyd): +91 81420 20033 | Vandrevala: +91 99996 66555 | iCALL: 9152987821",
+      "biblical_pairing": "1 Kings 19:4-8 (1 రాజులు 19:4-8) & Psalm 34:18 (కీర్తనలు 34:18)"
+    },
+    {
+      "category": "Domestic Violence, Dowry Cruelty (Katnam) & Women's Safety",
+      "keywords": [
+        "domestic violence",
+        "hitting me",
+        "beating me",
+        "abusive husband",
+        "abusive spouse",
+        "dowry",
+        "katnam",
+        "choking",
+        "marital violence"
+      ],
+      "helpline": "Women Helpline: 181 (24/7 toll-free) | Telangana Bharosa Centre (Hyd): 040-27852355 | TS SHE Teams WhatsApp: 9490617444 / 8712656856 & T-Safe app | AP Shakti Teams / Mahila Police | Sakhi One Stop Centres",
+      "biblical_pairing": "Psalm 11:5 (కీర్తనలు 11:5), Psalm 72:14 (కీర్తనలు 72:14) & 1 Corinthians 7:15 (1 కొరింథీయులకు 7:15)"
+    },
+    {
+      "category": "Children Under 18 in Abuse, Neglect, or Child-Marriage Risk",
+      "keywords": [
+        "child abuse",
+        "childline",
+        "minor abuse",
+        "child marriage",
+        "parents hitting"
+      ],
+      "helpline": "Childline: 1098 (integrated with ERSS 112) — 24/7 free emergency child protection",
+      "biblical_pairing": "Psalm 10:17-18 (కీర్తనలు 10:17-18) & Isaiah 1:17 (యెషయా 1:17)"
+    },
+    {
+      "category": "7-Day Predatory Loan-App Blackmail & Financial Cyber Fraud",
+      "keywords": [
+        "loan app",
+        "7 day loan",
+        "blackmail",
+        "morphed photo",
+        "contact list",
+        "extortion",
+        "cyber fraud",
+        "chit fund scam"
+      ],
+      "helpline": "National Cyber Crime Helpline: 1930 | Emergency: 112 | Tele-MANAS: 14416",
+      "biblical_pairing": "Ephesians 5:11 (ఎఫెసీయులకు 5:11) & Proverbs 22:22-23 (సామెతలు 22:22-23)"
+    },
+    {
+      "category": "College & Hostel Ragging",
+      "keywords": [
+        "ragging",
+        "hostel bullying",
+        "seniors beating",
+        "hostel abuse"
+      ],
+      "helpline": "National Anti-Ragging Helpline: 1800-180-5522 | Emergency: 112",
+      "biblical_pairing": "Psalm 10:17-18 (కీర్తనలు 10:17-18) & Proverbs 31:8-9 (సామెతలు 31:8-9)"
+    }
+  ]
+}
