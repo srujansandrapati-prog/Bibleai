@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Everyday & Deep Faith Companion AI</title>
+  <title>Dual-Layer Christian Companion AI</title>
   <style>
     :root {
       --bg: #f4f7fb;
@@ -73,7 +73,7 @@
     }
 
     .msg {
-      max-width: 86%;
+      max-width: 88%;
       padding: 12px 15px;
       border-radius: 14px;
       line-height: 1.5;
@@ -194,11 +194,11 @@
 <header>
   <div>
     <h1>Christian Companion AI</h1>
-    <div class="sub">Everyday Lay-Christian Life + Deep 400-Situation Spiritual Knowledge Base</div>
+    <div class="sub">105 Everyday Lay-Christian Clusters + 400 Deep Spiritual Situations</div>
   </div>
   <div class="controls">
-    <button id="btnShort" class="pill-toggle active" title="Short, simple 2-3 sentence replies">Short Mode: ON</button>
-    <button id="btnTelugu" class="pill-toggle active" title="Show Telugu BSI O.V. / IRV references">Telugu: ON</button>
+    <button id="btnShort" class="pill-toggle active" title="Short, simple 1-2 sentence replies">Short Mode: ON</button>
+    <button id="btnTelugu" class="pill-toggle active" title="Show Telugu BSI O.V. / IRV verses">Telugu: ON</button>
   </div>
 </header>
 
@@ -210,360 +210,116 @@
 <div id="chat"></div>
 
 <div class="quick-chips">
-  <button class="chip" onclick="sendQuick('Stuck in traffic and angry')">Stuck in traffic</button>
-  <button class="chip" onclick="sendQuick('Bored doing dishes')">Bored doing chores</button>
-  <button class="chip" onclick="sendQuick('Driving test tomorrow, nervous')">Driving test nerves</button>
-  <button class="chip" onclick="sendQuick('Rent stress and car broke down')">Rent & car breakdown</button>
-  <button class="chip" onclick="sendQuick('Can\'t stop doomscrolling at 2am')">2 AM doomscrolling</button>
+  <button class="chip" onclick="sendQuick('Stuck in traffic and angry')">Traffic jam</button>
+  <button class="chip" onclick="sendQuick('Bored washing dishes')">Bored with chores</button>
+  <button class="chip" onclick="sendQuick('Driving test tomorrow, nervous')">Driving test</button>
+  <button class="chip" onclick="sendQuick('Car broke down and rent is due')">Car & rent stress</button>
+  <button class="chip" onclick="sendQuick('Scared of blood draw needle')">Needle fear</button>
+  <button class="chip" onclick="sendQuick('Doomscrolling at 2am')">2 AM scrolling</button>
   <button class="chip" onclick="sendQuick('Dark night of the soul and dryness')">Spiritual dryness</button>
 </div>
 
 <footer>
   <div class="input-wrap">
-    <input id="userInput" type="text" placeholder="Type anything... even a short phrase like 'tired', 'exam fear', or 'fought with wife'" />
+    <input id="userInput" type="text" placeholder="Type anything... even a short phrase like 'tired', 'driving test', or 'fought with wife'" />
     <button class="send" onclick="handleSend()">Send</button>
   </div>
 </footer>
 
 <script>
-/* ============================================================================
-   1. STATE & TOGGLES
-   ============================================================================ */
 let shortMode = true;
 let showTelugu = true;
-let DEEP_KB = [];       // Loaded from emotions_kb.json (400 situations)
-let AUDIT_KB = [];      // Loaded from misused_verses_audit.json + new PDF audit
-let LEXICON_KB = [];    // Loaded from lexicon_bridge.json
+let EVERYDAY_DATA = { clusters: [], telugu_anchors: [], helplines: [] };
+let DEEP_KB = [];
+let AUDIT_KB = [];
+let LEXICON_KB = [];
 
 const btnShort = document.getElementById("btnShort");
 const btnTelugu = document.getElementById("btnTelugu");
+
 btnShort.onclick = () => {
   shortMode = !shortMode;
   btnShort.classList.toggle("active", shortMode);
   btnShort.textContent = shortMode ? "Short Mode: ON" : "Short Mode: OFF (Deep)";
 };
+
 btnTelugu.onclick = () => {
   showTelugu = !showTelugu;
   btnTelugu.classList.toggle("active", showTelugu);
   btnTelugu.textContent = showTelugu ? "Telugu: ON" : "Telugu: OFF";
 };
 
-/* ============================================================================
-   2. NEW EVERYDAY LAY-CHRISTIAN DATABASE (From Everyday Christian Scripture Mapping.pdf)
-   ============================================================================ */
-const TELUGU_ANCHORS = {
-  "Isaiah 41:10": {
-    ref: "యెషయా 41:10",
-    bsi: "నీకు తోడైయున్నాను భయపడకుము నేను నీ దేవుడనై యున్నాను దిగులుపడకుము నేను నిన్ను బలపరతును.",
-    irv: "నీకు తోడుగా ఉన్నాను, భయపడవద్దు. నేను నీ దేవుణ్ణి. దిగులు పడవద్దు. నేను నిన్ను బలపరుస్తాను."
-  },
-  "Psalm 34:18": {
-    ref: "కీర్తనలు 34:18",
-    bsi: "విరిగిన హృదయముగలవారికి యెహోవా ఆసన్నుడు నలిగిన మనస్సుగలవారిని ఆయన రక్షించును.",
-    irv: "విరిగిన హృదయం గల వాళ్లకు యెహోవా సమీపంగా ఉన్నాడు. నలిగిపోయిన మనస్సు గల వాళ్లను ఆయన రక్షిస్తాడు."
-  },
-  "Psalm 11:5": {
-    ref: "కీర్తనలు 11:5",
-    bsi: "దుష్టులును బలాత్కారాసక్తులును ఆయనకు అసహ్యులు.",
-    irv: "హింసించడం పనిగా పెట్టుకున్న వాళ్ళను ఆయన ద్వేషిస్తాడు."
-  },
-  "Proverbs 22:3": {
-    ref: "సామెతలు 22:3",
-    bsi: "బుద్ధిమంతుడు అపాయము వచ్చుట చూచి దాగును.",
-    irv: "బుద్ధిమంతుడు అపాయం రావడం చూసి దాక్కుంటాడు."
-  },
-  "Matthew 11:28": {
-    ref: "మత్తయి 11:28",
-    bsi: "ప్రయాసపడి భారము మోసికొనుచున్న సమస్త జనులారా, నా యొద్దకు రండి; నేను మీకు విశ్రాంతి కలుగజేతును.",
-    irv: "మోయలేని బరువు మోస్తూ అలిసిపోయిన మీరంతా నా దగ్గరికి రండి. నేను మీకు విశ్రాంతినిస్తాను."
-  },
-  "1 Corinthians 6:12": {
-    ref: "1 కొరింథీయులకు 6:12",
-    bsi: "అన్నిటియందు నాకు స్వాతంత్ర్యము కలదుగాని నేను దేనిచేతను లోపరచుకొనబడనొల్లను.",
-    irv: "అన్ని విషయాల్లో స్వేచ్ఛ ఉంది గాని దేనినీ నన్ను లోపరచుకోనివ్వను."
-  },
-  "Philippians 4:6-7": {
-    ref: "ఫిలిప్పీయులకు 4:6-7",
-    bsi: "దేనినిగూర్చియు చింతపడకుడి గాని ప్రతి విషయములోను ప్రార్థన విజ్ఞాపనములచేత... దేవునికి తెలియజేయుడి.",
-    irv: "దేన్ని గూర్చీ చింతపడవద్దు. ప్రతి విషయంలోను ప్రార్థన విజ్ఞాపనలతో... మీ విన్నపాలు దేవునికి తెలియజేయండి."
-  },
-  "2 Timothy 1:7": {
-    ref: "2 తిమోతికి 1:7",
-    bsi: "దేవుడు మనకు శక్తియు ప్రేమయు, ఇంద్రియ నిగ్రహమునుగల ఆత్మనే యిచ్చెను గాని పిరికితనముగల ఆత్మ నియ్యలేదు.",
-    irv: "దేవుడు మనకు శక్తీ, ప్రేమా, నిగ్రహం కలిగించే ఆత్మనే ఇచ్చాడు గాని పిరికితనం కలిగించే ఆత్మను ఇవ్వలేదు."
-  },
-  "1 Peter 5:7": {
-    ref: "1 పేతురు 5:7",
-    bsi: "ఆయన మిమ్మునుగూర్చి చింతించుచున్నాడు గనుక మీ చింత యావత్తు ఆయనమీద వేయుడి.",
-    irv: "ఆయన మీ గురించి శ్రద్ధ వహిస్తున్నాడు. కాబట్టి మీ ఆందోళన అంతా ఆయన మీద వేయండి."
-  },
-  "Galatians 3:28": {
-    ref: "గలతీయులకు 3:28",
-    bsi: "యేసుక్రీస్తునందు మీరందరును ఏకముగా ఉన్నారు.",
-    irv: "యేసు క్రీస్తులో మీరంతా ఒక్కటిగా ఉన్నారు."
-  },
-  "Proverbs 13:11": {
-    ref: "సామెతలు 13:11",
-    bsi: "మోసముచేత సంపాదించిన ధనము క్షీణించిపోవును కష్టము చేసి కూర్చుకొనువాడు తన ఆస్తిని వృద్ధిచేసికొనును.",
-    irv: "మోసం చేసి సంపాదించిన సొత్తు తరిగి పోతుంది. కష్టపడి ధనం సంపాదించిన వాడు దాన్ని వృద్ధి పరుచుకుంటాడు."
-  }
-};
-
-const EVERYDAY_KB = [
-  // Domain 1: Daily Rhythms, Boredom, Chores, Commute
-  {
-    id: "E1.1", domain: "Daily Rhythms & Chores", function: "Strength & Comfort",
-    keywords: ["bored", "bore", "bore kodutundi", "dishes", "laundry", "chores", "housework", "cleaning", "routine", "monotonous", "groundhog"],
-    verses: "Colossians 3:23-24; 1 Corinthians 10:31; Luke 16:10",
-    teluguRef: "కొలొస్సయులకు 3:23-24",
-    shortReply: "Even washing dishes or folding laundry counts as real service to Jesus. You don't have to feel excited for small, faithful work to matter to God.",
-    deepReply: "Every unnoticed chore done with care is service offered directly to Jesus, not wasted survival. Faithfulness in small tasks builds durable character. (Guardrail: Chores do not belong exclusively to one gender—households should share care fairly.)"
-  },
-  {
-    id: "E1.3", domain: "Commute & Breakdowns", function: "Comfort & Wisdom",
-    keywords: ["car broke", "bike broke", "puncture", "breakdown", "stranded", "repair", "mechanic", "auto", "bus missed", "two-wheeler"],
-    verses: "Psalm 121:7-8; Philippians 4:6-7; Proverbs 19:21",
-    teluguAnchor: "Philippians 4:6-7",
-    shortReply: "Take a slow breath—God is still with you even on the side of the road. Pray for calm, call for practical help, and just handle the very next step.",
-    deepReply: "God watches over your going out and coming in even when plans collapse roadside. Pray for calm, accept practical help from neighbors or mechanics, and take today's next step without panic. (Guardrail: Psalm 121 promises God's keeping of your life, not mechanical immunity.)"
-  },
-  {
-    id: "E1.4", domain: "Traffic & Irritability", function: "Gentle Conviction & Wisdom",
-    keywords: ["traffic", "jam", "commute", "road rage", "honking", "rain delay", "monsoon", "late", "stuck"],
-    verses: "James 1:19-20; Proverbs 15:1; 1 Thessalonians 5:17",
-    teluguRef: "యాకోబు 1:19-20",
-    shortReply: "Traffic tests everyone's patience, and anger won't clear the road. Try a one-line breath prayer at the red light: 'Lord, slow my heart down.'",
-    deepReply: "Human anger never produces God's righteousness. Turn red lights and traffic crawls into short 'arrow prayers' asking God for steadiness and grace toward other commuters."
-  },
-  {
-    id: "E1.5", domain: "Power Cuts & Hostel/PG Stress", function: "Strength & Lament",
-    keywords: ["power cut", "current", "heatwave", "water shortage", "pg", "hostel", "summer", "no electricity"],
-    verses: "Philippians 4:11-13; Psalm 46:1-2; 1 Thessalonians 5:18",
-    teluguRef: "ఫిలిప్పీయులకు 4:11-13",
-    shortReply: "It is completely okay to feel drained by power cuts and heat. God is your steady refuge right there in the room, even when basic utilities fail.",
-    deepReply: "Honest discomfort is valid, yet constant grumbling drains roommates and families. God remains a present refuge when basic infrastructure fails."
-  },
-  // Domain 2: Everyday Devotional & Digital Distraction
-  {
-    id: "E2.1", domain: "Digital Distraction", function: "Gentle Conviction & Wisdom",
-    keywords: ["doomscrolling", "scrolling", "reels", "shorts", "instagram", "youtube", "phone", "2am", "late night", "procrastinating"],
-    verses: "1 Corinthians 6:12; 1 Corinthians 9:25-27; Proverbs 25:28",
-    teluguAnchor: "1 Corinthians 6:12",
-    shortReply: "You were made for freedom, not to be bossed around by an algorithm at 2 a.m. Put the phone across the room tonight—small practical boundaries honor God.",
-    deepReply: "Not everything permissible is beneficial; refusing to be mastered by an algorithm restores freedom and guards your mind like city walls. App blockers or charging your phone outside the bedroom are wise self-control."
-  },
-  {
-    id: "E2.2", domain: "Everyday Devotions", function: "Comfort & Wisdom",
-    keywords: ["bible boring", "sleepy", "fell asleep praying", "zoning out", "can't focus", "busy to pray", "quiet time", "devotional"],
-    verses: "Psalm 103:13-14; Matthew 11:28-30; 1 Peter 2:2",
-    teluguAnchor: "Matthew 11:28",
-    shortReply: "Falling asleep while praying or finding old language dry doesn't make you a fake Christian. God knows you're tired—five honest minutes or a few verses in simple language is enough today.",
-    deepReply: "God is a compassionate Father who remembers we are dust. Switch to a clear translation (like IRV Telugu alongside BSI O.V.), read small passages thoughtfully, and release streak-perfection guilt."
-  },
-  // Domain 3: Health & Medical Anxiety
-  {
-    id: "E3.1", domain: "Medical Anxiety", function: "Comfort & Strength",
-    keywords: ["needle", "injection", "blood draw", "dentist", "root canal", "surgery", "anesthesia", "biopsy", "scan", "lab report", "hospital", "doctor"],
-    verses: "Isaiah 41:10; Psalm 56:3; Hebrews 4:15-16",
-    teluguAnchor: "Isaiah 41:10",
-    shortReply: "Feeling your heart race at a clinic or before a needle is human biology, not weak faith. Jesus sympathizes with our weakness—breathe slowly, tell the nurse, and let God hold your hand right there.",
-    deepReply: "Involuntary nervous-system fear is not a sin. Pair honest prayer ('When I am afraid, I put my trust in you') with practical care and skilled physicians—medicine is one of God's ordinary means of mercy."
-  },
-  // Domain 4: Exams & Driving Tests
-  {
-    id: "E4.1", domain: "Tests & Exams", function: "Comfort, Strength & Wisdom",
-    keywords: ["driving test", "license", "exam", "board exam", "eamcet", "neet", "jee", "gate", "failed exam", "marks", "results", "blank", "study"],
-    verses: "2 Timothy 1:7; Philippians 4:6-7; Proverbs 3:5-6; Psalm 139:14",
-    teluguAnchor: "2 Timothy 1:7",
-    shortReply: "No exam sheet or driving test can measure your worth before God. Do your honest best, pray for a steady mind, and remember even a setback or retest is not the end of your story.",
-    deepReply: "God gives power, love, and a sound mind—not cowardice. Separate your identity from test scores. (Guardrail: Prayer is never a shortcut to skip studying or a vending-machine guarantee of miracle ranks.)"
-  },
-  // Domain 5: Work & Career
-  {
-    id: "E5.1", domain: "Work & Career", function: "Strength & Wisdom",
-    keywords: ["monday", "sunday night", "boss", "manager", "office", "job", "salary", "lpa", "layoff", "unemployed", "sunday shift", "tgpsc", "appsc", "work"],
-    verses: "Colossians 3:23-24; Joshua 1:9; Mark 2:27-28; Psalm 27:14",
-    teluguRef: "కొలొస్సయులకు 3:23-24",
-    shortReply: "God walks with you into Monday morning. You ultimately serve Christ—not a boss's mood or a salary package—and working a necessary Sunday shift is not a sin.",
-    deepReply: "Work with integrity unto Christ while keeping healthy boundaries. Leaving a toxic job or taking a different day for Sabbath rest is biblical wisdom, not a lack of faith."
-  },
-  // Domain 6: Money, Rent & Debt
-  {
-    id: "E6.1", domain: "Money & Rent Stress", function: "Comfort & Practical Wisdom",
-    keywords: ["rent", "bills", "money", "broke", "salary", "emi", "debt", "chit fund", "betting", "gambling", "tithe", "tithing", "loan"],
-    verses: "Matthew 6:11; Philippians 4:19; Proverbs 13:11; 2 Corinthians 9:7",
-    teluguAnchor: "Proverbs 13:11",
-    shortReply: "Never feel ashamed to ask God for rent or groceries—Jesus taught us to pray for daily bread. Pair honest prayer with a realistic budget, and stay far away from quick-money betting apps.",
-    deepReply: "God cares about daily bread and welcomes honest financial prayer. Guard against get-rich-quick gambling (Prov 13:11) and coercive tithing guilt—New Covenant giving is always cheerful and uncoerced (2 Cor 9:7)."
-  },
-  // Domain 7: Everyday Home & Marriage Friction
-  {
-    id: "E7.1", domain: "Home & Marriage Friction", function: "Gentle Conviction & Healing",
-    keywords: ["fight with wife", "fight with husband", "spouse", "argued", "yelled at kids", "temper", "snapped", "way to church", "apology", "sorry", "sulking"],
-    verses: "Ephesians 4:26-27, 32; James 1:19-20; Proverbs 15:1; Matthew 5:23-24",
-    teluguRef: "ఎఫెసీయులకు 4:26, 32",
-    shortReply: "Close family life tests our patience fast, and snapping happens—but don't let pride keep it going. Offer a clean, unconditional 'I'm sorry' without a 'but', and choose peace over winning a petty argument.",
-    deepReply: "Human anger never builds righteousness at home. Own your harsh words simply, kneel down to apologize to children when you lose your temper, and reconcile honestly rather than faking smiles at church."
-  },
-  // Domain 8: Birthdays, Singleness & Aging
-  {
-    id: "E8.1", domain: "Birthdays, Singleness & Milestones", function: "Comfort & Honest Lament",
-    keywords: ["birthday", "single", "unmarried", "marriage", "relatives asking", "aunties", "infertility", "no kids", "getting old", "aging", "behind"],
-    verses: "Psalm 90:12; Isaiah 56:3-5; Isaiah 46:4; Psalm 56:8",
-    teluguRef: "యెషయా 46:4; కీర్తనలు 90:12",
-    shortReply: "It hurts when milestones arrive and relatives ask invasive questions. Your worth is complete in Christ today—whether single, married, or waiting—and God honors every unspoken tear.",
-    deepReply: "God gives unmarried and childless believers full dignity in His house (Isa 56:3-5) and promises to carry us even to gray hairs (Isa 46:4). Answer intrusive relatives graciously yet firmly."
-  },
-  // Domain 9: In-Laws & Extended Family
-  {
-    id: "E9.1", domain: "In-Laws & Extended Family", function: "Wisdom & Boundaries",
-    keywords: ["in-laws", "mother-in-law", "joint family", "privacy", "dowry", "katnam", "inter-denominational", "interfaith", "favoritism"],
-    verses: "Genesis 2:24; Proverbs 4:23; Romans 12:18; Luke 12:15",
-    teluguRef: "ఆదికాండము 2:24; రోమా 12:18",
-    shortReply: "Honoring parents does not mean surrendering your marriage's privacy or peace. Protect your spouse kindly, set calm boundaries, and firmly reject any dowry (katnam) greed.",
-    deepReply: "Marriage creates a new primary household unit ('leave and cleave'). Living peacefully with boundaries preserves love, and demanding dowry violates both Scripture and Indian law."
-  },
-  // Domain 12: Church Politics, Caste & Legalism
-  {
-    id: "E12.1", domain: "Church, Caste & Legalism", function: "Gentle Conviction & Freedom",
-    keywords: ["caste", "gossip", "church aunties", "jeans", "jewelry", "makeup", "movies", "legalism", "judging", "church politics"],
-    verses: "Galatians 3:28; James 2:1-9; Romans 14:17; Proverbs 26:20",
-    teluguAnchor: "Galatians 3:28",
-    shortReply: "God's kingdom is about righteousness, peace, and joy—not caste silos, gossip, or policing jeans and jewelry. In Christ we are one body, and God looks at the heart.",
-    deepReply: "James 2:1-9 calls partiality outright sin, and Colossians 2:20-23 frees believers from man-made dress-code legalism. Refuse to pass on church rumors and seek a healthy, gospel-centered fellowship."
-  },
-  // Domain 13: Pluralistic Workplace & Neighborhood
-  {
-    id: "E13.1", domain: "Pluralistic Society & Festivals", function: "Wisdom & Courtesy",
-    keywords: ["diwali", "sankranti", "festival", "prasadam", "kumkum", "ayudha puja", "hindu parents", "roommate", "cottage prayer", "gruha prardhana"],
-    verses: "1 Corinthians 10:25-31; Romans 14:5, 19; 1 Peter 3:15-16",
-    teluguRef: "1 కొరింథీయులకు 10:25-31; 1 పేతురు 3:15",
-    shortReply: "You can stay faithful to Christ while being genuinely warm and respectful to neighbors and colleagues. Decline ritual worship kindly—never harshly—and honor your parents in every non-worship way.",
-    deepReply: "Paul's guidance in 1 Corinthians 8-10 and Romans 14 balances exclusive worship of Christ with gracious neighborly courtesy and freedom of conscience."
-  },
-  // Domain 14: Migration, Gulf & Diaspora
-  {
-    id: "E14.1", domain: "Migration, Gulf & Visa Stress", function: "Comfort & Wisdom",
-    keywords: ["gulf", "dubai", "saudi", "kuwait", "h1b", "visa", "green card", "abroad", "parents alone", "homesick", "remittance"],
-    verses: "Psalm 121:5-8; James 4:13-16; Isaiah 46:4; Hebrews 13:5",
-    teluguRef: "కీర్తనలు 121:5-8; యెషయా 46:4",
-    shortReply: "Being far from home or stuck in visa uncertainty is deeply lonely, but no distance puts you outside God's watch. Hold plans with 'if the Lord wills' and stay connected to local fellowship.",
-    deepReply: "Whether in a Gulf labor camp or navigating US visa backlogs, your ultimate citizenship is in God's kingdom. Care for your health, plan wisely, and remember God carries aging parents back home too."
-  },
-  // Domain 15: Mental Health & Superstition
-  {
-    id: "E15.1", domain: "Mental Health & Superstition", function: "Healing & Freedom",
-    keywords: ["curse", "generational curse", "taratarala shapam", "dishti", "evil eye", "chetabadi", "therapy", "counselor", "panic", "depression", "anxious"],
-    verses: "1 Peter 5:7; Galatians 3:13; Ezekiel 18:20; Matthew 9:12",
-    teluguAnchor: "1 Peter 5:7",
-    shortReply: "Christ broke every curse on the cross—you don't need to live in fear of dishti or ancestral curses. And if you're facing anxiety or depression, seeing a doctor or counselor works hand-in-hand with prayer.",
-    deepReply: "Ezekiel 18:20 and Galatians 3:13 free believers from generational-curse terror. Mental health has real biological roots; Jesus affirmed that the sick need a physician (Matt 9:12)."
-  }
-];
-
-/* ============================================================================
-   3. CRISIS & PROTECTION RULES (Telangana / AP / All-India Verified Helplines)
-   ============================================================================ */
-const CRISIS_RULES = [
-  {
-    type: "Suicidal Despair / Self-Harm",
-    keywords: ["suicide", "kill myself", "end my life", "want to die", "don't want to live", "self harm", "cutting", "burden to everyone"],
-    verses: "1 Kings 19:4-8; Psalm 34:18; Psalm 139:14",
-    teluguAnchor: "Psalm 34:18",
-    message: "Your life is deeply precious to God, and you do not have to carry this pain alone. Even Elijah reached utter despair, and God met him with gentle care—never shame. Please tell one safe person right now and call a free, confidential helpline:",
-    helplines: "📞 Tele-MANAS (24/7, Telugu & English): 14416 or 1-800-891-4416 | 🚨 Immediate Danger: 112 | 🎓 Student Support (Manodarpan): 8448440632 | 💬 Roshni (Hyd): +91 81420 20033"
-  },
-  {
-    type: "Domestic Violence / Dowry Cruelty",
-    keywords: ["domestic violence", "hitting me", "beating me", "abusive husband", "abusive spouse", "dowry harassment", "katnam torture", "choking", "violent home"],
-    verses: "Psalm 11:5; Proverbs 22:3; 1 Corinthians 7:15; Romans 13:3-4",
-    teluguAnchor: "Psalm 11:5",
-    message: "Abuse is never your fault, and God hates violence. Biblical submission NEVER commands you to stay in danger. Fleeing to safety and calling civil protection is biblical wisdom:",
-    helplines: "🚨 Emergency: 112 | 🛡️ Women Helpline (24/7): 181 | 📍 Telangana Bharosa (Hyd): 040-27852355 | TS SHE Teams WhatsApp: 9490617444 | AP Shakti App / Mahila Police | 👧 Childline (<18): 1098"
-  },
-  {
-    type: "Predatory 7-Day Loan-App Blackmail",
-    keywords: ["loan app", "7 day loan", "blackmail", "morphed photo", "contact list", "extortion", "cyber fraud"],
-    verses: "Psalm 72:14; Ephesians 5:11; Romans 13:3-4",
-    teluguAnchor: "Proverbs 22:3",
-    message: "Illegal loan apps weaponize shame—they are the criminals committing extortion. Expose the darkness by telling trusted family, warning your contacts of a data breach, and reporting immediately:",
-    helplines: "💻 National Cyber Crime Helpline: 1930 | 🚨 Emergency: 112 | 📞 Emotional Support (Tele-MANAS): 14416"
-  },
-  {
-    type: "Hostel / College Ragging",
-    keywords: ["ragging", "hostel bullying", "seniors beating", "hostel abuse"],
-    verses: "Psalm 10:17-18; Proverbs 22:3; Proverbs 31:8-9",
-    teluguAnchor: "Proverbs 22:3",
-    message: "You do not have to endure ragging in silence. Seeking safety and reporting abuse is wise and right:",
-    helplines: "🎓 National Anti-Ragging Helpline: 1800-180-5522 | 🚨 Emergency: 112 | 📞 Tele-MANAS: 14416"
-  }
-];
-
-/* ============================================================================
-   4. LOAD OLDER JSON DATABASES (Graceful fallback if opened via file://)
-   ============================================================================ */
 async function loadDatabases() {
   const statusEl = document.getElementById("dbStatus");
-  let loadedDeep = 0, loadedAudit = 0, loadedLex = 0;
-
   try {
-    const [eRes, aRes, lRes] = await Promise.all([
+    const [evRes, emRes, auRes, lxRes] = await Promise.all([
+      fetch("everyday_kb.json").then(r => r.ok ? r.json() : { clusters: [], telugu_anchors: [], helplines: [] }),
       fetch("emotions_kb.json").then(r => r.ok ? r.json() : []),
       fetch("misused_verses_audit.json").then(r => r.ok ? r.json() : []),
       fetch("lexicon_bridge.json").then(r => r.ok ? r.json() : [])
     ]);
-    DEEP_KB = eRes;
-    AUDIT_KB = aRes;
-    LEXICON_KB = lRes;
-    loadedDeep = DEEP_KB.length;
-    loadedAudit = AUDIT_KB.length;
-    loadedLex = LEXICON_KB.length;
+    EVERYDAY_DATA = evRes;
+    DEEP_KB = emRes;
+    AUDIT_KB = auRes;
+    LEXICON_KB = lxRes;
   } catch (err) {
-    // Runs seamlessly with Everyday KB even if local JSON fetch is blocked by file://
+    console.warn("Local JSON fetch warning:", err);
   }
 
-  statusEl.textContent = `Databases Active: Everyday Layer (${EVERYDAY_KB.length} clusters + Telugu BSI/IRV) • Deep Spiritual Layer (${loadedDeep} entries) • Audit (${loadedAudit}) • Lexicon (${loadedLex})`;
+  const cCount = (EVERYDAY_DATA.clusters || []).length;
+  statusEl.textContent = `Active Databases: Everyday (${cCount} clusters + Telugu BSI/IRV) • Deep Spiritual (${DEEP_KB.length}) • Audit (${AUDIT_KB.length}) • Lexicon (${LEXICON_KB.length})`;
+
   addAIMessage(
-    "Welcome! Tell me what's on your mind—whether it's something ordinary like traffic, chores, or exam nerves, or a deeper spiritual struggle. Short sentences are totally fine.",
-    { badge: "Ready", badgeClass: "" }
+    "Hello! Share whatever is on your heart today—whether it's an everyday moment like traffic, chores, bills, or exam nerves, or a deeper spiritual struggle. Short sentences are completely fine.",
+    { badge: "Ready" }
   );
 }
 
-/* ============================================================================
-   5. SMART INPUT ANALYZER & DUAL-LAYER ROUTER
-   ============================================================================ */
 function scoreMatch(input, keywords) {
   const q = input.toLowerCase();
   const words = q.split(/\W+/).filter(w => w.length > 2);
   let score = 0;
   for (const kw of keywords) {
-    const k = kw.toLowerCase().trim();
+    const k = (kw || "").toLowerCase().trim();
     if (!k) continue;
-    if (q.includes(k)) score += (k.includes(" ") ? 5 : 3);
-    else {
+    if (q.includes(k)) {
+      score += (k.includes(" ") ? 6 : 4);
+    } else {
       for (const w of words) {
-        if (k.includes(w) && w.length > 3) score += 1;
+        if (k === w) score += 3;
+        else if (w.length >= 4 && k.startsWith(w)) score += 1.5;
       }
     }
   }
   return score;
 }
 
+function findMatchingTeluguAnchor(scripturesText) {
+  if (!scripturesText || !EVERYDAY_DATA.telugu_anchors) return null;
+  const s = scripturesText.toLowerCase();
+  for (const anchor of EVERYDAY_DATA.telugu_anchors) {
+    const base = anchor.ref.toLowerCase().split("–")[0].split("-")[0];
+    if (s.includes(base)) return anchor;
+  }
+  return null;
+}
+
 function analyzeAndRespond(rawInput) {
   const q = rawInput.trim().toLowerCase();
-  if (!q) return;
+  if (!q) return null;
 
-  // 1. CRISIS CHECK (Always Priority 1)
-  for (const rule of CRISIS_RULES) {
-    if (scoreMatch(q, rule.keywords) >= 3) {
+  // 1. CRISIS & PROTECTION LAYER (Priority 1)
+  for (const h of (EVERYDAY_DATA.helplines || [])) {
+    if (scoreMatch(q, h.keywords) >= 4) {
+      const anchor = findMatchingTeluguAnchor(h.biblical_pairing);
       return {
         layer: "crisis",
-        badge: "Protection & Safety",
+        badge: "Protection & Safety • " + h.category,
         badgeClass: "crisis",
-        text: rule.message,
-        verses: rule.verses,
-        teluguAnchor: rule.teluguAnchor,
-        helplines: rule.helplines
+        text: "You are deeply valued by God, and you do not have to endure danger or despair in silence. Seeking safety and help is biblical wisdom:",
+        verses: h.biblical_pairing,
+        teluguAnchor: anchor,
+        helplines: h.helpline
       };
     }
   }
@@ -577,74 +333,74 @@ function analyzeAndRespond(rawInput) {
         badge: "Scripture Context Guardrail",
         badgeClass: "audit",
         text: shortMode
-          ? `${item.passage} is often misquoted. In context: ${item.corrective}`
-          : `Popular misuse: ${item.misapplication} Actual context: ${item.context} Sound takeaway: ${item.corrective}`,
+          ? `${item.passage} is often misapplied. In context: ${item.corrective}`
+          : `Popular Misuse: ${item.misapplication} Actual Context: ${item.context} Sound Application: ${item.corrective}`,
         verses: item.passage
       };
     }
   }
 
-  // 3. SCORE BOTH LAYERS (Everyday vs. Deep 400-Situation Spiritual KB)
-  let bestEveryday = null, bestEverydayScore = 0;
-  for (const entry of EVERYDAY_KB) {
-    const s = scoreMatch(q, entry.keywords);
-    if (s > bestEverydayScore) { bestEverydayScore = s; bestEveryday = entry; }
+  // 3. SCORE EVERYDAY LAYER (105 Clusters) vs. DEEP SPIRITUAL LAYER (400 Situations)
+  let bestEv = null, bestEvScore = 0;
+  for (const c of (EVERYDAY_DATA.clusters || [])) {
+    const kwPool = [...(c.keywords || []), c.title, c.situations];
+    const s = scoreMatch(q, kwPool);
+    if (s > bestEvScore) { bestEvScore = s; bestEv = c; }
   }
 
   let bestDeep = null, bestDeepScore = 0;
-  for (const entry of DEEP_KB) {
-    const kwList = [
-      entry.name,
-      ...(entry.synonyms_and_roots || "").split(","),
-      ...(entry.search_keywords || "").split(",")
+  for (const d of DEEP_KB) {
+    const kwPool = [
+      d.name,
+      ...(d.synonyms_and_roots || "").split(","),
+      ...(d.search_keywords || "").split(",")
     ];
-    const s = scoreMatch(q, kwList);
-    if (s > bestDeepScore) { bestDeepScore = s; bestDeep = entry; }
+    const s = scoreMatch(q, kwPool);
+    if (s > bestDeepScore) { bestDeepScore = s; bestDeep = d; }
   }
 
-  // Prefer Everyday Layer for general/short everyday inputs when tied or close
-  const isShortCasual = q.split(/\s+/).length <= 7;
-  if (bestEveryday && (bestEverydayScore >= bestDeepScore || (isShortCasual && bestEverydayScore >= 3))) {
+  const isShortEverydayQuery = q.split(/\s+/).length <= 8;
+
+  if (bestEv && (bestEvScore >= bestDeepScore || (isShortEverydayQuery && bestEvScore >= 4))) {
+    const anchor = findMatchingTeluguAnchor(bestEv.scriptures);
     return {
       layer: "everyday",
-      badge: `Everyday Faith • ${bestEveryday.domain}`,
+      badge: `Everyday Faith • ${bestEv.id} ${bestEv.domain_name.split(",")[0]}`,
       badgeClass: "",
-      text: shortMode ? bestEveryday.shortReply : bestEveryday.deepReply,
-      verses: bestEveryday.verses,
-      teluguAnchor: bestEveryday.teluguAnchor,
-      teluguRef: bestEveryday.teluguRef,
-      guardrail: `Pastoral Function: ${bestEveryday.function}`
+      text: shortMode ? bestEv.short_reply : bestEv.application,
+      verses: bestEv.scriptures,
+      teluguAnchor: anchor,
+      guardrail: `Pastoral Function: ${(bestEv.pastoral_functions || []).join(", ")}`
     };
   }
 
-  if (bestDeep && bestDeepScore >= 2) {
+  if (bestDeep && bestDeepScore >= 3) {
     const link = (bestDeep.scripture_links && bestDeep.scripture_links[0]) || {};
-    const shortDeep = `You're not alone in feeling ${bestDeep.name.toLowerCase()}. ${link.counsel || "Bring this honestly to God today—He meets you with grace."}`;
-    const fullDeep = `Domain: ${bestDeep.domain_name} — ${bestDeep.name}. ${link.counsel || ""}`;
+    const anchor = findMatchingTeluguAnchor(link.verses || "");
+    const shortDeep = `You're not alone in walking through ${bestDeep.name.toLowerCase()}. ${link.counsel || "Bring this honestly to God today—He meets you with grace."}`;
+    const fullDeep = `${bestDeep.domain_name} — ${bestDeep.name}. ${link.counsel || ""}`;
     return {
       layer: "deep",
       badge: `Deep Spiritual Care • #${bestDeep.id} ${bestDeep.name}`,
       badgeClass: "deep",
       text: shortMode ? shortDeep : fullDeep,
       verses: link.verses || "Psalm 34:18; 1 Peter 5:7",
-      teluguAnchor: "1 Peter 5:7"
+      teluguAnchor: anchor
     };
   }
 
-  // 4. WARM EVERYDAY FALLBACK (Handles very short or general sentences gracefully)
+  // 4. WARM EVERYDAY FALLBACK FOR GENERAL / SHORT INPUTS
+  const defaultAnchor = (EVERYDAY_DATA.telugu_anchors || []).find(a => a.ref === "1 Peter 5:7");
   return {
     layer: "everyday",
     badge: "Everyday Encouragement",
     badgeClass: "",
     text: "Whatever you're carrying right now, you don't have to pretend or have it all figured out. Take one slow breath and hand this moment to God—He cares about the small stuff too.",
-    verses: "1 Peter 5:7; Matthew 11:28",
-    teluguAnchor: "1 Peter 5:7"
+    verses: "1 Peter 5:7; Matthew 11:28-29",
+    teluguAnchor: defaultAnchor
   };
 }
 
-/* ============================================================================
-   6. UI RENDERING
-   ============================================================================ */
 function addUserMessage(text) {
   const div = document.createElement("div");
   div.className = "msg user";
@@ -667,11 +423,9 @@ function addAIMessage(text, meta = {}) {
   if (meta.verses) {
     html += `<div class="verse-box"><strong>Scripture:</strong> ${meta.verses}</div>`;
   }
-  if (showTelugu && meta.teluguAnchor && TELUGU_ANCHORS[meta.teluguAnchor]) {
-    const t = TELUGU_ANCHORS[meta.teluguAnchor];
-    html += `<div class="telugu-box"><strong>${t.ref} (IRV):</strong> ${t.irv}<br/><span style="color:#5a6782;font-size:0.8rem;"><strong>BSI O.V.:</strong> ${t.bsi}</span></div>`;
-  } else if (showTelugu && meta.teluguRef) {
-    html += `<div class="telugu-box"><strong>Telugu Ref (BSI O.V. / IRV):</strong> ${meta.teluguRef}</div>`;
+  if (showTelugu && meta.teluguAnchor) {
+    const t = meta.teluguAnchor;
+    html += `<div class="telugu-box"><strong>${t.telugu_ref} (IRV):</strong> ${t.irv}<br/><span style="color:#5a6782;font-size:0.8rem;"><strong>BSI O.V.:</strong> ${t.bsi_ov}</span></div>`;
   }
   if (meta.guardrail && !shortMode) {
     html += `<div class="guardrail">${meta.guardrail}</div>`;
@@ -689,7 +443,7 @@ function handleSend() {
   addUserMessage(val);
   input.value = "";
   const res = analyzeAndRespond(val);
-  addAIMessage(res.text, res);
+  if (res) addAIMessage(res.text, res);
 }
 
 function sendQuick(text) {
